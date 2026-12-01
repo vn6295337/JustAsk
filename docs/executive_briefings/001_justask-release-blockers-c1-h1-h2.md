@@ -128,7 +128,7 @@
 - Other files in the docs folder still describe the old router server.
   - About 23 docs mention the retired router, and about 12 the removed ims database schema.
   - docs/index.md has 22 broken links.
-  - The setup guides never mention the country-lookup file, without which the server will not start.
+  - The server setup guides did not explain the country-lookup file. Installing downloads it automatically, and the server will not start without it. PR #26 documents it.
   - No doc covers the Europe block or the age gate.
 - A later change, PR #24 (merged 14-Nov-2026, not this session), narrowed which models the ranking script ranks. The weights are unchanged.
 

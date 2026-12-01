@@ -94,7 +94,7 @@
 - docs/executive_briefings/ (this file and the briefing) is not committed yet.
 - docs/index.md: 22 broken links to subfolders that do not exist.
 - About 23 docs still describe the retired router and about 12 the dropped ims schema; the old 5-factor formula appears in architecture.md, overview.md, directory-structure.md, integration-testing-plan.md.
-- Deploy docs (deployment.md, api/backend.md, installation.md, quick-start.md) never mention the geo DB; without it the server exits 1.
+- Server setup docs (deployment.md, api/backend.md, contributing.md) did not explain the geo DB. npm install fetches it automatically; startup fails only if both downloads fail, SKIP_GEO_FETCH=1 is set, or GEO_DB_PATH is wrong. Documented in PR #26. (installation.md and quick-start.md are APK docs, not server setup.)
 - No doc covers the Europe block (451), the age gate, DB-IP credit or the privacy screen.
 
 ## How to resume
