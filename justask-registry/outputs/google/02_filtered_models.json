@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated": "2026-11-30 12:17:35 IST",
+    "generated": "2026-12-01 20:21:34 IST",
     "total_models": 33,
     "filtering_source": "Google Pipeline B-Filter"
   },
@@ -548,10 +548,7 @@
       "displayName": "Genie 4",
       "description": "Real-time audio-video generation model",
       "inputTokenLimit": 1048576,
-      "outputTokenLimit": 65536,
-      "supportedGenerationMethods": [
-        "bidiGenerateContent"
-      ]
+      "outputTokenLimit": 65536
     },
     {
       "name": "models/gemini-decision-1",
