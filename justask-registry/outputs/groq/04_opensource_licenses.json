@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T06:48:45.624869+00:00",
+    "generated_at": "2026-12-01T14:52:48.456388+00:00",
     "source_file": "01_scraped_models.json",
     "processor": "step_04_extract_opensource_licenses.py",
     "approach": "3-category processing: Meta (skipped), Google (hardcoded), Others (HF-scraped)",
