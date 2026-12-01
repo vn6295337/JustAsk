@@ -1,16 +1,16 @@
 ================================================================================
 RAW MODALITIES EXTRACTION REPORT
-Generated: 2026-11-30 12:19:23 IST
+Generated: 2026-12-01 20:23:36 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 10
+  Total models : 11
   Input        : 02_filtered_models.json
   Processor    : step_14_extract_modalities.py
   Output       : 14_raw_modalities.json
 
 RAW INPUT MODALITIES DISTRIBUTION:
-   4 models: text
+   5 models: text
    2 models: image, text, video
    2 models: text, image
    1 models: text, audio, image, video
@@ -19,12 +19,12 @@ RAW INPUT MODALITIES DISTRIBUTION:
 Total unique input types: 5
 
 RAW OUTPUT MODALITIES DISTRIBUTION:
-  10 models: text
+  11 models: text
 
 Total unique output types: 1
 
 RAW MODALITY COMBINATIONS (INPUT → OUTPUT):
-   4 models: text → text
+   5 models: text → text
    2 models: image, text, video → text
    2 models: text, image → text
    1 models: text, audio, image, video → text
@@ -107,7 +107,19 @@ MODEL 6: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 7: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 7: scaledown/toolcall-20261201
+--------------------------------------------------
+  ID: scaledown/toolcall:free
+  Original Name: ScaleDown: Toolcall (free)
+  HuggingFace ID: None
+  Canonical Slug: scaledown/toolcall-20261201
+  Clean Model Name: Toolcall
+  Raw Input Modalities: text
+  Raw Output Modalities: text
+
+================================================================================
+
+MODEL 8: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -119,7 +131,7 @@ MODEL 7: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 8: openrouter/free
+MODEL 9: openrouter/free
 --------------------------------------------------
   ID: openrouter/free
   Original Name: Free Models Router
@@ -131,7 +143,7 @@ MODEL 8: openrouter/free
 
 ================================================================================
 
-MODEL 9: particle-ai/particle-1-20261027
+MODEL 10: particle-ai/particle-1-20261027
 --------------------------------------------------
   ID: particle-ai/particle-1:free
   Original Name: Particle AI: Particle-1 (free)
@@ -143,7 +155,7 @@ MODEL 9: particle-ai/particle-1-20261027
 
 ================================================================================
 
-MODEL 10: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 11: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)

@@ -1,10 +1,10 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-11-30 12:19:23 IST
+Generated: 2026-12-01 20:23:37 IST
 ================================================================================
 
 SUMMARY:
-  Total models      : 10
+  Total models      : 11
   Input             : 15_standardized_modalities.json
   Config            : provider_enrichment.json
   Processor         : step_16_enrich_provider.py
@@ -12,22 +12,24 @@ SUMMARY:
 
 ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
-UNKNOWN PROVIDERS (2 models):
+UNKNOWN PROVIDERS (3 models):
   Add these provider mappings to provider_enrichment.json:
     "particle-ai": ["Provider Name", "Country"],
     "recursive": ["Provider Name", "Country"],
+    "scaledown": ["Provider Name", "Country"],
 
-UNKNOWN OFFICIAL URLS (2 unique families):
+UNKNOWN OFFICIAL URLS (3 unique families):
   Add these URL mappings to family_official_urls:
     "particle-ai": "https://official-url-here",
     "recursive": "https://official-url-here",
+    "scaledown": "https://official-url-here",
 
 ==================================================
 
 MODEL PROVIDER DISTRIBUTION:
    4 models: NVIDIA
+   3 models: Unknown
    2 models: Google
-   2 models: Unknown
    1 models: Liquid AI
    1 models: OpenRouter
 
@@ -35,7 +37,7 @@ Total unique model providers: 5
 
 MODEL PROVIDER COUNTRY DISTRIBUTION:
    8 models: United States
-   2 models: Unknown
+   3 models: Unknown
 
 Total unique countries: 2
 
@@ -46,8 +48,9 @@ MODEL FAMILY DISTRIBUTION:
    1 models: openrouter
    1 models: particle-ai
    1 models: recursive
+   1 models: scaledown
 
-Total unique model families: 6
+Total unique model families: 7
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -188,5 +191,19 @@ MODEL 10: recursive/flint-v1.0-20261021
   Model Provider: Unknown
   Model Provider Country: Unknown
   Model Family: recursive
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 11: scaledown/toolcall-20261201
+--------------------------------------------------
+  ID: scaledown/toolcall:free
+  Original Name: ScaleDown: Toolcall (free)
+  HuggingFace ID: None
+  Canonical Slug: scaledown/toolcall-20261201
+  Clean Model Name: Toolcall
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: scaledown
   Official URL: Unknown
 

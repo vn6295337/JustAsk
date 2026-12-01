@@ -1,10 +1,24 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30 12:19:23 IST",
-    "total_models": 10,
+    "generated_at": "2026-12-01 20:23:37 IST",
+    "total_models": 11,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
   "models": [
+    {
+      "id": "scaledown/toolcall:free",
+      "canonical_slug": "scaledown/toolcall-20261201",
+      "original_name": "ScaleDown: Toolcall (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Toolcall",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
     {
       "id": "liquid/lfm-3-1.7b:free",
       "canonical_slug": "liquid/lfm-3-1.7b-20261106",

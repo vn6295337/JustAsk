@@ -1,13 +1,13 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-11-30 12:19:11 IST
+Generated: 2026-12-01 20:23:23 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 438
+  Total models: 433
 
 PROVIDER BREAKDOWN (Descending Order):
-  OpenAI             :  89 models
+  OpenAI             :  88 models
     - gpt-3.5-turbo-0613
     - gpt-3.5-turbo-16k
     - gpt-4
@@ -22,7 +22,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-4o-mini-2024-07-18
     - gpt-5
     - gpt-5-image
-    - gpt-5-image-mini
     - gpt-5-mini
     - gpt-5-nano
     - gpt-5-nano:batch
@@ -98,11 +97,9 @@ PROVIDER BREAKDOWN (Descending Order):
     - o3
     - o3-pro
 
-  Google             :  51 models
-    - gemini-2.5-flash
+  Google             :  52 models
     - gemini-2.5-flash-image
     - gemini-2.5-flash-lite
-    - gemini-2.5-pro
     - gemini-2.5-pro-preview
     - gemini-3-flash-preview
     - gemini-3-flash-preview:batch
@@ -135,8 +132,11 @@ PROVIDER BREAKDOWN (Descending Order):
     - gemini-4-hydrogen:batch
     - gemini-4-neon
     - gemini-4-neon:batch
+    - gemini-carbon-latest
     - gemini-flash-latest
+    - gemini-hydrogen-latest
     - gemini-nano-banana-2.1
+    - gemini-neon-latest
     - gemini-omni-1.1-flash
     - gemini-omni-1.2-flash
     - gemini-pro-latest
@@ -245,7 +245,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - pixtral-large-2502
     - voxtral-small-24b-2507
 
-  Z.ai               :  22 models
+  Z.ai               :  21 models
     - glm-4.5
     - glm-4.5-air
     - glm-4.5v
@@ -257,7 +257,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - glm-5-turbo
     - glm-5.1
     - glm-5.2
-    - glm-5.2:batch
     - glm-5.3
     - glm-5.3-flash
     - glm-5.3-flash:batch
@@ -308,6 +307,18 @@ PROVIDER BREAKDOWN (Descending Order):
     - muse-spark-open
     - muse-wonder
 
+  MoonshotAI         :  10 models
+    - kimi-k2-0905
+    - kimi-k2.5
+    - kimi-k2.6
+    - kimi-k2.7-code
+    - kimi-k3
+    - kimi-k3.1-pro
+    - kimi-k3.1-pro:batch
+    - kimi-k3:batch
+    - kimi-latest
+    - kimi-pro-latest
+
   NVIDIA             :  10 models
     - nemotron-3-nano-30b-a3b
     - nemotron-3-nano-omni-30b-a3b-reasoning:free
@@ -319,17 +330,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - nemotron-3.5-super-vl
     - nemotron-3.5-super-vl:free
     - switchyard
-
-  MoonshotAI         :   9 models
-    - kimi-k2-0905
-    - kimi-k2.5
-    - kimi-k2.6
-    - kimi-k2.7-code
-    - kimi-k3
-    - kimi-k3.1-pro
-    - kimi-k3.1-pro:batch
-    - kimi-k3:batch
-    - kimi-latest
 
   SpaceXSI           :   9 models
     - grok-4.20
@@ -354,8 +354,8 @@ PROVIDER BREAKDOWN (Descending Order):
   inclusionAI        :   6 models
     - ling-3.0-flash
     - ling-3.0-flash-vl
-    - ling-3.0-tiny
     - ling-3.1-flash
+    - ling-3.2-air
     - ling-3.2-flash
     - lingsante-3.1-air-vl
 
@@ -420,10 +420,15 @@ PROVIDER BREAKDOWN (Descending Order):
     - morph-v3-large
     - morph-v3-large:batch
 
-  Nex AGI            :   3 models
-    - nex-n2.5-mini
-    - nex-n2.5-pro
-    - nex-n2.6
+  ScaleDown          :   3 models
+    - extract
+    - summarize
+    - toolcall:free
+
+  StepFun            :   3 models
+    - step-3.7-flash
+    - step-5
+    - step-5-preview
 
   LiquidAI           :   3 models
     - lfm-2.5-24b-a2b
@@ -457,18 +462,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - ternary-bonsai-2-27b
     - ternary-bonsai-2-9b
 
-  Moondream          :   2 models
-    - moondream3-preview
-    - moondream3.1-9b-a2b
-
-  ScaleDown          :   2 models
-    - extract
-    - summarize
-
-  StepFun            :   2 models
-    - step-3.7-flash
-    - step-5-preview
-
   Perceptron         :   2 models
     - perceptron-mk1
     - perceptron-mk1.5
@@ -480,10 +473,6 @@ PROVIDER BREAKDOWN (Descending Order):
   Relace             :   2 models
     - relace-apply-3
     - relace-search
-
-  Sao10K             :   2 models
-    - l3-lunaris-8b
-    - l3.1-euryale-70b
 
   RadixArk           :   1 models
     - daisyrose-27b
@@ -533,6 +522,9 @@ PROVIDER BREAKDOWN (Descending Order):
   Microsoft          :   1 models
     - phi-4
 
+  Sao10K             :   1 models
+    - l3-lunaris-8b
+
   Mancer             :   1 models
     - weaver
 
@@ -542,4 +534,4 @@ PROVIDER BREAKDOWN (Descending Order):
   OpenRouter         :   1 models
     - fusion
 
-Total providers: 56
+Total providers: 54
