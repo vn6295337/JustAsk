@@ -67,7 +67,7 @@ git push origin main
    - **Environment:** `Node`
    - **Region:** `Oregon` (free tier)
    - **Branch:** `main`
-   - **Build Command:** `npm install` (auto-filled from render.yaml)
+   - **Build Command:** `npm install` (auto-filled from render.yaml). This also downloads the geo database the region block needs (see [Geo Database](#geo-database)).
    - **Start Command:** `npm start` (auto-filled from render.yaml)
    - **Plan:** `Free`
 
@@ -79,7 +79,6 @@ git push origin main
    |-----|-------|-------|
    | `SUPABASE_URL` | `https://your-project.supabase.co` | From Supabase dashboard |
    | `SUPABASE_KEY` | `your-public-anon-key` | Supabase Settings → API |
-   | `SELECTOR_SERVICE_URL` | `https://justask-router.onrender.com` | Model selector service |
    | `NODE_ENV` | `production` | Set in render.yaml |
    | `PORT` | `3000` | Set in render.yaml |
 
@@ -114,6 +113,8 @@ curl -X POST https://justask-api.onrender.com/api/query \
 # }
 ```
 
+From a blocked country (EU, EEA, UK, Switzerland and related territories), `/api/query` and `/api/queue/sync` return HTTP 451 with `"code": "REGION_BLOCKED"`. That is expected.
+
 ### 5. Record Backend URL
 
 Save the Render URL for app configuration:
@@ -123,6 +124,15 @@ Backend URL: https://justask-api.onrender.com
 ```
 
 This URL will be used in the React Native app (`.env` file in Phase 2).
+
+## Geo Database
+
+- `npm install` runs `scripts/fetch-geo-db.js` (postinstall). It downloads the DB-IP Lite country file (CC BY 4.0) for the current month, or the previous month if that fails, to `geo/dbip-country-lite.mmdb`. The `geo/` folder is gitignored.
+- Refresh it by hand with `npm run geo:fetch`.
+- The server loads it at startup. Without it the server exits with code 1, so it never runs without the region block.
+- Optional environment variables:
+  - `GEO_DB_PATH`: use a file at another path.
+  - `SKIP_GEO_FETCH=1`: skip the download (for offline installs). The server still needs the file to start.
 
 ## Auto-Deployment
 
@@ -153,6 +163,28 @@ Error: Cannot find module 'express'
 - Check `package.json` has all dependencies
 - Run `npm install` locally and commit `package-lock.json`
 - Push to GitHub and retry
+
+#### Build Fails: No Geo Database
+
+```
+[geo] FATAL: no geo database available
+```
+
+**Cause:** the DB-IP download failed for both the current and previous month.
+
+**Solution:**
+- Check that `https://download.db-ip.com` is reachable, then retry the deploy.
+
+#### Server Exits at Startup: Geo Database
+
+```
+[RegionBlock] FATAL: geo database failed to load
+```
+
+**Cause:** `geo/dbip-country-lite.mmdb` (or `GEO_DB_PATH`) is missing or unreadable, for example after an install with `SKIP_GEO_FETCH=1`.
+
+**Solution:**
+- Run `npm run geo:fetch`, or rebuild without `SKIP_GEO_FETCH`.
 
 #### 502 Bad Gateway
 
@@ -197,7 +229,7 @@ If you exceed provider rate limits:
 
 1. Render Dashboard → **justask-api** → **Settings**
 2. Click "Environment" tab
-3. Verify all 5 variables are listed (SUPABASE_URL, SUPABASE_KEY, SELECTOR_SERVICE_URL, NODE_ENV, PORT)
+3. Verify all 4 variables are listed (SUPABASE_URL, SUPABASE_KEY, NODE_ENV, PORT)
 4. If missing, add them manually
 
 ### Port Already in Use

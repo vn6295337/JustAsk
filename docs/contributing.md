@@ -5,7 +5,8 @@
 ```bash
 # Backend
 cd justask/api
-npm install
+npm install          # also downloads the geo database to geo/ (needed to start)
+                     # offline: SKIP_GEO_FETCH=1 npm install, then npm run geo:fetch when online
 export SUPABASE_URL=...
 export SUPABASE_KEY=...
 npm start
