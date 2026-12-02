@@ -16,23 +16,12 @@ This guide walks through deploying the JustAsk backend to Render (free tier).
 
 ### 1. Prepare Supabase (One-time Setup)
 
-Ensure your API keys are stored in Supabase Vault:
+The API uses Supabase only to read the model ranking (`justask."23_router-model-ranking"`). You need:
 
-```
-Supabase Dashboard → Settings → Vault → Secrets
+- `SUPABASE_URL`: Supabase Dashboard → Settings → API
+- `SUPABASE_KEY`: the anon (public) key from the same page; it has read-only access
 
-Add these secrets:
-- GEMINI_API_KEY = your_gemini_key
-- GROQ_API_KEY = your_groq_key
-- OPENROUTER_API_KEY = your_openrouter_key
-```
-
-Your backend code reads these at runtime:
-```javascript
-// src/utils/supabase.js
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
-const geminiKey = await supabase.vault.secrets.retrieve('GEMINI_API_KEY');
-```
+Provider API keys do not go in Supabase. The API reads them from environment variables (`getApiKey` in `src/utils/supabase.js`); set them in Render in step 3.
 
 ### 2. Push Code to GitHub
 

@@ -71,7 +71,7 @@ JustAsk eliminates this complexity through intelligent multi-provider routing:
 **User-Centric Choices:**
 - Every response shows which LLM answered, response time, and whether it was cached—full transparency
 - 7-day local answer cache for speed; chat history stays on the device until the user clears it
-- API keys stored server-side in Supabase Vault—users never see or manage credentials
+- API keys stored server-side as environment variables—users never see or manage credentials
 
 ---
 

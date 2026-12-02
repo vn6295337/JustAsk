@@ -11,15 +11,15 @@ export const getSupabase = () => {
 };
 
 /**
- * Retrieve API keys from Supabase Vault at runtime
- * Keys are stored server-side only and never exposed to the client
+ * Retrieve a provider API key from environment variables.
+ * Keys are stored server-side only and never exposed to the client.
  */
 export const getApiKey = async (provider) => {
   try {
     // In development, return dummy keys for testing
     if (config.nodeEnv === 'development') {
       console.warn(
-        `[DEV] Using placeholder API key for ${provider}. Set real keys in Supabase Vault for production.`
+        `[DEV] Using placeholder API key for ${provider}. Set the provider key environment variables for production.`
       );
 
       switch (provider) {
