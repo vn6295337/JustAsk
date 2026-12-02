@@ -2,8 +2,10 @@
 
 **Architecture:**
 - React Native mobile app (Android/iOS) built with Expo SDK 54
-- Three-tier architecture: **justask/app (mobile)** → **justask/api (port 3000)** → **justask-router (port 3001)**
+- Two-tier architecture: **justask/app (mobile)** → **justask/api (port 3000)**. The API reads the model ranking directly from Supabase; it no longer calls justask-router (since #17).
 - Two-tab navigation: Home (query interface) and Settings
+- 18+ age gate (`AgeGate.js`) wraps the whole app. The answer is stored in AsyncStorage (`justask.ageGate.v1`); "under 18" keeps the app locked.
+- Privacy and Terms screen (`PrivacyModal.js`, text in `src/legal/privacyText.js`), reachable from the age gate and from Settings.
 
 **Tech Stack (SDK 54):**
 | Package | Version |
@@ -25,10 +27,18 @@
 1. User types question in text input
 2. App checks local cache first (7-day TTL, 50MB limit)
 3. If cache miss, **mobile app** sends `POST /api/query` to **justask/api** at `https://justask-api.onrender.com`
-4. **justask/api** internally calls **justask-router** at `/best-models?limit=10` to get ranked model list
-5. **justask/api** tries models in rank order using the ranked fallback chain
-6. **justask/api** returns final response back to mobile app with: response, llm_used, category, response_time, model_rank, selection_score
-7. Response cached locally and displayed in chat bubble
+4. **justask/api** runs, in order (`src/routes/query.js`):
+   - Region block: HTTP 451 for the EU, EEA, UK, Switzerland and related territories (`middleware/regionBlock.js`)
+   - Token check, only if `API_AUTH_TOKEN` is set (`middleware/auth.js`)
+   - Per-IP rate limit, then query validation
+   - Keyword-based classification (`classification/`)
+5. **justask/api** gets the top 10 models from `justask."23_router-model-ranking"` (`routing/rankedModelSelector.js`): cached 5 minutes, 3-second timeout, last good copy on error, then a hardcoded last-resort chain (its model names are probably out of date)
+6. **justask/api** tries models in rank order (`failover/failover.js`). It skips a model that returned "limit reached" (HTTP 429) until its limit resets, and a provider over the local per-minute limit.
+7. **justask/api** returns: response, llm_used, model_name, model_rank, selection_score, category, response_time, confidence, failover_count
+8. Response cached locally and displayed in chat bubble
+
+**Region Block in the App:**
+- HTTP 451 is permanent: `APIClient.js` does not retry it, and `SyncManager.js` fails queued items without retry.
 
 **Offline Handling:**
 - Monitors network status via NetInfo
