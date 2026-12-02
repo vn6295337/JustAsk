@@ -6,8 +6,8 @@ This guide walks through deploying the JustAsk backend to Render (free tier).
 
 1. **GitHub Account** - Push code to GitHub
 2. **Render Account** - https://render.com (free tier)
-3. **Supabase Account** - For API key vault
-4. **API Keys** - Stored in Supabase Vault:
+3. **Supabase Account** - The API reads the model ranking from it
+4. **Provider API Keys** - Set as Render environment variables (see step 3):
    - Google Gemini API key
    - Groq API key
    - OpenRouter API key
@@ -67,7 +67,7 @@ git push origin main
    - **Environment:** `Node`
    - **Region:** `Oregon` (free tier)
    - **Branch:** `main`
-   - **Build Command:** `npm install` (auto-filled from render.yaml)
+   - **Build Command:** `npm install` (auto-filled from render.yaml). This also downloads the geo database the region block needs (see [Geo Database](#geo-database)).
    - **Start Command:** `npm start` (auto-filled from render.yaml)
    - **Plan:** `Free`
 
@@ -79,9 +79,13 @@ git push origin main
    |-----|-------|-------|
    | `SUPABASE_URL` | `https://your-project.supabase.co` | From Supabase dashboard |
    | `SUPABASE_KEY` | `your-public-anon-key` | Supabase Settings → API |
-   | `SELECTOR_SERVICE_URL` | `https://justask-router.onrender.com` | Model selector service |
+   | `GEMINI_API_KEY` | your Gemini key | Required in production |
+   | `GROQ_API_KEY` | your Groq key | Required in production |
+   | `OPENROUTER_API_KEY_2` or `OPENROUTER_API_KEY` | your OpenRouter key | Required in production; `_2` is preferred if both are set |
    | `NODE_ENV` | `production` | Set in render.yaml |
    | `PORT` | `3000` | Set in render.yaml |
+   | `API_AUTH_TOKEN` | a shared secret | Optional. If set, `/api/query` and `/api/queue/sync` require `Authorization: Bearer <token>` or `X-API-Key` |
+   | `CORS_ORIGINS` | comma-separated origins | Optional. Adds browser origins (for example a web build) to the allowlist |
 
 6. **Create Web Service**
    - Click "Create Web Service"
@@ -114,6 +118,8 @@ curl -X POST https://justask-api.onrender.com/api/query \
 # }
 ```
 
+From a blocked country (EU, EEA, UK, Switzerland and related territories), `/api/query` and `/api/queue/sync` return HTTP 451 with `"code": "REGION_BLOCKED"`. That is expected.
+
 ### 5. Record Backend URL
 
 Save the Render URL for app configuration:
@@ -123,6 +129,15 @@ Backend URL: https://justask-api.onrender.com
 ```
 
 This URL will be used in the React Native app (`.env` file in Phase 2).
+
+## Geo Database
+
+- `npm install` runs `scripts/fetch-geo-db.js` (postinstall). It downloads the DB-IP Lite country file (CC BY 4.0) for the current month, or the previous month if that fails, to `geo/dbip-country-lite.mmdb`. The `geo/` folder is gitignored.
+- Refresh it by hand with `npm run geo:fetch`.
+- The server loads it at startup. Without it the server exits with code 1, so it never runs without the region block.
+- Optional environment variables:
+  - `GEO_DB_PATH`: use a file at another path.
+  - `SKIP_GEO_FETCH=1`: skip the download (for offline installs). The server still needs the file to start.
 
 ## Auto-Deployment
 
@@ -153,6 +168,28 @@ Error: Cannot find module 'express'
 - Check `package.json` has all dependencies
 - Run `npm install` locally and commit `package-lock.json`
 - Push to GitHub and retry
+
+#### Build Fails: No Geo Database
+
+```
+[geo] FATAL: no geo database available
+```
+
+**Cause:** the DB-IP download failed for both the current and previous month.
+
+**Solution:**
+- Check that `https://download.db-ip.com` is reachable, then retry the deploy.
+
+#### Server Exits at Startup: Geo Database
+
+```
+[RegionBlock] FATAL: geo database failed to load
+```
+
+**Cause:** `geo/dbip-country-lite.mmdb` (or `GEO_DB_PATH`) is missing or unreadable, for example after an install with `SKIP_GEO_FETCH=1`.
+
+**Solution:**
+- Run `npm run geo:fetch`, or rebuild without `SKIP_GEO_FETCH`.
 
 #### 502 Bad Gateway
 
@@ -197,7 +234,7 @@ If you exceed provider rate limits:
 
 1. Render Dashboard → **justask-api** → **Settings**
 2. Click "Environment" tab
-3. Verify all 5 variables are listed (SUPABASE_URL, SUPABASE_KEY, SELECTOR_SERVICE_URL, NODE_ENV, PORT)
+3. Verify the required variables are listed: SUPABASE_URL, SUPABASE_KEY, GEMINI_API_KEY, GROQ_API_KEY, OPENROUTER_API_KEY_2 (or OPENROUTER_API_KEY), NODE_ENV, PORT
 4. If missing, add them manually
 
 ### Port Already in Use
@@ -216,17 +253,11 @@ This is already implemented.
 
 ### API Keys Not Loading
 
-If `callGemini()` returns "API key not found":
+If the logs show `API key for <provider> not found in environment variables`:
 
-1. Check Supabase credentials:
-   ```bash
-   # Local test
-   SUPABASE_URL=your-url SUPABASE_KEY=your-key npm run dev
-   curl http://localhost:3000/api/health
-   ```
-
-2. If works locally, issue is Render env vars
-3. Check Render Dashboard for correct SUPABASE_URL and SUPABASE_KEY
+1. In production, keys come only from environment variables (`src/utils/supabase.js`, `getApiKey`), not from Supabase.
+2. Check Render Dashboard → **Environment** for `GEMINI_API_KEY`, `GROQ_API_KEY` and `OPENROUTER_API_KEY_2` (or `OPENROUTER_API_KEY`).
+3. With `NODE_ENV=development`, missing keys fall back to placeholders, so provider calls fail instead.
 
 ## Next Steps
 
