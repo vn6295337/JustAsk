@@ -220,6 +220,8 @@ lovable-tagger: ^1.1.7              # Code tagging
 
 ## Project 4: justask-router
 
+> The ranking script and the AA benchmark refresh are still used. The Express server is no longer called by the API (since #17).
+
 ### Selector Service (Node.js)
 **Location**: `justask-router/selector-service/package.json`
 

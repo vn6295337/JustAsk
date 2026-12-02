@@ -52,7 +52,7 @@ Three components power the app behind the scenes:
 | Component | Function |
 |-----------|----------|
 | **justask-registry** | Daily ETL pipeline that aggregates model data from 3 providers. 37 stages required because each provider returns incompatible formats. |
-| **justask-router** | Real-time scoring engine that ranks models by performance, availability, and fit. Returns optimal model with fallback chain. |
+| **justask-router** | Ranking scripts: score models by quality, free-limit room, geography and license. The ranking is rebuilt and approved by hand; the API reads it and tries models in order. |
 | **justask-dashboard** | Dashboard that tracks model changes—additions, deprecations, rate limit updates. Provides visibility into the shifting landscape. |
 
 ---
@@ -62,7 +62,7 @@ Three components power the app behind the scenes:
 | Question | Result |
 |----------|--------|
 | Can we create a unified view from heterogeneous AI provider APIs? | Yes — but requires 37 pipeline stages and manual verification |
-| Can we rank models by real benchmark data in near real-time? | Yes — Artificial Analysis Intelligence Index integration |
+| Can we rank models by real benchmark data? | Yes — Artificial Analysis Intelligence Index, refreshed nightly; ranking rebuilt by hand |
 | Can we route intelligently? | Yes — multi-factor scoring with automatic failover |
 | Can users access AI without API keys or signup? | Yes — zero-config mobile app |
 | Does offline-first work for mobile AI? | Yes — local queue with auto-sync |
@@ -80,11 +80,11 @@ justask-registry (daily)
     ↓
 Supabase (Single Source of Truth)
     ↓
-    ├── justask-router (query-time)
+    ├── Ranking script (manual, human-approved)
     │       ↓
-    │       Multi-factor scoring + AA benchmarks
+    │       4-factor score + AA benchmarks → ranking table
     │       ↓
-    │       JustAsk App (user interface)
+    │       JustAsk API (reads ranking) → JustAsk App
     │
     └── justask-dashboard (visualization)
             ↓
@@ -146,17 +146,16 @@ Each provider presents unique data challenges:
 
 Having a catalog of models isn't enough. You need to decide which model to use for each query—and that decision should be intelligent, not random or hard-coded.
 
-justask-router turns model selection into a real-time optimization problem, balancing quality, speed, availability, and cost on every request.
+justask-router builds a model ranking offline. The owner reviews it, and the API reads it at query time and tries models in rank order. Per-request scoring was retired in #17.
 
 **Weighted Selection Score**
 
 | Factor | Weight | Source |
 |--------|--------|--------|
-| Intelligence Index | 35% | Artificial Analysis API |
-| Provider Latency | 25% | Pre-configured tier (Groq > Google > OpenRouter) |
-| Rate Limit Headroom | 25% | Real-time iterative calculation |
-| Geography | 10% | Model provider country |
-| License | 5% | Open-source preference |
+| Intelligence Index | 47% | Artificial Analysis Free API |
+| Free-Limit Room | 33% | Model's daily request limit / the largest one (unknown = 0.5) |
+| Geography | 13% | Model provider country |
+| License | 7% | Open-source preference |
 
 ---
 
@@ -170,10 +169,11 @@ JustAsk App removes all of that. Open the app, ask a question, get an answer.
 
 | Principle | Implementation |
 |-----------|----------------|
-| **No Data Collection** | All queries and responses stored locally on device. Nothing sent to cloud storage. |
+| **Minimal Data** | Chat history and cache stay on the device; the server stores no questions, answers or IP addresses. Questions are sent to third-party AI providers, and Google's free Gemini tier may use them to improve its products. |
+| **Adults, Outside Europe** | 18+ only. Not available in the EU, EEA, UK or Switzerland. |
 | **No Signup** | Completely anonymous. No accounts, no registration, no user IDs. |
 | **Zero Cost** | Free-tier providers only. No subscriptions, no credit cards. |
-| **No API Keys** | Users never see or manage credentials. Keys stored server-side in Supabase Vault. |
+| **No API Keys** | Users never see or manage credentials. Keys stored server-side as environment variables. |
 | **Offline-First** | Queries queue locally when offline. Auto-sync when connection restored. |
 | **Transparent** | Every response shows: which LLM answered, response time, whether it was cached. |
 
