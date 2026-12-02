@@ -5,7 +5,7 @@
 | Generated on         | 14-Nov-2026                                                                                                             |
 | Generated at         | 07:01 PM IST                                                                                                            |
 | Report status        | In Progress                                                                                                             |
-| Rechecked on         | 01-Dec-2026, against the repo and GitHub                                                                                |
+| Rechecked on         | 01-Dec-2026, against the repo and GitHub; updated 02-Dec-2026 after the follow-up session                               |
 | Report directory     | ~/JustAsk/docs/executive_briefings/                                                                                     |
 
 ---
@@ -21,12 +21,12 @@
 
 - Finding C1, the <u>Gemini free tier</u> terms breach, is fixed and merged to main.
 - Finding H1 is fixed and merged to main: the two servers are now one, and the ranking formula is corrected.
-- Finding H2, the sleeping free server, is handled with on-screen wake-up messages. That change is still awaiting review.
+- Finding H2, the sleeping free server, is handled with on-screen wake-up messages, merged to main on 02-Dec-2026.
 - Finding C2, usage limits, is explained, and the user's choice is pending.
 
 #### 1.3 Current State
 
-- Two of three pull requests are merged (see section 4).
+- All pull requests are merged (see section 4), including the follow-up work of 01–02 Dec (section 4a).
 - Several live checks remain, such as a <u>VPN</u> test of the Europe block.
 - The next decision is how to limit usage: personal access links, a bot check, or daily totals only.
 
@@ -138,16 +138,17 @@
 
 - C1 code merged to main. All new API tests passed, and a local test confirmed UK and German addresses were blocked.
 - Router merge and ranking formula on main. The new router-package tests passed, 114 of 114.
-- Wake-up messages built. App tests passed, 30 of 30.
+- Wake-up messages merged to main. App tests passed, 30 of 30.
+- Follow-up session: docs updated, two dashboard bugs fixed, backup models replaced, and the Google provider-name bug fixed (section 4a).
 
 #### 3.2 Pending
 
-- Review and merge PR #11. It must first be pointed at main, and 3 conflicts with main resolved: README.md, BUSINESS_README.md and justask/app/App.js.
+- Check the server logs after the latest deploys: which backup models were found, and whether the "unknown provider" errors stopped.
+- Check which provider names the ranking table stores.
 - Run the VPN test from a blocked country and expect the "not available" message.
+- Test the wake-up banner on a phone after the server has slept.
 - Flip the Groq and OpenRouter privacy switches in their websites.
-- Check the API logs for ranking-read errors.
-- Rebuild the ranking with the new formula, then review the top 10. Since PR #24, fewer models may qualify, so compare with the old top 10.
-- Update the outdated docs, starting with the setup guides and docs/index.md.
+- Rebuild the ranking, then review the top 10. Google models are now actually used, so the order in practice may change.
 - Suspend the old router server on Render.
 - Build the website version and record the demo video.
 
@@ -158,7 +159,7 @@
 
 #### 3.4 Next Action
 
-- The user picks a C2 option, and I write the table design for the other session.
+- The user reports the log and database checks, then picks a C2 option, and I write the table design for the other session.
 
 ## 4. Commits & Pull Requests
 
@@ -167,8 +168,23 @@
 | 8e2bed4, PR #9 | JustAsk | C1: Europe block, IP-free logs, OpenRouter no-training, age gate, privacy screen, README fixes | PR merged to main 2026-11-11 |
 | d045aba, PR #10 | JustAsk | Router merged into API, limit-reached memory, new ranking weights | PR merged into fix/c1-gemini-terms-compliance, not main |
 | PR #17 | JustAsk | Re-landed PR #10 on main; not made in this session | PR merged to main 2026-11-12 |
-| db819b7, PR #11 | JustAsk | Wake-up banner, wait timer, auto-send, sync waits for server | PR open; base branch is already merged, so it needs retargeting to main and 3 conflicts resolved |
+| PR #11 | JustAsk | Wake-up banner, wait timer, auto-send, sync waits for server | Rebased onto main and merged 2026-12-02 |
 | PR #24 | JustAsk | Model-to-benchmark link statuses; ranking script now ranks only linked models; not made in this session | PR merged to main 2026-11-14 |
+| PRs #25–#31 | JustAsk | Docs review: briefing files, setup guides, index, architecture and integrations rewrites, outdated docs, router docs archived | Merged 2026-12-02 |
+| PR #32 | JustAsk | Dashboard: direct links to pages other than the home page no longer return 404 | Merged 2026-12-02 |
+| PR #33 | JustAsk | Dashboard: /executive reads the live model table (it read a table that does not exist) | Merged 2026-12-02 |
+| PR #34 | JustAsk | Docs: provider keys are environment variables, not Supabase Vault | Merged 2026-12-02 |
+| PR #35 | JustAsk | Backup models are Gemma 4; stale default models removed | Merged 2026-12-02 |
+| PR #36 | JustAsk | Ranked Google models now reach the Gemini provider | Merged 2026-12-02 |
+| PR #37 | JustAsk | Backup Gemma models found at server start by name pattern | Merged 2026-12-02 |
+
+## 4a. Follow-Up Session (01–02 Dec 2026)
+
+- The docs folder was reviewed and brought up to date with the current system (PRs #25–#31).
+- Two dashboard bugs were fixed. Direct links to inner pages returned 404, and the executive page read a table that does not exist (PRs #32–#33).
+- The backup model list, used only when the ranking cannot be read, pointed at retired models. It now finds the newest free Gemma models at server start (PRs #35, #37).
+- A long-standing bug was found and fixed: models listed as "Google" in the ranking were never called (PR #36). This is confirmed from the code, not yet from the live data.
+- The wake-up messages (PR #11) were rebased onto main and merged.
 
 ## 5. How the Request Path Works Now
 
@@ -176,7 +192,7 @@
 - **Step 2, age gate:** the user confirms they are 18 or older.
 - **Step 3, question sent:** the app waits for the server if it is still waking.
 - **Step 4, region check:** the server looks up the country and returns 451 for blocked places.
-- **Step 5, ranking:** the server reads the ranked model list from Supabase, cached for 5 minutes.
+- **Step 5, ranking:** the server reads the ranked model list from Supabase, cached for 5 minutes. If it cannot, it uses backup Gemma models found at start-up.
 - **Step 6, answer:** the server tries models in rank order, skipping any that recently hit their limit.
 
 ## 6. Glossary
