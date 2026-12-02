@@ -33,7 +33,7 @@ justask/
 │  ├── Ranked model chain (read from Supabase)                │
 │  ├── Failover Chain (Primary → Secondary → Tertiary)        │
 │  └── Global Rate Limiting                                   │
-│           ↓ [Supabase Vault]                                │
+│           ↓ [Provider keys from env vars]                   │
 │  LLM Providers                                              │
 │  ├── Google Gemini (60 req/min, web search)                 │
 │  ├── Groq (30 req/min, ultra-fast)                          │
@@ -88,7 +88,7 @@ PORT=3000
 NODE_ENV=development
 ```
 
-**Note:** API keys for Gemini, Groq, OpenRouter are stored in Supabase Vault (server-side only).
+**Note:** API keys for Gemini, Groq and OpenRouter are server-side environment variables (`GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY_2` or `OPENROUTER_API_KEY`), set in Render. They are never in the app.
 
 ---
 
@@ -100,7 +100,7 @@ NODE_ENV=development
 | **Backend** | Node.js 18+ LTS (Express) | Stateless, Render-hosted |
 | **Database** | SQLite (mobile) | Offline queue + cache only |
 | **LLM APIs** | Gemini, Groq, OpenRouter | Free tiers, rate-limited |
-| **Secrets** | Supabase Vault | Server-side key management |
+| **Secrets** | Render environment variables | Server-side provider keys |
 | **Hosting** | Render (free tier) | Auto-deploy from GitHub |
 
 ---

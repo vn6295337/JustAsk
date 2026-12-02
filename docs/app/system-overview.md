@@ -91,6 +91,6 @@
 ## Security
 
 - HTTPS: Render-managed SSL
-- API Keys: Supabase Vault (server-side)
+- API Keys: Render environment variables (server-side)
 - Input validation: Length (1-2000), special chars
 - No hardcoded secrets in APK

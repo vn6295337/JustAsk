@@ -9,7 +9,7 @@ Node.js + Express backend for routing user queries to the most suitable free LLM
 - **Global Failover:** Primary → Groq → OpenRouter chain when provider unavailable
 - **Rate Limiting:** Enforces per-provider limits (60/min Gemini, 30/min Groq)
 - **Stateless Architecture:** No backend queueing; app handles offline retry
-- **Secure API Key Management:** Keys stored in Supabase Vault (server-side only)
+- **Secure API Key Management:** Provider keys are server-side environment variables, never in the app
 
 ## Tech Stack
 
@@ -52,7 +52,7 @@ PORT=3000
 NODE_ENV=development
 ```
 
-⚠️ **Important:** API keys are stored in Supabase Vault, NOT in `.env`. This keeps them server-side only and out of the APK.
+⚠️ **Important:** Provider API keys are environment variables (`GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY_2` or `OPENROUTER_API_KEY`). Locally, put them in `.env` (gitignored); in production, set them in Render. With `NODE_ENV=development`, missing keys fall back to placeholders and provider calls fail.
 
 ### 3. Verify Setup
 
@@ -186,8 +186,8 @@ Response
 - Clear node_modules: `rm -rf node_modules && npm install`
 
 **Issue:** API keys not working
-- Verify Supabase credentials in `.env`
-- Check Supabase Vault has keys stored
+- Check the provider key environment variables are set (see above)
+- Look for `API key for <provider> not found in environment variables` in the logs
 
 **Issue:** Slow responses
 - Render free tier has 15min idle timeout (first request slow)
