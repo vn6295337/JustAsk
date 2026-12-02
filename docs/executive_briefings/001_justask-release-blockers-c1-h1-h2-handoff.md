@@ -1,9 +1,9 @@
-# Handoff: JustAsk release blockers (C1, H1, H2 done or in review; C2 pending decision)
+# Handoff: JustAsk release blockers (C1, H1, H2 done; C2 pending decision)
 
 - Source session: 1a1b9ba0-8843-4995-a59f-07ca892a21b2
 - Transcript: not available (the file /home/vn6295337/.claude/projects/-home-vn6295337-JustAsk/1a1b9ba0-8843-4995-a59f-07ca892a21b2.jsonl no longer exists as of 2026-12-01). This handoff must stand alone.
 - Project directory: /home/vn6295337/JustAsk (GitHub vn6295337/JustAsk, default branch main)
-- Period: 2026-11-11 to 2026-11-14 (IST). Facts rechecked against the repo on 2026-12-01; documentation state updated 2026-12-02.
+- Period: 2026-11-11 to 2026-11-14 (IST), plus a follow-up session 2026-12-01 to 2026-12-02 (docs review, dashboard fixes, last-resort models, PR #11 merged). State below is as of 2026-12-02, main at ca1fe2c.
 - Status: In Progress
 - Accompanies: /home/vn6295337/JustAsk/docs/executive_briefings/001_justask-release-blockers-c1-h1-h2.md
 
@@ -24,11 +24,14 @@
 - /home/vn6295337/JustAsk/justask/app/src/components/PrivacyModal.js and justask/app/src/legal/privacyText.js: privacy text, reachable from the gate and from Settings. On main.
 - justask/app/src/services/APIClient.js and SyncManager.js: 451 is permanent; queued items fail without retry. On main.
 - README.md, BUSINESS_README.md, justask/README.md: privacy claims corrected. Router claims changed to a 4-factor, hand-approved ranking. On main.
-- justask/api/src/routing/rankedModelSelector.js: reads justask."23_router-model-ranking" via getSupabase() (exported from justask/api/src/utils/supabase.js). 5-minute cache, 3 s timeout, last-good fallback, then a hardcoded chain. On main via PR #17.
+- justask/api/src/routing/rankedModelSelector.js: reads justask."23_router-model-ranking" via getSupabase() (exported from justask/api/src/utils/supabase.js). 5-minute cache, 3 s timeout, last-good fallback, then the last-resort chain. toApiProvider() maps inference_provider 'Google' to 'gemini' (PR #36; before it, ranked Google models failed with "Unknown provider: google"). On main.
+- justask/api/src/routing/lastResort.js (PR #37): at startup, reads Google's and OpenRouter's model lists and keeps Google gemma-*-*-it (generateContent only) and OpenRouter google/gemma-*-*-it:free, ordered by version, then size, largest first; Google first. Pinned gemma-4-31b-it (Google) and google/gemma-4-31b-it:free (OpenRouter) are used if a list fails and kept last as backup. Logs "[LastResort] ...". Used only when the ranking cannot be read.
+- Providers (gemini.js, groq.js, openrouter.js) now require a model name; constants.MODELS and all default-model paths removed (PR #35).
+- justask-dashboard: vercel.json SPA rewrite, so direct links to /analytics and /executive work (PR #32). /executive (ModelsSSoT.tsx) reads justask."11_free-models-live" instead of the missing public.ai_models_discovery (PR #33); 58 models shown on the preview.
 - justask/api/src/rate-limiting/exhaustion.js plus errors.js retryAfterMsFrom: skips a model after a provider 429 until reset (Retry-After or X-RateLimit-Reset; default 60 s, max 24 h). Local limiter errors carry .local and do not mark. On main via PR #17.
 - justask-router/selector-service/scripts/db/populate_model_selection_score.js: weights 0.47/0.33/0.13/0.07. Room = rpd / max rpd; unknown = 0.5. Exports scoring functions; runs only when invoked directly. On main via PR #17. Main's copy also has the other session's staging-to-live change. PR #24 (merged 2026-11-14, after this handoff was written) changed it again: weights unchanged, but it now ranks only models whose table 21 status is linked or linked_effort_unknown, so a rebuild may rank a different set of models.
 - justask/api/render.yaml: SELECTOR_SERVICE_URL removed. On main.
-- Branch feat/server-wake-status (commit db819b7, PR #11, open): justask/app/src/services/ServerWake.js, justask/app/src/components/ServerStatusBanner.js, plus edits to HomeScreen.js, App.js, SyncManager.js, APIClient.js (health(timeoutMs); the timeout error keeps code), and tests serverWake.test.js and syncManager.test.js.
+- Wake-up status (PR #11, merged 2026-12-02 as ca1fe2c): justask/app/src/services/ServerWake.js, justask/app/src/components/ServerStatusBanner.js, plus edits to HomeScreen.js, App.js, SyncManager.js, APIClient.js. Not yet tested on a device.
 - justask-router/selector-service/scripts/db/drop_anon_write_policies.sql (obsolete; targeted the dropped ims schema): deleted; not in the tree as of 2026-12-01.
 
 ## Decisions and user preferences
@@ -43,6 +46,8 @@
 - Remove the speed factor; share its weight proportionally (user). Make free-limit room real (user).
 - H2: keep the free Render plan with sleep; show wake-up messages; no paid server, no keep-awake ping (user).
 - C2 options offered: 1 personal access links with per-code daily caps (recommended), 2 Cloudflare Turnstile plus caps, 3 global daily totals only. All include a persistent per-provider daily total. Awaiting the user's answer.
+- Dashboard /executive: keep the page and read table 11 (user, option 1). Output column shows output_modalities.
+- Last resort: keep one (not remove it); Gemma from Google then OpenRouter (user). Find the models by name pattern at startup, not a pinned version (user): Google gemma-*-*-it, OpenRouter adds :free; order by version then size (user accepted).
 - Preferences: simple English, one decision per message, recommendation first. The user wants to review PRs before merge. Another Claude session handles Supabase tables, so table changes go through it.
 
 ## Verified versus unverified
@@ -53,7 +58,9 @@
   - App tests: 23/23 on the C1 branch, 30/30 on feat/server-wake-status.
   - Local smoke test: health 200; UK IPv4 and German IPv6 got 451; logs showed only the country code.
   - Startup with a missing geo DB exited with code 1.
-  - PR #9 merged; PR #10 merged into fix/c1-gemini-terms-compliance; PR #17 merged to main; PR #11 open.
+  - PR #9 merged; PR #10 merged into fix/c1-gemini-terms-compliance; PR #17 merged to main; PRs #25 to #37 and #11 merged to main by 2026-12-02.
+  - 2026-12-02: API tests 135 passed, 6 failed (the same router.test.js failures as before); app tests 30/30 after rebasing PR #11 onto main.
+  - Dashboard: production /analytics and /executive return 200 after PR #32; the user saw 58 models on /executive in the PR #33 preview.
 - Unverified (with the check that settles each):
   - Render X-Forwarded-For hop count (trust proxy 1): VPN test from a blocked country after deploy.
   - Whether the API's SUPABASE_KEY can read justask."23_router-model-ranking": API logs for RankedModelSelector errors.
@@ -62,20 +69,30 @@
   - Expo SQLite on web (needs wasm Metro config and COOP/COEP headers): build and test the web version.
   - Render Starter price ($7/month): from a web search only.
   - Whether Render explicitly permits keep-alive pings: unverified (moot now).
+  - Whether ranked Google models were failing live: query select inference_provider, count(*) from justask."23_router-model-ranking" group by 1, or search Render logs for "Unknown provider".
+  - Which Gemma models startup discovery finds: Render log line "[LastResort]" after the next deploy.
+  - That the Gemini SDK call works for Gemma, and that OpenRouter finds a free Gemma host under data_collection 'deny': a test call to each.
+  - Wake-up banner on a real device: run the app after the server has slept.
+  - Dashboard /executive notice ("only stable models from North American and European companies"): compare with table 11.
 
 ## Open tasks
 
-1. Get the user's C2 choice. Then write the table design (daily counts; access codes for option 1) for the other Supabase session, and implement the API side.
-2. Retarget PR #11 to main (its base, fix/c1-gemini-terms-compliance, is already merged): gh pr edit 11 --base main. A trial merge with main (git merge-tree, rechecked 2026-12-02) gives 3 conflicts to resolve: README.md, BUSINESS_README.md, justask/app/App.js. GitHub's "MERGEABLE" status was against the old base, not main.
-3. User actions: VPN 451 test; flip the Groq ZDR and OpenRouter settings; check the API logs; rebuild the ranking (node scripts/db/populate_model_selection_score.js in justask-router/selector-service, with SUPABASE_SERVICE_KEY; since PR #24 only table 21 models with status linked or linked_effort_unknown are ranked, so compare the new top 10 with the old); suspend the justask-router service on Render.
+1. C2 (usage limits): get the user's choice (1 personal access links with per-code daily caps, recommended; 2 Cloudflare Turnstile plus caps; 3 global daily totals only). Then write the table design for the other Supabase session and implement the API side.
+2. User checks after the 2026-12-02 deploys:
+   - Render logs: "[LastResort]" (models found), "Unknown provider" (should stop after PR #36), "Error fetching ranked models" / "using hardcoded fallback".
+   - Supabase: inference_provider values in table 23 (query above).
+   - VPN test from a blocked country: expect HTTP 451 and the "not available" message (also settles the trust proxy hop count).
+   - Test the wake-up banner on a device after the server has slept.
+3. User actions in consoles and scripts:
+   - Turn on Groq Zero Data Retention and the OpenRouter no-training setting.
+   - Rebuild the ranking: node scripts/db/populate_model_selection_score.js in justask-router/selector-service, with SUPABASE_URL and SUPABASE_SERVICE_KEY. Since PR #24 only table 21 models with status linked or linked_effort_unknown are ranked, and since PR #36 Google models are actually called, so review the new top 10.
+   - Suspend the justask-router service on Render.
 4. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
 5. Follow-ups:
-   - A cleanup PR to delete the router server code.
-   - Done in PR #35: last resort is Gemma 4 31B (Google, then OpenRouter); stale per-provider default models removed.
-   - justask-dashboard/src/components/ModelsSSoT.tsx reads ai_models_discovery, which is not in the current schema; the page probably fails (unverified against the live DB).
-   - BUSINESS_README.md:74 still says API keys are stored in Supabase Vault; they are environment variables (getApiKey in justask/api/src/utils/supabase.js).
-   - justask/api/src/failover/failover.js comment still says the chain comes "from justask-router".
+   - A cleanup PR to delete the router server code (justask-router/selector-service/src); keep scripts/db.
    - For the other session: docs/database-map.md says the router serves /best-models to the API and that the ranking script reads table 10; the script reads 11 (populate_model_selection_score.js:157).
+   - Registry data: some table 11 rows have output_modalities "Unknown" (seen on /executive for Gemini 3.8 Live Extended Thinking).
+   - The 6 pre-existing failures are in src/routing/__tests__/router.test.js. No app code imports src/routing/router.js (checked 2026-12-02 by grep), so it and its test may be deletable.
 6. Remaining review findings not yet discussed: H3 live RLS check, H4 Edge Function key check, M1 to M4 (the other session is working on M1 and M3).
 
 ## Pitfalls
@@ -92,7 +109,7 @@
 - 8e2bed4, PR #9: C1 compliance. Merged to main 2026-11-11.
 - d045aba, PR #10: router merge and ranking formula. Merged into fix/c1-gemini-terms-compliance, not main.
 - PR #17 (not this session): re-landed PR #10 on main. Merged 2026-11-12.
-- db819b7, PR #11: wake-up status. Open; base fix/c1-gemini-terms-compliance; needs retargeting to main and 3 conflicts resolved (see open task 2).
+- PR #11: wake-up status. Rebased onto main (the old C1 commit 8e2bed4 on the branch caused the conflicts), retargeted to main, merged 2026-12-02 as ca1fe2c.
 - PR #24 (not this session): table 21 link statuses; also changed populate_model_selection_score.js. Merged to main 2026-11-14.
 - PRs #25 to #30 (docs review session, 2026-12-01 to 12-02): all merged to main 2026-12-02.
   - #25: this handoff and the briefing.
@@ -101,6 +118,14 @@
   - #28: app/app-how-it-works.md updated; architecture.md and integrations.md rewritten for the current system.
   - #29: overview, business, dependencies, directory-structure, registry/security corrected; integration-testing-plan marked historical.
   - #30: docs/router/01 to 10 moved to docs/archive/router/ with a README.
+- PRs #31 to #37 (same follow-up session), all merged to main 2026-12-02:
+  - #31: handoff update after the docs cleanup.
+  - #32: dashboard vercel.json SPA rewrite.
+  - #33: dashboard /executive reads table 11.
+  - #34: provider API keys are environment variables, not Supabase Vault (7 files).
+  - #35: last resort is Gemma 4 31B; stale default models removed.
+  - #36: ranked Google models routed to the Gemini provider.
+  - #37: last-resort Gemma models found at startup by name pattern.
 
 ## Documentation state (checked 2026-12-02)
 
@@ -111,6 +136,6 @@
 
 ## How to resume
 
-1. Run gh pr view 11, and git status in /home/vn6295337/JustAsk, to see the current state and any uncommitted files from another session.
-2. Ask the user for the C2 choice (1, 2 or 3), restating the three options in one line each.
-3. Retarget PR #11 to main if the user has not merged it, then resolve the 3 conflicts.
+1. Run git status and git log --oneline -3 in /home/vn6295337/JustAsk (main should be at ca1fe2c or later), and gh pr list for open PRs.
+2. Ask the user for the results of open task 2 (Render logs, table 23 values, VPN test), and whether the console settings in task 3 are done.
+3. Then ask for the C2 choice, restating the three options in one line each.
