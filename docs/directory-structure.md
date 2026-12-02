@@ -24,8 +24,8 @@ JustAsk/
 │   ├── src/pipelines/          # Google, Groq, OpenRouter pipelines
 │   └── tests/                  # Unit and integration tests
 │
-└── justask-router/             # Model selection service (Node.js)
-    └── selector-service/       # 5-factor scoring algorithm
+└── justask-router/             # Ranking scripts and benchmark refresh
+    └── selector-service/       # scripts/db: ranking (manual), AA refresh (CI); server retired
 ```
 
 ## Services
@@ -35,7 +35,7 @@ JustAsk/
 | API | `justask/api` | Node.js, Express | Render |
 | Mobile App | `justask/app` | React Native, Expo | Expo Go |
 | Dashboard | `justask-dashboard` | React, Vite | Vercel |
-| Router | `justask-router/selector-service` | Node.js | Render |
+| Router scripts | `justask-router/selector-service/scripts/db` | Node.js, Python | By hand / GitHub Actions (server on Render, not called since #17) |
 | Registry | `justask-registry` | Python | GitHub Actions |
 
 ## Database

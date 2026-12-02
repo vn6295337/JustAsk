@@ -1,5 +1,7 @@
 # JustAsk Platform Integration Testing Plan
 
+> **Historical record (executed 2025-12-31).** This plan tests the pre-2026-11 design: the API calling the justask-router server, the `public`/`ims` tables and the 5-factor formula. None of these is current. The router merged into the API in #17, the old tables were renamed into schema `justask` and the `ims` schema dropped (#7, #8), and the ranking now uses 4 factors. Current design: [architecture.md](./architecture.md) and [integrations.md](./integrations.md). The results below are not evidence about the current system.
+
 ## 1. Platform Architecture Overview
 
 ### Service Inventory
