@@ -5,6 +5,7 @@ import morgan from 'morgan';
 import config from './config.js';
 import queryRoutes from './routes/query.js';
 import { loadGeoDb } from './middleware/regionBlock.js';
+import { discoverLastResortModels } from './routing/lastResort.js';
 
 const app = express();
 
@@ -103,6 +104,8 @@ const NODE_ENV = config.nodeEnv;
 app.listen(PORT, () => {
   console.log(`Server running on http://localhost:${PORT}`);
   console.log(`Environment: ${NODE_ENV}`);
+  // Find the current Gemma models for the last-resort chain (pinned until done)
+  discoverLastResortModels();
 });
 
 export default app;
