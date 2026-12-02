@@ -39,7 +39,6 @@ export const config = {
   },
   // Application constants
   keywords: constants.KEYWORDS,
-  models: constants.MODELS,
   rateLimits: constants.RATE_LIMITS,
   queryCategories: constants.QUERY_CATEGORIES,
   providerNames: constants.PROVIDER_NAMES,

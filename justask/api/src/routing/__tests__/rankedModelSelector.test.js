@@ -52,15 +52,19 @@ describe('rankedModelSelector (direct Supabase read)', () => {
     expect(calls).toBe(1);
   });
 
-  test('database error with no cached ranking -> hardcoded fallback chain', async () => {
+  test('database error with no cached ranking -> last-resort Gemma chain', async () => {
     result = { data: null, error: { message: 'down' } };
     const chain = await getModelFallbackChain();
     expect(chain.every((m) => m.fallback)).toBe(true);
   });
 
-  test('empty table -> hardcoded fallback chain', async () => {
+  test('empty table -> last-resort Gemma chain', async () => {
     result = { data: [], error: null };
     const chain = await getModelFallbackChain();
     expect(chain.every((m) => m.fallback)).toBe(true);
+    expect(chain.map((m) => [m.provider, m.modelName])).toEqual([
+      ['gemini', 'gemma-4-31b-it'],
+      ['openrouter', 'google/gemma-4-31b-it:free'],
+    ]);
   });
 });

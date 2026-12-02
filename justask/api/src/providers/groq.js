@@ -22,7 +22,7 @@ const initializeGroq = async () => {
 /**
  * Call Groq API
  * @param {string} query - User query
- * @param {string} modelOverride - Optional model override (for compound models)
+ * @param {string} modelOverride - Model to call (required)
  * @returns {Promise<{response: string, model: string, usage: object}>}
  */
 export const callGroq = async (query, modelOverride = null) => {
@@ -31,7 +31,8 @@ export const callGroq = async (query, modelOverride = null) => {
       await initializeGroq();
     }
 
-    const model = modelOverride || config.models.groq;
+    const model = modelOverride;
+    if (!model) throw new ProviderError('groq', 'No model name given', 400);
 
     // Reduce max_tokens for compound models (they have stricter limits)
     const maxTokens = (model && model.includes('compound')) ? 1024 : 2048;
@@ -75,21 +76,6 @@ export const callGroq = async (query, modelOverride = null) => {
   }
 };
 
-/**
- * Test Groq connection
- */
-export const testGroq = async () => {
-  try {
-    const result = await callGroq('Say hello');
-    console.log('✅ Groq test successful:', result);
-    return true;
-  } catch (error) {
-    console.error('❌ Groq test failed:', error.message);
-    return false;
-  }
-};
-
 export default {
   callGroq,
-  testGroq,
 };

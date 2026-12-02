@@ -71,7 +71,7 @@
 4. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
 5. Follow-ups:
    - A cleanup PR to delete the router server code.
-   - Replace stale hardcoded fallback models in rankedModelSelector.js (llama-3.1-70b-versatile and others).
+   - Done in PR #35: last resort is Gemma 4 31B (Google, then OpenRouter); stale per-provider default models removed.
    - justask-dashboard/src/components/ModelsSSoT.tsx reads ai_models_discovery, which is not in the current schema; the page probably fails (unverified against the live DB).
    - BUSINESS_README.md:74 still says API keys are stored in Supabase Vault; they are environment variables (getApiKey in justask/api/src/utils/supabase.js).
    - justask/api/src/failover/failover.js comment still says the chain comes "from justask-router".

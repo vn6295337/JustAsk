@@ -32,7 +32,7 @@
    - Token check, only if `API_AUTH_TOKEN` is set (`middleware/auth.js`)
    - Per-IP rate limit, then query validation
    - Keyword-based classification (`classification/`)
-5. **justask/api** gets the top 10 models from `justask."23_router-model-ranking"` (`routing/rankedModelSelector.js`): cached 5 minutes, 3-second timeout, last good copy on error, then a hardcoded last-resort chain (its model names are probably out of date)
+5. **justask/api** gets the top 10 models from `justask."23_router-model-ranking"` (`routing/rankedModelSelector.js`): cached 5 minutes, 3-second timeout, last good copy on error, then a last-resort chain: Gemma 4 31B from Google, then from OpenRouter (`LAST_RESORT_MODELS`)
 6. **justask/api** tries models in rank order (`failover/failover.js`). It skips a model that returned "limit reached" (HTTP 429) until its limit resets, and a provider over the local per-minute limit.
 7. **justask/api** returns: response, llm_used, model_name, model_rank, selection_score, category, response_time, confidence, failover_count
 8. Response cached locally and displayed in chat bubble

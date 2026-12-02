@@ -9,25 +9,15 @@ import { ProviderError, toProviderError } from '../utils/errors.js';
  * @param {string} query - User query
  * @param {boolean} enableWebSearch - Enable web search for news queries
  * @param {string} queryType - Query classification type for model selection
- * @param {string} modelName - Explicit model (overrides query-type selection)
+ * @param {string} modelName - Model to call (required)
  * @returns {Promise<{response: string, model: string, usage: object}>}
  */
 export const callOpenRouter = async (query, enableWebSearch = false, queryType = null, modelName = null) => {
   try {
     const apiKey = await getApiKey('openrouter');
 
-    // Select model based on query type
-    let model = config.models.openrouter;
-
-    if (modelName) {
-      model = modelName;
-    } else if (queryType === 'financial_analysis') {
-      // Use GPT-OSS 120B for financial analysis (web search + reasoning for market data)
-      model = config.models.openaiGptOss120b;
-    } else if (queryType === 'business_news') {
-      // Use GPT-OSS 20B for news (web search + fast inference)
-      model = config.models.openaiGptOss20b;
-    }
+    const model = modelName;
+    if (!model) throw new ProviderError('openrouter', 'No model name given', 400);
 
     // Build request body
     const requestBody = {
@@ -92,21 +82,6 @@ export const callOpenRouter = async (query, enableWebSearch = false, queryType =
   }
 };
 
-/**
- * Test OpenRouter connection
- */
-export const testOpenRouter = async () => {
-  try {
-    const result = await callOpenRouter('Say hello');
-    console.log('✅ OpenRouter test successful:', result);
-    return true;
-  } catch (error) {
-    console.error('❌ OpenRouter test failed:', error.message);
-    return false;
-  }
-};
-
 export default {
   callOpenRouter,
-  testOpenRouter,
 };
