@@ -3,7 +3,7 @@
 - Source session: 1a1b9ba0-8843-4995-a59f-07ca892a21b2
 - Transcript: not available (the file /home/vn6295337/.claude/projects/-home-vn6295337-JustAsk/1a1b9ba0-8843-4995-a59f-07ca892a21b2.jsonl no longer exists as of 2026-12-01). This handoff must stand alone.
 - Project directory: /home/vn6295337/JustAsk (GitHub vn6295337/JustAsk, default branch main)
-- Period: 2026-11-11 to 2026-11-14 (IST). Facts rechecked against the repo on 2026-12-01.
+- Period: 2026-11-11 to 2026-11-14 (IST). Facts rechecked against the repo on 2026-12-01; documentation state updated 2026-12-02.
 - Status: In Progress
 - Accompanies: /home/vn6295337/JustAsk/docs/executive_briefings/001_justask-release-blockers-c1-h1-h2.md
 
@@ -66,10 +66,16 @@
 ## Open tasks
 
 1. Get the user's C2 choice. Then write the table design (daily counts; access codes for option 1) for the other Supabase session, and implement the API side.
-2. Retarget PR #11 to main (its base, fix/c1-gemini-terms-compliance, is already merged): gh pr edit 11 --base main. A trial merge with main (git merge-tree, 2026-12-01) gives 3 conflicts to resolve: README.md, BUSINESS_README.md, justask/app/App.js. GitHub's "MERGEABLE" status was against the old base, not main.
+2. Retarget PR #11 to main (its base, fix/c1-gemini-terms-compliance, is already merged): gh pr edit 11 --base main. A trial merge with main (git merge-tree, rechecked 2026-12-02) gives 3 conflicts to resolve: README.md, BUSINESS_README.md, justask/app/App.js. GitHub's "MERGEABLE" status was against the old base, not main.
 3. User actions: VPN 451 test; flip the Groq ZDR and OpenRouter settings; check the API logs; rebuild the ranking (node scripts/db/populate_model_selection_score.js in justask-router/selector-service, with SUPABASE_SERVICE_KEY; since PR #24 only table 21 models with status linked or linked_effort_unknown are ranked, so compare the new top 10 with the old); suspend the justask-router service on Render.
 4. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
-5. Follow-ups: a cleanup PR to delete the router server code; update docs/integrations.md and docs/api/backend.md; replace stale hardcoded fallback models in rankedModelSelector.js (llama-3.1-70b-versatile and others).
+5. Follow-ups:
+   - A cleanup PR to delete the router server code.
+   - Replace stale hardcoded fallback models in rankedModelSelector.js (llama-3.1-70b-versatile and others).
+   - justask-dashboard/src/components/ModelsSSoT.tsx reads ai_models_discovery, which is not in the current schema; the page probably fails (unverified against the live DB).
+   - BUSINESS_README.md:74 still says API keys are stored in Supabase Vault; they are environment variables (getApiKey in justask/api/src/utils/supabase.js).
+   - justask/api/src/failover/failover.js comment still says the chain comes "from justask-router".
+   - For the other session: docs/database-map.md says the router serves /best-models to the API and that the ranking script reads table 10; the script reads 11 (populate_model_selection_score.js:157).
 6. Remaining review findings not yet discussed: H3 live RLS check, H4 Edge Function key check, M1 to M4 (the other session is working on M1 and M3).
 
 ## Pitfalls
@@ -88,14 +94,20 @@
 - PR #17 (not this session): re-landed PR #10 on main. Merged 2026-11-12.
 - db819b7, PR #11: wake-up status. Open; base fix/c1-gemini-terms-compliance; needs retargeting to main and 3 conflicts resolved (see open task 2).
 - PR #24 (not this session): table 21 link statuses; also changed populate_model_selection_score.js. Merged to main 2026-11-14.
+- PRs #25 to #30 (docs review session, 2026-12-01 to 12-02): all merged to main 2026-12-02.
+  - #25: this handoff and the briefing.
+  - #26: geo DB step, provider keys as env vars, API_AUTH_TOKEN and CORS_ORIGINS in the setup docs.
+  - #27: docs/index.md links fixed; every doc listed.
+  - #28: app/app-how-it-works.md updated; architecture.md and integrations.md rewritten for the current system.
+  - #29: overview, business, dependencies, directory-structure, registry/security corrected; integration-testing-plan marked historical.
+  - #30: docs/router/01 to 10 moved to docs/archive/router/ with a README.
 
-## Documentation state (checked 2026-12-01)
+## Documentation state (checked 2026-12-02)
 
-- docs/executive_briefings/ (this file and the briefing) is not committed yet.
-- docs/index.md: 22 broken links to subfolders that do not exist.
-- About 23 docs still describe the retired router and about 12 the dropped ims schema; the old 5-factor formula appears in architecture.md, overview.md, directory-structure.md, integration-testing-plan.md.
-- Server setup docs (deployment.md, api/backend.md, contributing.md) did not explain the geo DB. npm install fetches it automatically; startup fails only if both downloads fail, SKIP_GEO_FETCH=1 is set, or GEO_DB_PATH is wrong. Documented in PR #26. (installation.md and quick-start.md are APK docs, not server setup.)
-- No doc covers the Europe block (451), the age gate, DB-IP credit or the privacy screen.
+- docs/ describes the current system after PRs #25 to #30; a link check found no broken relative links.
+- Router server, ims and /select-model mentions remain only where intended: "no longer used" notes, docs/archive/router/ (historical), docs/audit/ (2026-11-02 audit record), integration-testing-plan.md (marked historical), and database-map.md (other session; see open task 5).
+- The Europe block, age gate and privacy screen are covered in architecture.md, integrations.md, app/app-how-it-works.md and api/backend.md.
+- Not verified and left as is: business.md figures such as 50+ models and 37 pipeline stages.
 
 ## How to resume
 
