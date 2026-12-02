@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01 20:23:23 IST",
-    "total_models": 11,
+    "generated_at": "2026-12-03 02:06:47 IST",
+    "total_models": 10,
     "pipeline_stage": "B_filter_models"
   },
   "models": [
@@ -125,99 +125,20 @@
           "intelligence_index": 6,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 16.8,
-          "strategy_and_ops_index": 8.7,
-          "legal_index": 16.1,
+          "finance_and_accounting_index": 17,
+          "strategy_and_ops_index": 9,
+          "legal_index": 16,
           "healthcare_and_medical_index": null,
-          "engineering_index": 16.3,
+          "engineering_index": 16,
           "economics_index": 16,
           "cyber_index": null,
-          "openness_index": 38.9,
+          "openness_index": 39,
           "multilingual_index": null,
           "decision_index": null
         }
       },
       "reasoning": {
         "mandatory": true
-      }
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "hugging_face_id": null,
-      "name": "Particle AI: Particle-1 (free)",
-      "created": 1793207893,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 943718,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high"
       }
     },
     {
@@ -340,79 +261,79 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 877,
-            "win_rate": 18.7,
-            "rank": 30
+            "elo": 873,
+            "win_rate": 18.6,
+            "rank": 31
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1075,
-            "win_rate": 33.9,
-            "rank": 47
+            "elo": 1073,
+            "win_rate": 33.6,
+            "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1083,
-            "win_rate": 27.7,
-            "rank": 97
+            "elo": 1076,
+            "win_rate": 26.7,
+            "rank": 99
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1188,
-            "win_rate": 31.8,
+            "elo": 1187,
+            "win_rate": 31.5,
             "rank": 95
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1095,
-            "win_rate": 27.5,
+            "elo": 1096,
+            "win_rate": 27.8,
             "rank": 109
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1067,
-            "win_rate": 26.9,
-            "rank": 108
+            "elo": 1062,
+            "win_rate": 26.4,
+            "rank": 110
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112,
-            "win_rate": 25.8,
+            "elo": 1117,
+            "win_rate": 26.2,
             "rank": 78
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1144,
-            "win_rate": 32.8,
+            "elo": 1142,
+            "win_rate": 32.6,
             "rank": 88
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1206,
-            "win_rate": 34.5,
-            "rank": 93
+            "elo": 1203,
+            "win_rate": 34.3,
+            "rank": 95
           }
         ],
         "artificial_analysis": {
-          "intelligence_index": 13.6,
+          "intelligence_index": 14,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 26.7,
-          "strategy_and_ops_index": 21.8,
-          "legal_index": 25.3,
+          "finance_and_accounting_index": 27,
+          "strategy_and_ops_index": 22,
+          "legal_index": 25,
           "healthcare_and_medical_index": 21,
-          "engineering_index": 23.5,
-          "economics_index": 26.1,
+          "engineering_index": 23,
+          "economics_index": 26,
           "cyber_index": null,
-          "openness_index": 83.3,
+          "openness_index": 83,
           "multilingual_index": null,
           "decision_index": null
         }
@@ -476,17 +397,17 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 5.5,
+          "intelligence_index": 6,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 14.9,
-          "strategy_and_ops_index": 7.1,
-          "legal_index": 14.2,
+          "finance_and_accounting_index": 15,
+          "strategy_and_ops_index": 7,
+          "legal_index": 14,
           "healthcare_and_medical_index": 9,
-          "engineering_index": 15.5,
-          "economics_index": 14.8,
+          "engineering_index": 15,
+          "economics_index": 15,
           "cyber_index": null,
-          "openness_index": 83.3,
+          "openness_index": 83,
           "multilingual_index": null,
           "decision_index": null
         }
@@ -560,79 +481,79 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1088,
-            "win_rate": 33.8,
+            "elo": 1097,
+            "win_rate": 34.2,
             "rank": 44
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1093,
-            "win_rate": 37.7,
-            "rank": 92
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1099,
-            "win_rate": 39.2,
-            "rank": 62
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1184,
-            "win_rate": 35.3,
+            "elo": 1084,
+            "win_rate": 36.9,
             "rank": 97
           },
           {
             "arena": "models",
+            "category": "asciiart",
+            "elo": 1098,
+            "win_rate": 39.2,
+            "rank": 64
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1182,
+            "win_rate": 35,
+            "rank": 100
+          },
+          {
+            "arena": "models",
             "category": "dataviz",
-            "elo": 1135,
-            "win_rate": 37.3,
-            "rank": 93
+            "elo": 1136,
+            "win_rate": 37.4,
+            "rank": 94
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1109,
-            "win_rate": 35.3,
-            "rank": 92
+            "elo": 1101,
+            "win_rate": 34.5,
+            "rank": 93
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1111,
-            "win_rate": 31.9,
+            "elo": 1112,
+            "win_rate": 31.8,
             "rank": 80
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1121,
+            "elo": 1122,
             "win_rate": 35.3,
             "rank": 97
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180,
-            "win_rate": 34.4,
+            "elo": 1178,
+            "win_rate": 34.3,
             "rank": 104
           }
         ],
         "artificial_analysis": {
-          "intelligence_index": 11.8,
+          "intelligence_index": 12,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 24.2,
-          "strategy_and_ops_index": 15.3,
-          "legal_index": 22.6,
+          "finance_and_accounting_index": 24,
+          "strategy_and_ops_index": 15,
+          "legal_index": 23,
           "healthcare_and_medical_index": 18,
-          "engineering_index": 22.8,
-          "economics_index": 24.1,
-          "cyber_index": 13.1,
-          "openness_index": 83.3,
+          "engineering_index": 23,
+          "economics_index": 24,
+          "cyber_index": 13,
+          "openness_index": 83,
           "multilingual_index": null,
           "decision_index": null
         }
@@ -724,7 +645,7 @@
           "engineering_index": null,
           "economics_index": null,
           "cyber_index": null,
-          "openness_index": 55.6,
+          "openness_index": 56,
           "multilingual_index": null,
           "decision_index": null
         }
@@ -800,14 +721,14 @@
           "intelligence_index": 4,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 7.1,
-          "strategy_and_ops_index": 5.3,
-          "legal_index": 6.9,
+          "finance_and_accounting_index": 7,
+          "strategy_and_ops_index": 5,
+          "legal_index": 7,
           "healthcare_and_medical_index": null,
-          "engineering_index": 11.1,
-          "economics_index": 8.2,
+          "engineering_index": 11,
+          "economics_index": 8,
           "cyber_index": null,
-          "openness_index": 38.9,
+          "openness_index": 39,
           "multilingual_index": null,
           "decision_index": null
         }
@@ -882,17 +803,17 @@
       "benchmarks": {
         "design_arena": [],
         "artificial_analysis": {
-          "intelligence_index": 4.4,
+          "intelligence_index": 4,
           "coding_index": null,
           "agentic_index": null,
-          "finance_and_accounting_index": 8.2,
-          "strategy_and_ops_index": 6.9,
-          "legal_index": 7.3,
+          "finance_and_accounting_index": 8,
+          "strategy_and_ops_index": 7,
+          "legal_index": 7,
           "healthcare_and_medical_index": null,
-          "engineering_index": 11.9,
-          "economics_index": 9.5,
+          "engineering_index": 12,
+          "economics_index": 10,
           "cyber_index": null,
-          "openness_index": 38.9,
+          "openness_index": 39,
           "multilingual_index": null,
           "decision_index": null
         }

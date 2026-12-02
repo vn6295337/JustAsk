@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01 20:23:37 IST",
-    "total_models": 11,
+    "generated_at": "2026-12-03 02:07:01 IST",
+    "total_models": 10,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
   "models": [
@@ -30,20 +30,6 @@
       "enhanced_input_modalities": "text",
       "enhanced_output_modalities": "text",
       "standardized_input_modalities": "Text",
-      "standardized_output_modalities": "Text",
-      "google_enhancement_status": "no_google_model"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "original_name": "Particle AI: Particle-1 (free)",
-      "hugging_face_id": null,
-      "clean_model_name": "Particle-1",
-      "raw_input_modalities": "text, image",
-      "raw_output_modalities": "text",
-      "enhanced_input_modalities": "text, image",
-      "enhanced_output_modalities": "text",
-      "standardized_input_modalities": "Text, Image",
       "standardized_output_modalities": "Text",
       "google_enhancement_status": "no_google_model"
     },

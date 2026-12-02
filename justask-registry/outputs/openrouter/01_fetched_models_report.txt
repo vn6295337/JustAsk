@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-01 20:23:23 IST
+Generated: 2026-12-03 02:06:47 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 433
+  Total models: 432
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  88 models
@@ -221,6 +221,30 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5:batch
     - claude-sonnet-latest
 
+  Z.ai               :  22 models
+    - glm-4.5
+    - glm-4.5-air
+    - glm-4.5v
+    - glm-4.6
+    - glm-4.6v
+    - glm-4.7
+    - glm-4.7-flash
+    - glm-5
+    - glm-5-turbo
+    - glm-5.1
+    - glm-5.2
+    - glm-5.3
+    - glm-5.3-flash
+    - glm-5.3-flash:batch
+    - glm-5.3-flashx
+    - glm-5.3-flashx-legal
+    - glm-5.3-prime
+    - glm-5.3:batch
+    - glm-5.4
+    - glm-5v-turbo
+    - glm-flash-latest
+    - glm-latest
+
   Mistral            :  22 models
     - codestral-2508
     - codestral-2508:batch
@@ -244,29 +268,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - mixtral-8x22b-instruct
     - pixtral-large-2502
     - voxtral-small-24b-2507
-
-  Z.ai               :  21 models
-    - glm-4.5
-    - glm-4.5-air
-    - glm-4.5v
-    - glm-4.6
-    - glm-4.6v
-    - glm-4.7
-    - glm-4.7-flash
-    - glm-5
-    - glm-5-turbo
-    - glm-5.1
-    - glm-5.2
-    - glm-5.3
-    - glm-5.3-flash
-    - glm-5.3-flash:batch
-    - glm-5.3-flashx
-    - glm-5.3-flashx-legal
-    - glm-5.3-prime
-    - glm-5.3:batch
-    - glm-5v-turbo
-    - glm-flash-latest
-    - glm-latest
 
   DeepSeek           :  20 models
     - deepseek-chat
@@ -307,18 +308,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - muse-spark-open
     - muse-wonder
 
-  MoonshotAI         :  10 models
-    - kimi-k2-0905
-    - kimi-k2.5
-    - kimi-k2.6
-    - kimi-k2.7-code
-    - kimi-k3
-    - kimi-k3.1-pro
-    - kimi-k3.1-pro:batch
-    - kimi-k3:batch
-    - kimi-latest
-    - kimi-pro-latest
-
   NVIDIA             :  10 models
     - nemotron-3-nano-30b-a3b
     - nemotron-3-nano-omni-30b-a3b-reasoning:free
@@ -330,6 +319,17 @@ PROVIDER BREAKDOWN (Descending Order):
     - nemotron-3.5-super-vl
     - nemotron-3.5-super-vl:free
     - switchyard
+
+  MoonshotAI         :   9 models
+    - kimi-k2.5
+    - kimi-k2.6
+    - kimi-k2.7-code
+    - kimi-k3
+    - kimi-k3.1-pro
+    - kimi-k3.1-pro:batch
+    - kimi-k3:batch
+    - kimi-latest
+    - kimi-pro-latest
 
   SpaceXSI           :   9 models
     - grok-4.20
@@ -351,14 +351,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - hy4-flash
     - hy4-preview
 
-  inclusionAI        :   6 models
-    - ling-3.0-flash
-    - ling-3.0-flash-vl
-    - ling-3.1-flash
-    - ling-3.2-air
-    - ling-3.2-flash
-    - lingsante-3.1-air-vl
-
   AionLabs           :   6 models
     - aion-2.0
     - aion-3.0
@@ -366,6 +358,13 @@ PROVIDER BREAKDOWN (Descending Order):
     - aion-3.5
     - aion-3.5-mini
     - aion-rp-llama-3.1-8b
+
+  inclusionAI        :   5 models
+    - ling-3.0-flash
+    - ling-3.0-flash-vl
+    - ling-3.1-flash
+    - ling-3.2-air
+    - lingsante-3.1-air-vl
 
   Thinking Machines  :   5 models
     - inkling
@@ -454,10 +453,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - ernie-5.5-flash-preview:free
     - ernie-light-dt-1.0-intl
 
-  Particle AI        :   2 models
-    - particle-1
-    - particle-1:free
-
   PrismML            :   2 models
     - ternary-bonsai-2-27b
     - ternary-bonsai-2-9b
@@ -485,6 +480,9 @@ PROVIDER BREAKDOWN (Descending Order):
 
   Motif Technologies :   1 models
     - motif-3
+
+  Particle AI        :   1 models
+    - particle-1
 
   Recursive          :   1 models
     - flint-v1.0:free

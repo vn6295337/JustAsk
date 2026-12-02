@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01 20:23:36 IST",
-    "total_models": 11,
+    "generated_at": "2026-12-03 02:07:01 IST",
+    "total_models": 10,
     "pipeline_stage": "N_extract_raw_modalities"
   },
   "models": [
@@ -21,15 +21,6 @@
       "hugging_face_id": "LiquidAI/LFM3-1.7B",
       "clean_model_name": "LFM3-1.7B",
       "raw_input_modalities": "text",
-      "raw_output_modalities": "text"
-    },
-    {
-      "id": "particle-ai/particle-1:free",
-      "canonical_slug": "particle-ai/particle-1-20261027",
-      "original_name": "Particle AI: Particle-1 (free)",
-      "hugging_face_id": null,
-      "clean_model_name": "Particle-1",
-      "raw_input_modalities": "text, image",
       "raw_output_modalities": "text"
     },
     {

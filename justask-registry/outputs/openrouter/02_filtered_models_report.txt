@@ -1,34 +1,34 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-01 20:23:23 IST
+Generated: 2026-12-03 02:06:47 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
-  Total models processed: 433
-  Models passed all filters: 11
+  Total models processed: 432
+  Models passed all filters: 10
   Models excluded: 422
-  Success rate: 2.5%
+  Success rate: 2.3%
 
 STEP-BY-STEP FILTERING BREAKDOWN:
   Step 1 - Free Pricing Filter:
-    Input: 433 models
+    Input: 432 models
     Excluded: 419 models (non-free pricing)
-    Remaining: 14 models
+    Remaining: 13 models
 
   Step 2 - Billing Description Filter:
-    Input: 14 models
+    Input: 13 models
     Excluded: 0 models (billing requirements in description)
-    Remaining: 14 models
+    Remaining: 13 models
 
   Step 3 - Keyword Filter:
-    Input: 14 models
+    Input: 13 models
     Excluded: 3 models (preview/experimental/beta)
-    Remaining: 11 models
+    Remaining: 10 models
 
   Step 4 - Deduplication Filter:
-    Input: 11 models
+    Input: 10 models
     Excluded: 0 models (duplicates after (free) suffix normalization)
-    Final: 11 models
+    Final: 10 models
 
 ================================================================================
 STEP 1 - FREE PRICING FILTER RESULTS
@@ -102,13 +102,6 @@ PROVIDER: LIQUIDAI (1 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
-PROVIDER: PARTICLE AI (1 models)
---------------------------------------------------
-   1. Particle AI: Particle-1 (free)
-      ID: particle-ai/particle-1:free
-      Pricing: prompt=0, completion=0, request=N/A
-
-
 PROVIDER: RECURSIVE (1 models)
 --------------------------------------------------
    1. Recursive: Flint (free)
@@ -125,8 +118,8 @@ PROVIDER: OPENROUTER (1 models)
 
 ================================================================================
 FINAL SUMMARY:
-  Total providers: 7
-  Total models passed all filters: 11
+  Total providers: 6
+  Total models passed all filters: 10
   Models excluded by pricing: 419
   Models excluded by billing description: 0
   Models excluded by keywords: 3
