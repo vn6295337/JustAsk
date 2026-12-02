@@ -12,7 +12,6 @@ jest.unstable_mockModule('../../routing/rankedModelSelector.js', () => ({ getMod
 
 const { executeWithRankedFallback } = await import('../failover.js');
 const { ProviderError } = await import('../../utils/errors.js');
-const { default: config } = await import('../../config.js');
 const { _resetExhaustion } = await import('../../rate-limiting/exhaustion.js');
 
 const chain = [
@@ -65,11 +64,18 @@ describe('executeWithRankedFallback', () => {
     expect(r.error).not.toContain('boom');
   });
 
-  test('hardcoded fallback entries pass null modelName so provider defaults apply', async () => {
-    getModelFallbackChain.mockResolvedValue([{ provider: 'groq', modelName: 'stale-name', rank: 0, fallback: true }]);
-    callGroq.mockResolvedValue({ response: 'ok', model: 'default-model' });
-    await executeWithRankedFallback('q', 'business_news');
-    expect(callGroq.mock.calls[0][1]).toBe(config.models.groqCompound);
+  test('last-resort entries pass their model name; Google first, then OpenRouter', async () => {
+    getModelFallbackChain.mockResolvedValue([
+      { provider: 'gemini', modelName: 'gemma-4-31b-it', rank: 0, fallback: true },
+      { provider: 'openrouter', modelName: 'google/gemma-4-31b-it:free', rank: 0, fallback: true },
+    ]);
+    callGemini.mockRejectedValue(new ProviderError('gemini', 'down', 503));
+    callOpenRouter.mockResolvedValue({ response: 'ok', model: 'google/gemma-4-31b-it:free' });
+    const r = await executeWithRankedFallback('q', 'business_news');
+    expect(callGemini).toHaveBeenCalledWith('q', 'gemma-4-31b-it');
+    expect(callOpenRouter.mock.calls[0][3]).toBe('google/gemma-4-31b-it:free');
+    expect(r.success).toBe(true);
+    expect(r.llm_used).toBe('openrouter');
   });
 });
 

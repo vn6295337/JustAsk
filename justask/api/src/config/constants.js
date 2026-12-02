@@ -37,15 +37,6 @@ export const KEYWORDS = {
   ],
 };
 
-export const MODELS = {
-  gemini: 'models/gemini-2.0-flash',
-  groq: 'llama-3.1-8b-instant',
-  groqCompound: 'groq/compound',
-  openrouter: 'kwaipilot/kat-coder-pro:free',
-  openaiGptOss20b: 'openai/gpt-oss-20b',
-  openaiGptOss120b: 'openai/gpt-oss-120b',
-};
-
 export const RATE_LIMITS = {
   gemini: 60, // requests per minute
   groq: 30,

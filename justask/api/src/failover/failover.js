@@ -19,14 +19,8 @@ const executeProvider = async (provider, query, enableWebSearch = false, queryTy
     case config.providerNames.GEMINI:
       return await callGemini(query, modelName);
     case config.providerNames.GROQ:
-      // Use compound model for news and financial queries, standard for others
-      let groqModel = modelName || null;
-      if (!groqModel && (queryType === 'business_news' || queryType === 'financial_analysis')) {
-        groqModel = config.models.groqCompound;
-      }
-      return callGroq(query, groqModel);
+      return callGroq(query, modelName);
     case config.providerNames.OPENROUTER:
-      // For fallback: use GPT-OSS models for news/financial with browser search
       return await callOpenRouter(query, enableWebSearch, queryType, modelName);
     default:
       throw new Error(`Unknown provider: ${provider}`);
@@ -42,7 +36,7 @@ const executeProvider = async (provider, query, enableWebSearch = false, queryTy
  */
 export const executeWithRankedFallback = async (query, queryType = null) => {
   try {
-    // Get ranked model chain from justask-router
+    // Ranked chain from justask."23_router-model-ranking" (or the last-resort list)
     const modelChain = await getModelFallbackChain();
     const isNewsQuery = queryType === 'business_news';
 
@@ -52,8 +46,7 @@ export const executeWithRankedFallback = async (query, queryType = null) => {
 
     for (let i = 0; i < modelChain.length; i++) {
       const model = modelChain[i];
-      // Fallback entries let the provider pick its default model
-      const effectiveModel = model.fallback ? null : model.modelName;
+      const effectiveModel = model.modelName;
 
       // Skip a model that recently answered "limit reached", until it resets
       if (isExhausted(model.provider, effectiveModel)) {
@@ -76,8 +69,6 @@ export const executeWithRankedFallback = async (query, queryType = null) => {
           throw localErr;
         }
 
-        // Hardcoded fallback entries carry unverified model names: let the
-        // provider pick its configured/query-type model instead.
         const response = await executeProvider(
           model.provider,
           query,

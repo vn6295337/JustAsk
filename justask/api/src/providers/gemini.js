@@ -22,12 +22,13 @@ const initializeGemini = async () => {
 /**
  * Call Gemini API
  * @param {string} query - User query
- * @param {string} modelName - Model to call (defaults to config)
+ * @param {string} modelName - Model to call (required)
  * @returns {Promise<{response: string, model: string, usage: object}>}
  */
 export const callGemini = async (query, modelName = null) => {
-  const modelId = modelName || config.models.gemini;
+  const modelId = modelName;
   try {
+    if (!modelId) throw new ProviderError('gemini', 'No model name given', 400);
     if (!geminiClient) {
       await initializeGemini();
     }
@@ -70,21 +71,6 @@ export const callGemini = async (query, modelName = null) => {
   }
 };
 
-/**
- * Test Gemini connection
- */
-export const testGemini = async () => {
-  try {
-    const result = await callGemini('Say hello');
-    console.log('✅ Gemini test successful:', result);
-    return true;
-  } catch (error) {
-    console.error('❌ Gemini test failed:', error.message);
-    return false;
-  }
-};
-
 export default {
   callGemini,
-  testGemini,
 };

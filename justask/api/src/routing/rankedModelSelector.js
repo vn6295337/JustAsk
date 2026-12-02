@@ -59,6 +59,17 @@ export async function fetchRankedModels(limit = 10) {
 }
 
 /**
+ * Used only when the ranking cannot be read (Supabase error or timeout with
+ * no cached copy, or an empty table). Gemma 4 31B, first from Google directly,
+ * then from OpenRouter's free endpoint. Model IDs from the registry's provider
+ * lists of 2026-12-01; update them when Google retires this Gemma version.
+ */
+export const LAST_RESORT_MODELS = Object.freeze([
+  { provider: 'gemini', modelName: 'gemma-4-31b-it', rank: 0, fallback: true },
+  { provider: 'openrouter', modelName: 'google/gemma-4-31b-it:free', rank: 0, fallback: true },
+]);
+
+/**
  * Get model fallback chain from pre-computed rankings
  * Returns models in order of selection_score (highest first)
  * @returns {Promise<Array<{provider: string, modelName: string, rank: number}>>}
@@ -68,12 +79,7 @@ export async function getModelFallbackChain() {
 
   if (rankedModels.length === 0) {
     console.warn('[RankedModelSelector] No ranked models available, using hardcoded fallback');
-    // Last resort: providers use their configured default models
-    return [
-      { provider: 'groq', modelName: 'llama-3.1-70b-versatile', rank: 0, fallback: true },
-      { provider: 'gemini', modelName: 'gemini-2.5-flash', rank: 0, fallback: true },
-      { provider: 'openrouter', modelName: 'google/gemini-2.0-flash-exp:free', rank: 0, fallback: true }
-    ];
+    return LAST_RESORT_MODELS.map((m) => ({ ...m }));
   }
 
   // Normalize provider names to lowercase to match config.providerNames

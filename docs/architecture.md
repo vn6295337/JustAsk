@@ -97,7 +97,7 @@ graph TB
 2. Token check, only if `API_AUTH_TOKEN` is set.
 3. Per-IP rate limit, then query validation.
 4. Keyword-based classification.
-5. Top 10 models from `23_router-model-ranking`: cached 5 minutes, 3-second timeout, last good copy on error, then a hardcoded last-resort chain (its model names are probably out of date).
+5. Top 10 models from `23_router-model-ranking`: cached 5 minutes, 3-second timeout, last good copy on error, then a last-resort chain: Gemma 4 31B from Google (`gemma-4-31b-it`), then from OpenRouter (`google/gemma-4-31b-it:free`).
 6. Try models in rank order. Skip a model that returned HTTP 429 until its limit resets (Retry-After or X-RateLimit-Reset; default 60 s), and a provider over the local per-minute limit.
 7. Return the answer with model name, rank, selection score, category, response time and failover count.
 
