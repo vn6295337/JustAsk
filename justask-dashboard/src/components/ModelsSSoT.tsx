@@ -11,10 +11,9 @@ import {
   Menu,
   Eye,
   Calendar,
-  Zap,
   ArrowLeft
 } from 'lucide-react';
-import { supabase } from '@/integrations/supabase/client';
+import { justaskDb } from '@/integrations/supabase/client';
 
 export interface ModelRecord {
   provider: string;
@@ -115,9 +114,10 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
     try {
       setLoading(true);
       setError(null);
-      const response = await supabase
-        .from('ai_models_discovery')
-        .select('*')
+      // Same published list the home and analytics pages read
+      const response = await justaskDb
+        .from('11_free-models-live')
+        .select('id, inference_provider, model_provider, human_readable_name, license_name, rate_limits, provider_api_access, output_modalities, updated_at')
         .order('id', { ascending: false });
 
       if (response.error) {
@@ -139,19 +139,21 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
     }
   };
 
-  // Transform Supabase data to ModelRecord format
+  // Map justask."11_free-models-live" rows to ModelRecord.
+  // Every model in table 11 is on a free tier, so pricing is 'free'.
+  // taskType holds the output modalities (shown as "Output").
   const transformSupabaseData = (data: any[]): ModelRecord[] => {
     return data.map(item => ({
-      provider: item.provider || '',
-      modelName: item.model_name || '',
-      accessType: item.access_type || 'public',
-      license: item.license || '',
-      pricing: item.pricing || '',
+      provider: item.inference_provider || '',
+      modelName: item.human_readable_name || '',
+      accessType: 'public',
+      license: item.license_name || '',
+      pricing: 'free',
       providerApiAccess: item.provider_api_access || '',
-      lastUpdated: item.last_updated || item.updated_at || '',
-      modelOriginator: item.model_originator || item.provider || '',
+      lastUpdated: (item.updated_at || '').slice(0, 10),
+      modelOriginator: item.model_provider || item.inference_provider || '',
       rateLimits: item.rate_limits || '',
-      taskType: item.task_type || ''
+      taskType: item.output_modalities || ''
     }));
   };
 
@@ -161,47 +163,7 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
       return transformSupabaseData(rawData);
     }
 
-    if (!csv) {
-      // Fallback dataset
-      return [
-        {
-          provider: 'openrouter',
-          modelName: 'mistralai/mistral-7b-instruct:free',
-          accessType: 'public',
-          license: 'apache-2.0',
-          pricing: 'free',
-          providerApiAccess: '🔑 API Key Required',
-          lastUpdated: '2024',
-          modelOriginator: 'Mistral AI',
-          rateLimits: '20/min, 50/day',
-          taskType: 'conversational'
-        },
-        {
-          provider: 'google',
-          modelName: 'gemini-1.5-flash',
-          accessType: 'public',
-          license: 'proprietary',
-          pricing: 'free',
-          providerApiAccess: '🔑 API Key Required',
-          lastUpdated: 'May 2024',
-          modelOriginator: 'Google',
-          rateLimits: '15/min, 1M tokens/min',
-          taskType: 'conversational'
-        },
-        {
-          provider: 'mistral',
-          modelName: 'codestral-latest',
-          accessType: 'public',
-          license: 'mistral-non-production',
-          pricing: 'free',
-          providerApiAccess: '🔑 API Key Required',
-          lastUpdated: 'Jan 2025',
-          modelOriginator: 'Mistral AI',
-          rateLimits: '1 req/sec, 500K tokens/min',
-          taskType: 'code_generation'
-        }
-      ];
-    }
+    if (!csv) return [];
 
     const parsed = parseCSV(csv.trim());
     if (parsed.length === 0) return [];
@@ -305,18 +267,6 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
       id: 'all',
       label: 'All Models',
       filter: (models) => models,
-      icon: <Eye className="w-4 h-4" />
-    },
-    {
-      id: 'api-required',
-      label: 'API Key Required',
-      filter: (models) => models.filter(m => m.providerApiAccess.includes('API Key')),
-      icon: <Zap className="w-4 h-4" />
-    },
-    {
-      id: 'no-api',
-      label: 'No API Key',
-      filter: (models) => models.filter(m => !m.providerApiAccess.includes('API Key')),
       icon: <Eye className="w-4 h-4" />
     },
     {
@@ -620,7 +570,7 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
                     {/* Task Type Filter */}
                     <div>
                       <label className={`block text-sm font-medium ${baseClasses.text} mb-2`}>
-                        Task Types
+                        Output
                       </label>
                       <div className="space-y-2 max-h-32 overflow-y-auto">
                         {uniqueTaskTypes.map((taskType) => (
@@ -708,7 +658,7 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
                       { key: 'modelName', label: 'Model Name' },
                       { key: 'provider', label: 'Provider' },
                       { key: 'modelOriginator', label: 'Originator' },
-                      { key: 'taskType', label: 'Task Type' },
+                      { key: 'taskType', label: 'Output' },
                       { key: 'license', label: 'License' },
                       { key: 'pricing', label: 'Pricing' },
                       { key: 'lastUpdated', label: 'Updated' }
@@ -848,7 +798,8 @@ const ModelsSSoT: React.FC<{ csvData?: string }> = ({ csvData }) => {
               {Object.entries(selectedModel).map(([key, value]) => (
                 <div key={key}>
                   <dt className={`text-sm font-medium ${baseClasses.textMuted} mb-1`}>
-                    {key.replace(/([A-Z])/g, ' $1').replace(/^./, str => str.toUpperCase())}
+                    {({ taskType: 'Output', providerApiAccess: 'API Key Page' } as Record<string, string>)[key] ??
+                      key.replace(/([A-Z])/g, ' $1').replace(/^./, str => str.toUpperCase())}
                   </dt>
                   <dd className={`text-sm ${baseClasses.text}`}>
                     {value || 'N/A'}
