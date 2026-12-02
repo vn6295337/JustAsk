@@ -6,8 +6,8 @@ This guide walks through deploying the JustAsk backend to Render (free tier).
 
 1. **GitHub Account** - Push code to GitHub
 2. **Render Account** - https://render.com (free tier)
-3. **Supabase Account** - For API key vault
-4. **API Keys** - Stored in Supabase Vault:
+3. **Supabase Account** - The API reads the model ranking from it
+4. **Provider API Keys** - Set as Render environment variables (see step 3):
    - Google Gemini API key
    - Groq API key
    - OpenRouter API key
@@ -79,8 +79,13 @@ git push origin main
    |-----|-------|-------|
    | `SUPABASE_URL` | `https://your-project.supabase.co` | From Supabase dashboard |
    | `SUPABASE_KEY` | `your-public-anon-key` | Supabase Settings → API |
+   | `GEMINI_API_KEY` | your Gemini key | Required in production |
+   | `GROQ_API_KEY` | your Groq key | Required in production |
+   | `OPENROUTER_API_KEY_2` or `OPENROUTER_API_KEY` | your OpenRouter key | Required in production; `_2` is preferred if both are set |
    | `NODE_ENV` | `production` | Set in render.yaml |
    | `PORT` | `3000` | Set in render.yaml |
+   | `API_AUTH_TOKEN` | a shared secret | Optional. If set, `/api/query` and `/api/queue/sync` require `Authorization: Bearer <token>` or `X-API-Key` |
+   | `CORS_ORIGINS` | comma-separated origins | Optional. Adds browser origins (for example a web build) to the allowlist |
 
 6. **Create Web Service**
    - Click "Create Web Service"
@@ -229,7 +234,7 @@ If you exceed provider rate limits:
 
 1. Render Dashboard → **justask-api** → **Settings**
 2. Click "Environment" tab
-3. Verify all 4 variables are listed (SUPABASE_URL, SUPABASE_KEY, NODE_ENV, PORT)
+3. Verify the required variables are listed: SUPABASE_URL, SUPABASE_KEY, GEMINI_API_KEY, GROQ_API_KEY, OPENROUTER_API_KEY_2 (or OPENROUTER_API_KEY), NODE_ENV, PORT
 4. If missing, add them manually
 
 ### Port Already in Use
@@ -248,17 +253,11 @@ This is already implemented.
 
 ### API Keys Not Loading
 
-If `callGemini()` returns "API key not found":
+If the logs show `API key for <provider> not found in environment variables`:
 
-1. Check Supabase credentials:
-   ```bash
-   # Local test
-   SUPABASE_URL=your-url SUPABASE_KEY=your-key npm run dev
-   curl http://localhost:3000/api/health
-   ```
-
-2. If works locally, issue is Render env vars
-3. Check Render Dashboard for correct SUPABASE_URL and SUPABASE_KEY
+1. In production, keys come only from environment variables (`src/utils/supabase.js`, `getApiKey`), not from Supabase.
+2. Check Render Dashboard → **Environment** for `GEMINI_API_KEY`, `GROQ_API_KEY` and `OPENROUTER_API_KEY_2` (or `OPENROUTER_API_KEY`).
+3. With `NODE_ENV=development`, missing keys fall back to placeholders, so provider calls fail instead.
 
 ## Next Steps
 

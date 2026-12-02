@@ -71,7 +71,12 @@ SUPABASE_URL=<from Supabase>
 SUPABASE_KEY=<from Supabase>
 ```
 
+Required, API only (provider keys, read from the environment in production):
+- `GEMINI_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY_2` (or `OPENROUTER_API_KEY`)
+
 Optional, API only:
+- `API_AUTH_TOKEN`: if set, `/api/query` and `/api/queue/sync` require this token.
+- `CORS_ORIGINS`: extra browser origins, comma-separated.
 - `GEO_DB_PATH`: use a geo database at another path.
 - `SKIP_GEO_FETCH=1`: skip the download during `npm install`. The server still needs the file to start.
 
