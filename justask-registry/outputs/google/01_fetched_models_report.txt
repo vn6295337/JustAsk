@@ -1,20 +1,20 @@
 GOOGLE API MODELS FETCH REPORT
 ==================================================
 
-Generated: 2026-12-01 20:21:34 IST
-Total Models: 65
+Generated: 2026-12-03 02:04:37 IST
+Total Models: 67
 
 MODELS LIST:
 --------------------
- 1. models/gemini-2.5-flash
- 2. models/gemini-2.5-pro
- 3. models/gemini-2.5-flash-preview-tts
- 4. models/gemini-2.5-pro-preview-tts
- 5. models/gemma-4-26b-a4b-it
- 6. models/gemma-4-31b-it
- 7. models/gemini-flash-latest
- 8. models/gemini-flash-lite-latest
- 9. models/gemini-pro-latest
+ 1. models/gemini-2.5-flash-preview-tts
+ 2. models/gemini-2.5-pro-preview-tts
+ 3. models/gemma-4-26b-a4b-it
+ 4. models/gemma-4-31b-it
+ 5. models/gemini-flash-latest
+ 6. models/gemini-flash-lite-latest
+ 7. models/gemini-pro-latest
+ 8. models/gemini-2.5-pro
+ 9. models/gemini-2.5-flash
 10. models/gemini-2.5-flash-lite
 11. models/gemini-2.5-flash-image
 12. models/gemini-3-flash-preview
@@ -66,8 +66,10 @@ MODELS LIST:
 58. models/gemini-3.1-flash-live-preview
 59. models/gemini-3.8-live
 60. models/gemini-3.8-live-extended-thinking
-61. models/genie-4
-62. models/gemini-robotics-er-2-streaming-preview
-63. models/gemini-3.5-live-translate-preview
-64. models/lyria-realtime-exp
-65. models/gemini-decision-1
+61. models/gemini-4-live
+62. models/genie-4
+63. models/gemini-robotics-er-2-streaming-preview
+64. models/gemini-3.5-live-translate-preview
+65. models/gemini-4-live-translate
+66. models/lyria-realtime-exp
+67. models/gemini-decision-1
