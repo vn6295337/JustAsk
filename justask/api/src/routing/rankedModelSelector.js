@@ -59,6 +59,17 @@ export async function fetchRankedModels(limit = 10) {
 }
 
 /**
+ * Map the ranking's inference_provider (as the registry writes it: 'Google',
+ * 'Groq', 'OpenRouter') to config.providerNames. Google models are served by
+ * the Gemini provider, so 'google' becomes 'gemini' (the retired router did
+ * this in normalizeProviderName; the /best-models path never did).
+ */
+export function toApiProvider(provider) {
+  const p = String(provider || '').toLowerCase();
+  return p === 'google' ? 'gemini' : p;
+}
+
+/**
  * Used only when the ranking cannot be read (Supabase error or timeout with
  * no cached copy, or an empty table). Gemma 4 31B, first from Google directly,
  * then from OpenRouter's free endpoint. Model IDs from the registry's provider
@@ -82,9 +93,8 @@ export async function getModelFallbackChain() {
     return LAST_RESORT_MODELS.map((m) => ({ ...m }));
   }
 
-  // Normalize provider names to lowercase to match config.providerNames
   return rankedModels.map(m => ({
-    provider: m.provider.toLowerCase(),
+    provider: toApiProvider(m.provider),
     modelName: m.modelName,
     rank: m.rank,
     selectionScore: m.selectionScore,

@@ -20,7 +20,7 @@ jest.unstable_mockModule('../../utils/supabase.js', () => ({
   getApiKey: jest.fn(),
 }));
 
-const { fetchRankedModels, getModelFallbackChain, _resetSelectorCache } = await import(
+const { fetchRankedModels, getModelFallbackChain, _resetSelectorCache, toApiProvider } = await import(
   '../rankedModelSelector.js'
 );
 
@@ -66,5 +66,17 @@ describe('rankedModelSelector (direct Supabase read)', () => {
       ['gemini', 'gemma-4-31b-it'],
       ['openrouter', 'google/gemma-4-31b-it:free'],
     ]);
+  });
+});
+
+describe('toApiProvider', () => {
+  test("maps the registry's 'Google' to the gemini provider", () => {
+    expect(toApiProvider('Google')).toBe('gemini');
+    expect(toApiProvider('google')).toBe('gemini');
+  });
+  test('lowercases other providers and leaves gemini alone', () => {
+    expect(toApiProvider('Groq')).toBe('groq');
+    expect(toApiProvider('OpenRouter')).toBe('openrouter');
+    expect(toApiProvider('gemini')).toBe('gemini');
   });
 });
