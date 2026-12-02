@@ -10,7 +10,8 @@ JustAsk/
 │   ├── api/                    # API endpoints, schema, deployment
 │   ├── app/                    # Mobile app architecture
 │   ├── registry/               # Data pipeline docs
-│   └── router/                 # Model selection docs
+│   ├── router/                 # AA refresh test results
+│   └── archive/router/         # Retired router server docs (historical)
 │
 ├── justask/                    # Core product
 │   ├── api/                    # Backend API (Node.js/Express)

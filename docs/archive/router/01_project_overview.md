@@ -92,7 +92,7 @@ Build an intelligent, data-driven model selection service that dynamically selec
 - **Decision:** Microservice (separate service)
 - **Rationale:** Clean separation, independent deployment, reusable
 - **Trade-off:** Network latency acceptable for <100ms target
-- **Status (2026-11-10):** Under review. Proposed: merge into the JustAsk API as a module. See "Review: Microservice Decision (2026-11-10)" below and the open decisions in [product-spec.md](../product-spec.md).
+- **Status (2026-11-10):** Under review. Proposed: merge into the JustAsk API as a module. See "Review: Microservice Decision (2026-11-10)" below and the open decisions in [product-spec.md](../../product-spec.md).
 
 #### Review: Microservice Decision (2026-11-10)
 
