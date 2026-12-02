@@ -18,7 +18,7 @@
 - [API](#api) - Endpoint reference
 - [Database](#database) - Data model
 - [Registry](#registry) - Model discovery pipelines
-- [Router](#router) - Ranking scripts and the retired router server
+- [Router](#router) - Ranking scripts; archived router server docs
 - [Testing](#testing) - Test guides
 - [Deployment](#deployment) - Build & release
 - [Operations](#operations) - Config & troubleshooting
@@ -88,19 +88,11 @@
 ---
 
 ## Router
-*`justask-router` package: the ranking script and AA metrics refresh are still used. Its server is no longer called by the API (since #17); these docs predate that.*
+*`justask-router` package: the ranking script and AA metrics refresh are still used. Its server is no longer called by the API (since #17).*
 
-- [router/01_project_overview.md](./router/01_project_overview.md) - Project overview
-- [router/02_getting_started.md](./router/02_getting_started.md) - Getting started
-- [router/03_architecture.md](./router/03_architecture.md) - Architecture
-- [router/04_database_schema.md](./router/04_database_schema.md) - Database schema
-- [router/05_testing_strategy.md](./router/05_testing_strategy.md) - Testing strategy
-- [router/06_configuration.md](./router/06_configuration.md) - Configuration
-- [router/07_api_reference.md](./router/07_api_reference.md) - API reference
-- [router/08_migration_history.md](./router/08_migration_history.md) - Migration history
-- [router/09_selection_algorithm.md](./router/09_selection_algorithm.md) - Selection algorithm
-- [router/10_operations.md](./router/10_operations.md) - Operations
 - [router/aa-refresh-offline-tests.md](./router/aa-refresh-offline-tests.md) - AA metrics refresh: offline test results
+
+**Archived router server docs (historical):** [archive/router/README.md](./archive/router/README.md) - what changed and where the current docs are. Files: [01 overview](./archive/router/01_project_overview.md), [02 getting started](./archive/router/02_getting_started.md), [03 architecture](./archive/router/03_architecture.md), [04 database schema](./archive/router/04_database_schema.md), [05 testing](./archive/router/05_testing_strategy.md), [06 configuration](./archive/router/06_configuration.md), [07 API reference](./archive/router/07_api_reference.md), [08 migration history](./archive/router/08_migration_history.md), [09 selection algorithm](./archive/router/09_selection_algorithm.md), [10 operations](./archive/router/10_operations.md)
 
 ---
 
@@ -170,5 +162,6 @@ docs/
 ├── app/        (system-overview, app-how-it-works)
 ├── audit/      (2026-11-02 audit, one file per package)
 ├── registry/   (architecture, security)
-└── router/     (01-10 router docs, aa-refresh-offline-tests)
+├── router/     (aa-refresh-offline-tests)
+└── archive/router/  (retired router server docs, 01-10)
 ```
