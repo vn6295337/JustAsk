@@ -143,14 +143,17 @@
 
 #### 3.2 Pending
 
-- Check the server logs after the latest deploys: which backup models were found, and whether the "unknown provider" errors stopped.
-- Check which provider names the ranking table stores.
-- Run the VPN test from a blocked country and expect the "not available" message.
-- Test the wake-up banner on a phone after the server has slept.
-- Flip the Groq and OpenRouter privacy switches in their websites.
-- Rebuild the ranking, then review the top 10. Google models are now actually used, so the order in practice may change.
-- Suspend the old router server on Render.
-- Build the website version and record the demo video.
+Agreed order for the next session: checks and privacy settings first, then C2.
+
+1. Check the server logs after the latest deploys: which backup models were found, and whether the "unknown provider" errors stopped.
+2. Check which provider names the ranking table stores.
+3. Run the VPN test from a blocked country and expect the "not available" message.
+4. Test the wake-up banner on a phone after the server has slept.
+5. Turn on the Groq and OpenRouter privacy settings in their websites (not done yet).
+6. Decide C2, usage limits.
+7. Rebuild the ranking, then review the top 10. Google models are now actually used, so the order in practice may change.
+8. Suspend the old router server on Render.
+9. Build the website version and record the demo video.
 
 #### 3.3 Blockers
 

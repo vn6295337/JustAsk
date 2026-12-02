@@ -77,23 +77,25 @@
 
 ## Open tasks
 
-1. C2 (usage limits): get the user's choice (1 personal access links with per-code daily caps, recommended; 2 Cloudflare Turnstile plus caps; 3 global daily totals only). Then write the table design for the other Supabase session and implement the API side.
-2. User checks after the 2026-12-02 deploys:
+Order agreed with the user on 2026-12-02: run the checks and the privacy settings first, then C2.
+
+1. User checks after the 2026-12-02 deploys:
    - Render logs: "[LastResort]" (models found), "Unknown provider" (should stop after PR #36), "Error fetching ranked models" / "using hardcoded fallback".
    - Supabase: inference_provider values in table 23 (query above).
    - VPN test from a blocked country: expect HTTP 451 and the "not available" message (also settles the trust proxy hop count).
    - Test the wake-up banner on a device after the server has slept.
-3. User actions in consoles and scripts:
-   - Turn on Groq Zero Data Retention and the OpenRouter no-training setting.
+2. Privacy settings, not done yet (user confirmed 2026-12-02): turn on Groq Zero Data Retention and the OpenRouter no-training setting in their consoles.
+3. C2 (usage limits): get the user's choice (1 personal access links with per-code daily caps, recommended; 2 Cloudflare Turnstile plus caps; 3 global daily totals only). Then write the table design for the other Supabase session and implement the API side.
+4. User actions in scripts and consoles:
    - Rebuild the ranking: node scripts/db/populate_model_selection_score.js in justask-router/selector-service, with SUPABASE_URL and SUPABASE_SERVICE_KEY. Since PR #24 only table 21 models with status linked or linked_effort_unknown are ranked, and since PR #36 Google models are actually called, so review the new top 10.
    - Suspend the justask-router service on Render.
-4. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
-5. Follow-ups:
+5. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
+6. Follow-ups:
    - A cleanup PR to delete the router server code (justask-router/selector-service/src); keep scripts/db.
    - For the other session: docs/database-map.md says the router serves /best-models to the API and that the ranking script reads table 10; the script reads 11 (populate_model_selection_score.js:157).
    - Registry data: some table 11 rows have output_modalities "Unknown" (seen on /executive for Gemini 3.8 Live Extended Thinking).
    - The 6 pre-existing failures are in src/routing/__tests__/router.test.js. No app code imports src/routing/router.js (checked 2026-12-02 by grep), so it and its test may be deletable.
-6. Remaining review findings not yet discussed: H3 live RLS check, H4 Edge Function key check, M1 to M4 (the other session is working on M1 and M3).
+7. Remaining review findings not yet discussed: H3 live RLS check, H4 Edge Function key check, M1 to M4 (the other session is working on M1 and M3).
 
 ## Pitfalls
 
@@ -130,12 +132,13 @@
 ## Documentation state (checked 2026-12-02)
 
 - docs/ describes the current system after PRs #25 to #30; a link check found no broken relative links.
-- Router server, ims and /select-model mentions remain only where intended: "no longer used" notes, docs/archive/router/ (historical), docs/audit/ (2026-11-02 audit record), integration-testing-plan.md (marked historical), and database-map.md (other session; see open task 5).
+- Router server, ims and /select-model mentions remain only where intended: "no longer used" notes, docs/archive/router/ (historical), docs/audit/ (2026-11-02 audit record), integration-testing-plan.md (marked historical), and database-map.md (other session; see open task 6).
 - The Europe block, age gate and privacy screen are covered in architecture.md, integrations.md, app/app-how-it-works.md and api/backend.md.
 - Not verified and left as is: business.md figures such as 50+ models and 37 pipeline stages.
 
 ## How to resume
 
-1. Run git status and git log --oneline -3 in /home/vn6295337/JustAsk (main should be at ca1fe2c or later), and gh pr list for open PRs.
-2. Ask the user for the results of open task 2 (Render logs, table 23 values, VPN test), and whether the console settings in task 3 are done.
-3. Then ask for the C2 choice, restating the three options in one line each.
+1. Run git status and git log --oneline -3 in /home/vn6295337/JustAsk (main should be at b9af10c or later), and gh pr list for open PRs.
+2. Start with open task 1: ask the user for the Render log results and the table 23 query result, then the VPN and device tests.
+3. Then open task 2: confirm the Groq and OpenRouter privacy settings are on.
+4. Then ask for the C2 choice (open task 3), restating the three options in one line each.
