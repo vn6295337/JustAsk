@@ -25,7 +25,7 @@
 
 **Query Flow:**
 1. User types question in text input
-2. App checks local cache first (7-day TTL, 50MB limit)
+2. App checks local cache first (7-day TTL, 50MB limit). Time-sensitive queries (today, latest, news, price, stock, weather and similar words) skip the cache.
 3. If cache miss, **mobile app** sends `POST /api/query` to **justask/api** at `https://justask-api.onrender.com`
 4. **justask/api** runs, in order (`src/routes/query.js`):
    - Region block: HTTP 451 for the EU, EEA, UK, Switzerland and related territories (`middleware/regionBlock.js`)
@@ -35,16 +35,22 @@
 5. **justask/api** gets the top 10 models from `justask."23_router-model-ranking"` (`routing/rankedModelSelector.js`): cached 5 minutes, 3-second timeout, last good copy on error, then a last-resort chain of Gemma models found at startup from Google's and OpenRouter's model lists (`routing/lastResort.js`)
 6. **justask/api** tries models in rank order (`failover/failover.js`). It skips a model that returned "limit reached" (HTTP 429) until its limit resets, and a provider over the local per-minute limit.
 7. **justask/api** returns: response, llm_used, model_name, model_rank, selection_score, category, response_time, confidence, failover_count
-8. Response cached locally and displayed in chat bubble
+8. Response cached locally (except `business_news` and `financial_analysis` answers) and displayed in chat bubble
 
 **Region Block in the App:**
 - HTTP 451 is permanent: `APIClient.js` does not retry it, and `SyncManager.js` fails queued items without retry.
 
 **Offline Handling:**
 - Monitors network status via NetInfo
-- If API fails, query saved to offline queue in SQLite
+- If the API call fails at the network level, the query is saved to the offline queue in SQLite; 4xx and 5xx errors are shown to the user instead
 - Auto-syncs queued queries when connection restored
 - Shows "No internet connection" banner when offline
+
+**Server Wake-Up:**
+- Before sending, if the server has not answered in the last 10 minutes, `ServerWake.js` runs a health check. With no answer after 3 s, `ServerStatusBanner.js` shows "Waiting for the server to wake up… (m:ss)". It gives up after 90 s.
+
+**Theme:**
+- Light/dark theme setting, saved in AsyncStorage (`src/theme/ThemeContext.js`)
 
 **Caching System:**
 - Hash-based query cache (FNV-1a algorithm)
@@ -68,9 +74,9 @@
 
 ## Key Implementation Details
 
-### Keyboard Handling (Android)
+### Keyboard Handling
 The input bar stays visible above the keyboard using:
-- Keyboard event listeners (`keyboardDidShow`/`keyboardDidHide`)
+- Keyboard event listeners: `keyboardDidShow`/`keyboardDidHide` on Android, `keyboardWillShow`/`keyboardWillHide` on iOS
 - Absolute positioning for input section with dynamic `bottom` value
 - FlatList with dynamic `paddingBottom` to account for input + keyboard height
 
@@ -79,10 +85,12 @@ The input bar stays visible above the keyboard using:
 const [keyboardHeight, setKeyboardHeight] = useState(0);
 
 useEffect(() => {
-  const showSub = Keyboard.addListener('keyboardDidShow', (e) => {
+  const showEvent = Platform.OS === 'ios' ? 'keyboardWillShow' : 'keyboardDidShow';
+  const hideEvent = Platform.OS === 'ios' ? 'keyboardWillHide' : 'keyboardDidHide';
+  const showSub = Keyboard.addListener(showEvent, (e) => {
     setKeyboardHeight(e.endCoordinates.height);
   });
-  const hideSub = Keyboard.addListener('keyboardDidHide', () => {
+  const hideSub = Keyboard.addListener(hideEvent, () => {
     setKeyboardHeight(0);
   });
   return () => { showSub.remove(); hideSub.remove(); };
