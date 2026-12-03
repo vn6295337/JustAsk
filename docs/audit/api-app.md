@@ -2,6 +2,14 @@
 
 Static review, 2026-11-02. Paths relative to `justask/`.
 
+## Status as of 2026-12-03
+
+The record below is kept as written. Spot-checked against the code:
+
+- **Fixed:** auth and inbound limits (`middleware/auth.js`, per-IP limiter); `/queue/sync` capped at 20 per batch with a 20 s budget and one sync at a time; `modelName` passed to providers; empty completions throw 502; queue entries marked `failed` after 3 attempts; time-sensitive, news and financial queries not cached; only network errors queue; `nodeEnv` defaults to production; no literal `'*'` in CORS; `allowBackup: false`; generic 5xx messages; cache size counted in UTF-8 bytes; ranking fetch has a 3 s timeout and 5 min cache.
+- **Fixed differently:** the HTML check (script and iframe tags, event-handler attributes inside a tag) now runs on both `/query` and `/queue/sync`, and no longer rejects text like "region=EU" (`middleware/validate.js`).
+- Findings not listed here were not rechecked.
+
 ## High
 - `api/src/index.js:49`, `routes/query.js:14,68` — no auth, no inbound rate limiting; `checkRateLimit` (limiter.js) never called; `config.rateLimits` unused. Quota/billing drain.
 - `routes/query.js:77-118`, `middleware/validate.js:113` — `/queue/sync` allows 100 sequential LLM calls × up to 3 providers per request; single Render instance. `express.json()` 100kb default (`index.js:37`) rejects legitimate 200kb batches (413).

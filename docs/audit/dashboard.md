@@ -2,6 +2,15 @@
 
 Static review, 2026-11-02. Paths relative to `justask-dashboard/`.
 
+## Status as of 2026-12-03
+
+The record below is kept as written. Spot-checked against the code:
+
+- **Fixed:** `ModelCountLineGraph.tsx` no longer writes snapshots; table 30 is written by `public.collect_daily_analytics()` (`database/applied/2026-11-10_05_analytics-functions-new-names.sql`). `client.ts` throws when `VITE_SUPABASE_URL` or `VITE_SUPABASE_ANON_KEY` is missing. `test.txt` is gone.
+- **Open:** the `model_validations` anon write policy is not removed by any applied migration.
+- **Renamed:** the dashboard now reads only `11_free-models-live` and `30_analytics-daily-model-counts`.
+- Findings not listed here were not rechecked.
+
 ## High
 - `supabase/migrations/20250719…sql:19-23` — `model_validations` has `FOR ALL USING (true)`; anon key can insert/update/delete. Table is unused by any code.
 - `supabase/migrations/20250902000000_create_analytics_history.sql:21-65` — public insert policy + `SECURITY DEFINER` RPC `insert_analytics_snapshot` with no `search_path`, auth, or validation.
