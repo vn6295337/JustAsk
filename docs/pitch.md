@@ -61,13 +61,13 @@ This initiative is already de-risked through execution. In addition to strategic
 The prototype is a mobile app designed to make all AI complexity invisible to the user:
 
 * Open the app and ask a question
-* The system automatically selects the best available **100% free-to-use** AI model
+* The system automatically selects the best available **free** AI model, from a ranked list that the registry builds from free models only
 * Responses include automatic failover if a provider is unavailable
 * The app is offline-first: queries queue locally and sync when connectivity is restored
 
 There is no signup, no API key management, and no provider selection exposed to the user.
 
-This working prototype proves that intelligent multi-provider routing, abstraction, and resilience are not aspirational—they function today in real conditions. It validates the architectural approach, accelerates time-to-value, and materially reduces execution risk for enterprise rollout.
+This working prototype proves that intelligent multi-provider routing, abstraction, and resilience are not aspirational—they function today in real conditions. Each request is routed live; the model ranking it follows is rebuilt and approved by hand. It validates the architectural approach, accelerates time-to-value, and materially reduces execution risk for enterprise rollout.
 
 ---
 
@@ -91,8 +91,8 @@ The initiative has been designed with enterprise realities in mind:
 
 * **Data and model volatility** – Mitigated through centralized curation, validation, and visibility into provider changes.
 * **Adoption risk** – Reduced by making the platform simpler than direct provider usage, not more complex.
-* **Governance and compliance** – Strengthened through a single control point for approved models, licenses, and usage policies.
-* **Operational reliability** – Addressed through built-in failover, capacity awareness, and monitoring rather than hard-coded dependencies.
+* **Governance and compliance** – Strengthened through a single control point for approved models and licenses, with per-IP usage limits and an optional access token.
+* **Operational reliability** – Addressed through built-in failover and capacity awareness rather than hard-coded dependencies. Failure alerting is not built yet.
 
 By centralizing complexity, the platform reduces risk overall rather than introducing it.
 

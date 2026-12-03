@@ -51,7 +51,7 @@ Three components power the app behind the scenes:
 
 | Component | Function |
 |-----------|----------|
-| **justask-registry** | Daily ETL pipeline that aggregates model data from 3 providers. 37 stages required because each provider returns incompatible formats. |
+| **justask-registry** | Daily ETL pipeline that aggregates model data from 3 providers. 38 stages required because each provider returns incompatible formats. |
 | **justask-router** | Ranking scripts: score models by quality, free-limit room, geography and license. The ranking is rebuilt and approved by hand; the API reads it and tries models in order. |
 | **justask-dashboard** | Dashboard that tracks model changes—additions, deprecations, rate limit updates. Provides visibility into the shifting landscape. |
 
@@ -61,7 +61,7 @@ Three components power the app behind the scenes:
 
 | Question | Result |
 |----------|--------|
-| Can we create a unified view from heterogeneous AI provider APIs? | Yes — but requires 37 pipeline stages and manual verification |
+| Can we create a unified view from heterogeneous AI provider APIs? | Yes — but requires 38 pipeline stages and manual verification |
 | Can we rank models by real benchmark data? | Yes — Artificial Analysis Intelligence Index, refreshed nightly; ranking rebuilt by hand |
 | Can we route intelligently? | Yes — multi-factor scoring with automatic failover |
 | Can users access AI without API keys or signup? | Yes — zero-config mobile app |
@@ -74,7 +74,7 @@ Three components power the app behind the scenes:
 ```
 justask-registry (daily)
     ↓
-    37-stage ETL pipeline
+    38-stage ETL pipeline
     ↓
     Manual verification
     ↓
@@ -96,10 +96,10 @@ Supabase (Single Source of Truth)
 ## Why This Matters
 
 ### No More Provider Lock-In
-The system abstracts provider-specific details into a **unified abstraction layer**. When a better model launches on any provider, it automatically becomes available. No code changes. No migration project. The intelligent selector routes to it based on merit.
+The system abstracts provider-specific details into a **unified abstraction layer**. When a better model launches on any provider, the daily pipeline picks it up. No code changes. No migration project. Users get it after two manual steps: the owner publishes the provider's list (`registry-<provider>-deploy.yml`) and reruns the ranking script (`populate_model_selection_score.js`). The API then tries it by rank.
 
 ### No More Manual Research
-The daily pipeline eliminates the "which model should I use?" research loop. Current data on 50+ models, updated automatically, with performance benchmarks from independent sources.
+The daily pipeline eliminates the "which model should I use?" research loop. Current data on 50+ models, fetched daily, with performance benchmarks from independent sources. Publishing the list and rebuilding the ranking are manual.
 
 ### No More API Key Management
 End users never deal with API credentials, rate limits, or provider accounts. The system handles authentication, fallback, and retry logic internally.
@@ -130,13 +130,13 @@ justask-registry creates that unified view—aggregating, normalizing, and valid
 | **Silent Fallbacks** | When parsing fails, provider defaults applied invisibly |
 | **Manual Gates Required** | "Preview" status not detectable from API—requires human testing |
 
-#### Why 37 Pipeline Stages Exist
+#### Why 38 Pipeline Stages Exist
 
 Each provider presents unique data challenges:
 
-- **OpenRouter (19 stages)**: Rich API, but license info scattered across HuggingFace. Requires cross-referencing external sources.
+- **OpenRouter (21 stages)**: Rich API, but license info scattered across HuggingFace. Requires cross-referencing external sources.
 - **Google (8 stages)**: API returns model names only—modalities require web scraping from documentation pages.
-- **Groq (10 stages)**: No structured API exists. Everything scraped from HTML tables using Selenium.
+- **Groq (9 stages)**: No structured API exists. Everything scraped from HTML tables using Selenium.
 
 ---
 
