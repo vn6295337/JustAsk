@@ -92,7 +92,15 @@ Order agreed with the user on 2026-12-02: run the checks and the privacy setting
 5. Build the website version: expo web export, Vercel project, add the origin to the API's CORS_ORIGINS, expo-sqlite web setup. Then the demo video.
 6. Follow-ups:
    - A cleanup PR to delete the router server code (justask-router/selector-service/src); keep scripts/db.
-   - For the other session: docs/database-map.md says the router serves /best-models to the API and that the ranking script reads table 10; the script reads 11 (populate_model_selection_score.js:157).
+   - For the other session, database doc drift (EGM drift report, 2026-12-03):
+     - docs/database-map.md line 19: the ranking script reads tables 11, 21, 20 and 22, not 10 (justask-router/selector-service/scripts/db/populate_model_selection_score.js:144, 157, 176, 195); this also breaks the line 14 rule that only CI reads table 10.
+     - docs/database-map.md lines 20 and 37: the API reads 23_router-model-ranking directly (justask/api/src/routing/rankedModelSelector.js:12, 32-38); the router's /best-models does not serve it.
+     - docs/database-map.md lines 17 and 35: the nightly refresh also rebuilds table 21 (.github/workflows/refresh-aa-performance-metrics.yml:40-45; justask-registry/src/utils/model_aa_mapping.py:3, 18, 44).
+     - docs/database-map.md lines 28, 34-36: the router is listed as a reader of tables 11, 20, 21 and 22; the API no longer calls it (rankedModelSelector.js:1-7), so the only remaining reader is the manual ranking script.
+     - docs/database-map.md line 15: the duplicate check is on (inference_provider, provider_slug), and the 20% limit can be changed with PUBLISH_MAX_DROP_PCT (justask-registry/src/utils/publish_gate.py:20, 27-28, 68-72).
+     - docs/database-map.md lines 21 and 43, docs/database-tables.md lines 80 and 203: the pg_cron job that writes table 30 (daily-analytics-collection) has no cron.schedule call in the repo; only the functions exist (database/applied/2026-11-10_05_analytics-functions-new-names.sql:4).
+     - docs/database-map.md line 3: "Updated 2026-11-11" predates PR #17, when the API stopped calling the router.
+     - docs/database-tables.md line 81: the dashboard re-reads table 11 every 5 minutes (justask-dashboard/src/components/AiModelsVisualization.tsx:293, src/pages/Analytics.tsx:78), and a third reader is missing: ModelsSSoT.tsx:119 on the /executive route (App.tsx:25).
    - Registry data: some table 11 rows have output_modalities "Unknown" (seen on /executive for Gemini 3.8 Live Extended Thinking).
    - The 6 pre-existing failures are in src/routing/__tests__/router.test.js. No app code imports src/routing/router.js (checked 2026-12-02 by grep), so it and its test may be deletable.
 7. Remaining review findings not yet discussed: H3 live RLS check, H4 Edge Function key check, M1 to M4 (the other session is working on M1 and M3).
