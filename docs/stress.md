@@ -25,14 +25,14 @@ Tested by: ____________________
 
 ---
 
-## Stress Test 1: Concurrent Queries (10 queries)
+## Stress Test 1: Rapid Sequential Queries (10 queries)
 
 **Objective**: App handles multiple simultaneous requests without crashing
 
 ### Steps
 1. Ensure online, app responsive
 2. Clear query field
-3. **Rapidly input and send 10 queries in sequence** (no waiting for responses):
+3. **Send 10 queries one after another, as fast as the app allows.** The Send button is disabled while a request is in flight (`HomeScreen.js`, `disabled={loading}`), so each query waits for the previous answer:
    - "What is AI?"
    - "What is ML?"
    - "What is blockchain?"
@@ -47,17 +47,17 @@ Tested by: ____________________
 5. Allow 30 seconds for all responses to load
 
 ### Expected Results
-- [ ] All 10 queries sent without error
+- [ ] All 10 queries sent without error (Send is disabled until each answer arrives)
 - [ ] No app crash during rapid queries
 - [ ] App remains responsive
-- [ ] Responses arrive (may be in different order)
+- [ ] Responses arrive in order
 - [ ] All 10 responses eventually show
 - [ ] Memory usage reasonable (no memory leak)
 - [ ] No "Rate limited" errors (or expected if rate limit hit)
 
 ### Expected Behavior
 - Some queries may get rate limited (expected behavior)
-- Failover to secondary/tertiary providers may occur
+- Failover to the next ranked model may occur
 - Order of responses may differ from input order
 
 ### Status
@@ -80,7 +80,7 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] App handles rapid taps without crashing
-- [ ] "Cached response" badge shows consistently
+- [ ] "Cached" badge shows consistently
 - [ ] Responses display instantly (all cache hits)
 - [ ] No memory issues
 - [ ] Input field remains functional
@@ -111,7 +111,7 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] All 5 queries queue successfully
-- [ ] Each shows "Will sync when online" badge
+- [ ] Each shows "Queued" badge
 - [ ] No crashes during queueing
 - [ ] Database stores all 5 queries
 - [ ] Queue counter (in logs) shows 5 pending
@@ -140,7 +140,7 @@ Notes: _____________________________________________________________________
 - [ ] Response order may differ from queue order
 - [ ] No app crash during sync
 - [ ] Database updates with synced responses
-- [ ] "Will sync when online" badges removed
+- [ ] "Queued" badges removed
 - [ ] No duplicate responses
 
 ### Sync Timeline (Expected)
@@ -161,24 +161,28 @@ Notes: _____________________________________________________________________
 
 ### Steps
 1. Ensure online
-2. Send 20 rapid queries in quick succession
+2. Send 35 queries within one minute. The app sends one at a time, so use a script for this test, for example:
+   ```bash
+   for i in $(seq 1 35); do curl -s -o /dev/null -w "%{http_code}\n" -X POST https://justask-api.onrender.com/api/query -H 'Content-Type: application/json' -d "{\"query\":\"test $i\"}"; done
+   ```
 3. Monitor error responses
 4. Wait 2 minutes
 5. Send 5 more queries
 
 ### Expected Results
-- [ ] First 10-15 queries succeed (within rate limits)
-- [ ] Subsequent queries may get "Rate limited" error
-- [ ] Error message: "Rate limited. All providers are busy..."
-- [ ] Failover between providers evident in logs
+- [ ] The first 30 queries in the minute pass the per-IP limit
+- [ ] Query 31 onward gets HTTP 429 (per-IP limit, 30/min by default)
+- [ ] In the app, a 429 shows: "Rate limited. All providers are busy. Please try again in a moment."
+- [ ] Failover between ranked models evident in logs
 - [ ] After 1-2 minute wait: New queries succeed again
 - [ ] No app crash due to rate limiting
 - [ ] Graceful error handling shown to user
 
-### Rate Limit Thresholds (Backend)
-- Gemini: 60 req/min
-- Groq: 30 req/min
-- OpenRouter: Varies
+### Limits in the Code
+- Per IP: 30 queries/min and 4 syncs/min (`RATE_LIMIT_QUERY_PER_MIN`, `RATE_LIMIT_SYNC_PER_MIN`)
+- Per provider, global: Gemini 60, Groq 30, OpenRouter 100 req/min (`RATE_LIMITS` in `config/constants.js`)
+- Sync: at most 20 queries per batch, a 20 s time budget, one sync at a time
+- Offline queue: at most 10 pending queries; the 11th gets "Offline queue is full (10 queries). Sync before adding more." (`QUEUE_FULL`)
 
 ### Status
 - **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️

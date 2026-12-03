@@ -615,6 +615,8 @@ Run Order:
 
 ### Execution Commands
 
+None of these `npm run` scripts exists in any `package.json` in the repo (checked 2026-12-03).
+
 ```bash
 # Component tests
 npm run test:integration:router

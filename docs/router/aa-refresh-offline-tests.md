@@ -6,3 +6,9 @@
 | HTTP 410 "Gone" | Stops with an error that includes 410. Database not touched. |
 | Pages that never end (`has_more` always true) | Stops after 20 pages with a "Pagination did not finish" error. |
 | Database steps: mapped-slug check, backup, delete, insert, rollback | Not tested offline. |
+
+> **Recorded against an earlier version of the script** (`fix(router): migrate AA metrics refresh to the Free endpoint`, #2). The current `refresh_aa_performance_metrics.py` differs:
+> - It skips only records without a slug, id or name. Models without an intelligence index are kept (with an empty score), so row 1 would now keep more than 260 records.
+> - It no longer stores a blended price (Pro-only on the Free API) and has no math index field.
+> - It drops duplicate slugs and ids, keeping the scored record.
+> - It aborts without changes if there are fewer than `AA_MIN_RECORDS` usable records (default 50), or fewer than `AA_MIN_RATIO_OF_EXISTING` (default 0.5) of the rows already in the table. These checks have no offline test.
