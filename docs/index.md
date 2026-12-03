@@ -30,7 +30,7 @@
 
 - [overview.md](./overview.md) - Platform overview
 - [product-spec.md](./product-spec.md) - Product spec draft (2026-11-07)
-- [business.md](./business.md) - Why JustAsk was built *(outdated: router)*
+- [business.md](./business.md) - Why JustAsk was built
 - [pitch.md](./pitch.md) - Enterprise AI orchestration investment pitch
 
 ---

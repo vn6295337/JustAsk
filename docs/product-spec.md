@@ -2,6 +2,8 @@
 
 Draft · 2026-11-07
 
+This spec states the target. Section 10 lists where the current build differs (checked 2026-12-03).
+
 ---
 
 ## 1. Users and Use Cases
@@ -205,5 +207,30 @@ From the OpenRouter models page, 2026-11-08. Text models only. "Weekly tokens" s
 | Does the 5-second target include the first question after the server has been idle? | No | Including it needs a keep-awake setup. |
 | Daily limit per phone | 100 questions | Stops one person or script from using up everyone's free quota. |
 | How interviewers install the app | An Android app file (APK) shared through a GitHub Releases link | Free. Doesn't depend on Expo Go supporting this app's Expo version. |
-| Live web search for news | Keep, limited to about 20 per day | Gemini 2.5 Flash Lite with Google Search is free. When that runs out, answer without search and show the out-of-date warning. Google's display rules for search results not checked. || One server instead of two | Yes | Two free servers double the wake-up wait. |
+| Live web search for news | Keep, limited to about 20 per day | Gemini 2.5 Flash Lite with Google Search is free. When that runs out, answer without search and show the out-of-date warning. Google's display rules for search results not checked. |
+| One server instead of two | Yes | Two free servers double the wake-up wait. |
 | Web version as the no-install option | Yes | For interviewers who won't install an app file. Whether chat history storage works in a browser is not checked. |
+
+---
+
+## 10. Build Status vs This Spec (checked 2026-12-03)
+
+| Spec item | Current build | Where |
+|---|---|---|
+| Streamed answer | Not built. `POST /api/query` returns one JSON body after the model finishes. | `justask/api/src/routes/query.js` |
+| Free-quota switching | Partly built. Per-minute provider limits are fixed (Gemini 60, Groq 30, OpenRouter 100), and a model that returns 429 is skipped until `Retry-After` or `X-RateLimit-Reset` (default 60 s). Per-day quotas are not tracked. | `config/constants.js`, `rate-limiting/exhaustion.js` |
+| "Capacity used up" message with a time | Not built. The API returns "Providers are rate limited. Please try again shortly."; the app shows "Rate limited. All providers are busy. Please try again in a moment." | `failover/failover.js`, `app/src/services/APIClient.js` |
+| Daily limit per phone (100) | Not built. Only per-IP per-minute limits exist (30 queries, 4 syncs). No phone ID is used. | `justask/api/src/config.js` |
+| First-use notice and 18+ | Built. | `app/src/components/AgeGate.js` |
+| Install page (permissions, VirusTotal, source link) | Not built. No release exists (`gh release list` is empty). | |
+| Out-of-date warning | Not built. | |
+| Local history, clearable | Built. | `chat_history` table, Settings |
+| Offline questions, 3 tries | Built. | `SyncManager.js`, `Database.js` |
+| Saved answers | Differs. Matches a normalized question (trimmed, spaces collapsed, lowercased), not the exact text. News, financial and time-sensitive questions are never cached rather than kept about 1 hour. | `app/src/services/CacheManager.js` |
+| Only call `:free` OpenRouter IDs; stop on 402 | Partly. The registry stores free models only; the API does not re-check `:free` on ranked IDs (only the last-resort pattern requires it) and has no 402 handling or owner alert. | `routing/lastResort.js`, `providers/openrouter.js` |
+| Alert the owner when an update fails | Not built. No workflow has a failure-notification step. | `.github/workflows/` |
+| No hard-coded model names | Mostly. The last-resort chain pins `gemma-4-31b-it` and `google/gemma-4-31b-it:free`, alongside models discovered at startup. | `routing/lastResort.js` |
+| "Waking up…" while the server starts | Built: "Waiting for the server to wake up… (m:ss)", up to 90 s. | `app/src/services/ServerWake.js` |
+| Don't replace the model list if the new one is much smaller | Built: publish gate (20% drop) and AA refresh minimum counts. | `justask-registry/src/utils/publish_gate.py` |
+| Live web search with Gemini 2.5 Flash Lite and Google Search | Not built. Gemini calls send no search tool. The only search is OpenRouter `browser_search`, added for any `gpt-oss` model. | `providers/gemini.js`, `providers/openrouter.js` |
+| GitHub Releases APK | Not done. No release or tag exists. | |
