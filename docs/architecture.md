@@ -30,7 +30,7 @@ Four packages in one repository, sharing one Supabase project (schema `justask`)
 4. **justask** (app + API)
    - `app/`: React Native (Expo) app with an 18+ age gate, local SQLite chat history, response cache and offline queue.
    - `api/`: Node.js Express server on Render (free plan, sleeps when idle). Reads the ranking from Supabase and calls the providers.
-   - Note: `justask/api/render.yaml` also sets `minInstances: 1`; whether Render honors it on the free plan is not settled by the repo.
+   - Note: `justask/api/render.yaml` also sets `minInstances: 1`, but it does not keep the free instance awake (measured 2026-12-03: first `/api/health` request 17.7 s, the next 0.7 s).
 
 ---
 
