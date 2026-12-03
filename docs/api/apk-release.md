@@ -1,14 +1,14 @@
 # Phase 4: APK Build & Release
 
 **Timeline:** 1-2 hours
-**Status:** In Progress
+**Status:** In Progress. No APK has been released: no GitHub release or tag exists (checked 2026-12-03), and the app is not distributed. The checked items below record earlier build preparation, not a release.
 
 ---
 
 ## Section 4.1: Build Preparation - COMPLETE
 
 ### Completed:
-- [x] Update app version to 1.0.0 (app.json, package.json)
+- [x] Update app version to 1.0.0 (app.config.js, package.json)
 - [x] Update app name to "JustAsk"
 - [x] Verify app icon (./assets/icon.png)
 - [x] Verify splash screen (./assets/splash.png)
@@ -23,7 +23,7 @@
 - [x] Caching working (7-day TTL)
 - [x] Core features complete
 - [x] Code syntax validated
-- [x] Environment variables configured (.env)
+- [x] Environment variables configured (.env, local only: it is gitignored, and `app.config.js` falls back to built-in defaults)
 - [x] .gitignore includes sensitive files
 
 ---
@@ -184,7 +184,7 @@ adb install app-release.apk
    ```
 
 3. **Or create via GitHub web UI**:
-   - Go to: https://github.com/vn6295337/justask/releases
+   - Go to: https://github.com/vn6295337/JustAsk/releases
    - Click "Draft a new release"
    - Tag: `v1.0.0`
    - Title: "JustAsk v1.0.0 - MVP Release"
@@ -216,7 +216,7 @@ adb install app-release.apk
 ## Installation Steps
 
 ### Step 1: Download APK
-1. Visit: https://github.com/vn6295337/justask/releases
+1. Visit: https://github.com/vn6295337/JustAsk/releases
 2. Download latest APK file (e.g., `justask-v1.0.0.apk`)
 
 ### Step 2: Enable Unknown Sources
