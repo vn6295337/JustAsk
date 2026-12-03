@@ -75,6 +75,9 @@ git push origin main
    | `PORT` | `3000` | Set in render.yaml |
    | `API_AUTH_TOKEN` | a shared secret | Optional. If set, `/api/query` and `/api/queue/sync` require `Authorization: Bearer <token>` or `X-API-Key` |
    | `CORS_ORIGINS` | comma-separated origins | Optional. Adds browser origins (for example a web build) to the allowlist |
+   | `RATE_LIMIT_QUERY_PER_MIN` | `30` | Optional. Per-IP limit for `/api/query` |
+   | `RATE_LIMIT_SYNC_PER_MIN` | `4` | Optional. Per-IP limit for `/api/queue/sync` |
+   | `LOG_LEVEL` | `info` | Optional |
 
 6. **Create Web Service**
    - Click "Create Web Service"
@@ -101,7 +104,7 @@ curl -X POST https://justask-api.onrender.com/api/query \
 # Expected response:
 # {
 #   "response": "AI is...",
-#   "llm_used": "Groq",
+#   "llm_used": "groq",
 #   "category": "general_knowledge",
 #   ...
 # }
@@ -199,18 +202,19 @@ Error: Cannot find module 'express'
 
 #### Slow First Request (10+ seconds)
 
-Expected on Render free tier - the service goes idle after 15 minutes and needs to restart.
+Expected on Render free tier - the service goes idle after 15 minutes and needs to restart. (`render.yaml` also sets `minInstances: 1`; whether Render honors it on the free plan is not settled by the repo.)
 
 **Solution:**
 - First request is slow (30-60 seconds)
 - Subsequent requests are fast (2-5 seconds)
-- Users will see: "Server warming up... (first request may be slow)"
+- Users will see: "Waiting for the server to wake up… (m:ss)" (`justask/app/src/services/ServerWake.js`)
 
 #### Rate Limiting (429 errors)
 
 If you exceed provider rate limits:
 - Gemini: 60 req/min
 - Groq: 30 req/min
+- OpenRouter: 100 req/min
 
 **Solution:**
 - Check app is using failover chain correctly

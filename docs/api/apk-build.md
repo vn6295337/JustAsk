@@ -48,7 +48,7 @@ Verify files exist:
 ls -la
 # Should show:
 # - App.js
-# - app.json
+# - app.config.js
 # - package.json
 # - eas.json (optional, will create if needed)
 ```
@@ -57,7 +57,9 @@ ls -la
 
 ## Step 2: Create/Update eas.json (if needed)
 
-If `eas.json` doesn't exist, create it:
+`justask/app/eas.json` is committed. Its `production` profile has no `android.buildType: "apk"`, so it builds an App Bundle, not an APK, and it uses remote versioning with `autoIncrement`. To build an APK, add `"android": {"buildType": "apk"}` to the profile you build with.
+
+The template below is for a project without `eas.json`:
 
 ```bash
 cat > eas.json << 'EOF'
@@ -181,8 +183,10 @@ Expected output:
 ```
 package: name='com.justask.app'
 versionName='1.0.0'
-versionCode='1'
+versionCode='<set by EAS>'
 ```
+
+`eas.json` uses remote versioning with `autoIncrement`, so EAS sets the version code.
 
 ---
 
@@ -256,6 +260,8 @@ ls -lh justask-v1.0.0.apk
 
 ## Step 11: Create GitHub Release
 
+> No release or tag exists yet (checked 2026-12-03), and the app is not distributed. Steps 11-12 are the plan. They use the tag `v1.0.0`; the tag steps further down use `v1.0.0-android-mvp`, so pick one name before releasing.
+
 ### Option A: GitHub CLI
 
 ```bash
@@ -286,7 +292,7 @@ Privacy: All queries stored locally. No tracking. No analytics. No cloud sync." 
 
 ### Option B: GitHub Web UI
 
-1. Go to: https://github.com/vn6295337/justask/releases
+1. Go to: https://github.com/vn6295337/JustAsk/releases
 
 2. Click "Draft a new release"
 
@@ -314,7 +320,7 @@ gh release view v1.0.0
 
 Check on GitHub:
 ```
-https://github.com/vn6295337/justask/releases/tag/v1.0.0
+https://github.com/vn6295337/JustAsk/releases/tag/v1.0.0
 ```
 
 Verify:

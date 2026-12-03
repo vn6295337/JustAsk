@@ -7,16 +7,17 @@
 | Variable | Default | Description |
 |----------|---------|-------------|
 | `EXPO_PUBLIC_BACKEND_URL` | https://justask-api.onrender.com | Backend API endpoint |
-| `EXPO_PUBLIC_API_TIMEOUT` | 10000 | Request timeout (ms) |
+| `EXPO_PUBLIC_API_TIMEOUT` | 30000 | Request timeout (ms) |
 | `EXPO_PUBLIC_CACHE_TTL_DAYS` | 7 | Cache expiration (days) |
 | `EXPO_PUBLIC_CACHE_SIZE_LIMIT_MB` | 50 | Max cache size (MB) |
 | `EXPO_PUBLIC_OFFLINE_QUEUE_MAX_SIZE` | 10 | Max pending queries |
-| `EXPO_PUBLIC_APP_VERSION` | 0.1.0 | App version |
-| `EXPO_PUBLIC_DEBUG` | false | Enable debug logging |
+| `EXPO_PUBLIC_APP_VERSION` | 1.0.0 | App version |
+| `EXPO_PUBLIC_API_TOKEN` | (empty) | Shared token sent to the API when its `API_AUTH_TOKEN` is set |
+| `EXPO_PUBLIC_DEBUG` | false | Read into the config but not used by the app |
 
 ## App Configuration
 
-**File:** `justask/app/app.json`
+**File:** `justask/app/app.config.js`
 
 | Key | Value |
 |-----|-------|
@@ -30,17 +31,18 @@
 **Rates (per provider, global):**
 - Gemini: 60 req/min
 - Groq: 30 req/min
-- OpenRouter: Provider-dependent
+- OpenRouter: 100 req/min
 
 **Keywords (classification):**
 ```
-news: ["news", "latest", "today", "current"]
-creative: ["write", "poem", "story", "creative", "compose"]
+financial (checked first): ["stock", "investment", "portfolio", "financial", "market", "trading", "crypto", "bitcoin", "ethereum", "forex", "bonds", "etf", "dividend", "roi", "profit", "loss", "revenue", "earnings"]
+creative: ["poem", "story", "creative", "compose", "create", "author", "fiction", "narrative"]
+news: ["news", "latest", "today", "current", "breaking", "headline", "trending"]
 default: general_knowledge
 ```
 
-**Failover:** Primary → Groq → OpenRouter
+**Failover:** the top 10 models from `23_router-model-ranking`, in rank order (`failover/failover.js`). The category does not choose the model.
 
 ## Database Schema
 
-See DATABASE_SCHEMA.md
+The app's on-device tables: [schema.md](./schema.md). Supabase tables: [database-map.md](../database-map.md).

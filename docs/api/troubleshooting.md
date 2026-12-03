@@ -26,16 +26,16 @@
 | Query not saved offline | Network just restored | Disable/enable airplane mode again |
 | Query not syncing | Still offline | Enable WiFi or mobile data |
 | Sync taking long | Network slow | Wait, poor connection? Try WiFi |
-| Sync failed after retry | All retries exhausted | Query lost, send again when stable |
+| Sync failed after retry | 3 failed attempts or a permanent error | The entry stays on the device with status `failed`; send the question again |
 
 ## Performance
 
 | Problem | Cause | Solution |
 |---------|-------|----------|
-| First response slow (15s) | Render cold start | Normal, subsequent requests faster |
+| First response slow (about a minute) | Render cold start | Normal; the app shows "Waiting for the server to wake up… (m:ss)" and waits up to 90 s |
 | Query response slow (>10s) | Network latency or provider busy | Retry or wait |
 | App laggy | Low memory | Close other apps |
-| Cache not working | Query different | Cache only for exact same query |
+| Cache not working | Query different, or never cached | Case and extra spaces are ignored; time-sensitive, news and financial questions are never cached |
 
 ## Uninstall
 
@@ -48,14 +48,16 @@
 
 | Problem | Cause | Solution |
 |---------|-------|----------|
-| Cannot reach backend | URL wrong | Check BACKEND_URL in .env |
+| Cannot reach backend | URL wrong | Check `EXPO_PUBLIC_BACKEND_URL` in .env |
+| 401 error | API requires a token | Set `EXPO_PUBLIC_API_TOKEN` to the API's `API_AUTH_TOKEN` |
 | 400 error | Invalid query | Query must be 1-2000 chars, non-empty |
 | 429 error | Rate limited | Wait 1-2 min, exponential backoff |
+| 451 error | Request from the EU, EEA, UK or Switzerland | Not available in that region; by design |
 | 500 error | All providers down | Retry after 5-10 min |
 
 ## Report Issues
 
-GitHub: https://github.com/vn6295337/justask/issues
+GitHub: https://github.com/vn6295337/JustAsk/issues
 
 Include:
 - Android version
