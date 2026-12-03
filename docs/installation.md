@@ -15,11 +15,13 @@
 
 ## Installation Steps
 
+> No release exists yet (checked 2026-12-03), and the app is not distributed. These steps describe the planned install.
+
 ### Step 1: Download APK
 
 1. Visit GitHub Releases:
    ```
-   https://github.com/vn6295337/justask/releases
+   https://github.com/vn6295337/JustAsk/releases
    ```
 
 2. Find latest release (e.g., **v1.0.0**)
@@ -59,8 +61,11 @@ When app launches for the first time:
 
 1. Find **"JustAsk"** in your app drawer
 2. Tap to launch
-3. App initializes database (first launch ~2 seconds)
-4. Ready to use!
+3. Confirm you are 18 or older (age gate, first launch only)
+4. App initializes database (first launch ~2 seconds)
+5. Ready to use!
+
+**Region:** the API refuses requests from the EU, EEA, UK and Switzerland (HTTP 451), so the app does not work there.
 
 ---
 
@@ -85,13 +90,13 @@ When app launches for the first time:
 ### Understanding Response Metadata
 
 Each response shows:
-- **Model:** The LLM provider used (Gemini, Groq, or OpenRouter)
-- **Category:** Business News, General Knowledge, or Creative
+- **Model:** The provider used (`llm_used`: gemini, groq or openrouter); the API also returns the model in `model_name`
+- **Category:** Financial Analysis, Creative, Business News or General Knowledge (shown for information; it does not choose the model)
 - **Time:** Response time in seconds
 
 Example:
 ```
-Model: gemini-1.5-flash
+Model: groq
 Category: business_news
 Time: 4.2s
 ```
@@ -102,7 +107,7 @@ Time: 4.2s
 
 ### Online Queries
 - Query multiple LLM providers (Gemini, Groq, OpenRouter)
-- Intelligent routing by query type
+- Models tried in ranked order (from the registry's model ranking)
 - Response time tracking
 - Auto-failover if provider is unavailable
 
@@ -110,20 +115,21 @@ Time: 4.2s
 - Write queries while offline
 - Queries save locally
 - Auto-sync when online
-- See "Query saved. Will sync when online" badge
+- See "Query saved. Will sync when connection is restored." and a "Queued" badge
 
 ### Response Caching
-- Repeated queries cached locally (7 days)
+- Repeated queries cached locally (7 days); case and extra spaces are ignored
+- Never cached: time-sensitive questions (today, latest, news, price, stock, weather and similar words) and news or financial answers
 - Instant responses for cached queries
-- "Cached response" badge shown
+- "Cached" badge shown
 - Up to 50 MB cache size
 
 ### Privacy
-- **All data stored locally on your device**
-- **No cloud sync**
+- Questions are sent through the JustAsk server to Google (Gemini), Groq or OpenRouter to be answered. Google may use them to improve its products, and Google staff may read them; other providers may keep them for a limited time (in-app privacy text, `src/legal/privacyText.js`)
+- The JustAsk server does not save questions or answers
+- Chat history and cache are stored only on the device (SQLite); chat history stays until you clear it in Settings
 - **No tracking or analytics**
 - **No API keys exposed**
-- Queries stored in device's local SQLite database
 
 ---
 
@@ -220,14 +226,14 @@ Tap the **Settings tab** (bottom right) to:
 ## Data Privacy
 
 ### What JustAsk Does NOT Do
-- Never stores queries in cloud
+- Never stores queries on the JustAsk server (the AI provider that answers may keep them; see Privacy above)
 - Never sends data to tracking services
 - Never exposes API keys
 - Never requires login or account
 - Never sells or shares data
 
 ### What JustAsk DOES Do
-- Stores queries locally on device (SQLite)
+- Stores chat history locally on device (SQLite) until you clear it in Settings
 - Caches responses (7 days, auto-expire)
 - Syncs offline queries to backend for processing
 - Deletes data when app is uninstalled
@@ -276,20 +282,23 @@ You can queue multiple queries offline:
 
 ### Using Different Query Types
 
-**Business News**
-- Keywords: "news", "latest", "today", "current"
-- Example: "What's in the news today?"
-- Routes to Gemini (has search access)
+The category is shown with each answer. It does not choose the model; every query uses the same ranked model list.
+
+**Financial Analysis** (checked first)
+- Keywords include "stock", "investment", "portfolio", "market", "earnings"
+- Example: "How do I read a company's earnings report?"
 
 **Creative**
-- Keywords: "write", "poem", "story", "creative", "compose"
-- Example: "Write a haiku about programming"
-- Routes to Groq (fast for creative tasks)
+- Keywords include "poem", "story", "creative", "compose", "fiction"
+- Example: "Write a story about programming"
+
+**Business News**
+- Keywords include "news", "latest", "today", "current", "breaking"
+- Example: "What's in the news today?"
 
 **General Knowledge**
 - Everything else
 - Example: "What is quantum computing?"
-- Routes to Groq (default, reliable)
 
 ---
 
@@ -299,7 +308,7 @@ You can queue multiple queries offline:
 
 Found a bug? Want to request a feature?
 
-GitHub Issues: https://github.com/vn6295337/justask/issues
+GitHub Issues: https://github.com/vn6295337/JustAsk/issues
 
 Include:
 - Android version
@@ -342,16 +351,16 @@ JustAsk is open source. See LICENSE file for details.
 ## FAQ
 
 ### Q: Is my data private?
-**A:** Yes! All data stays on your device. No cloud sync, no tracking, no analytics.
+**A:** Chat history and cache stay on your device, and there is no tracking or analytics. Your questions are sent to an AI provider to be answered, and that provider may keep them; Google staff may read questions sent to Gemini. Do not type personal information.
 
 ### Q: Do I need to create an account?
 **A:** No account needed. Just download and use.
 
 ### Q: What if backend is down?
-**A:** App continues offline. Queries queue locally and sync when backend is back online.
+**A:** If the backend cannot be reached at all (network error), queries queue locally and sync later. If it answers with an error (4xx or 5xx), the error is shown and the query is not queued.
 
 ### Q: Why is first response slow?
-**A:** Backend deployed on free tier (Render). First request wakes up backend (~15 seconds).
+**A:** Backend deployed on free tier (Render). First request wakes up backend (about a minute). The app shows "Waiting for the server to wake up… (m:ss)" and waits up to 90 s.
 
 ### Q: Can I use JustAsk without internet?
 **A:** Yes, offline mode saves queries. They sync when you're online again.
