@@ -202,7 +202,7 @@ Error: Cannot find module 'express'
 
 #### Slow First Request (10+ seconds)
 
-Expected on Render free tier - the service goes idle after 15 minutes and needs to restart. (`render.yaml` also sets `minInstances: 1`; whether Render honors it on the free plan is not settled by the repo.)
+Expected on Render free tier - the service goes idle after 15 minutes and needs to restart. (`render.yaml` also sets `minInstances: 1`, but it does not keep the free instance awake: measured 2026-12-03, the first `/api/health` request took 17.7 s and the next 0.7 s.)
 
 **Solution:**
 - First request is slow (30-60 seconds)
