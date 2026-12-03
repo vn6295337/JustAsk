@@ -44,7 +44,7 @@ Tested by: ____________________
 - [ ] Category shows: "general_knowledge"
 - [ ] Response time shows (e.g., "3.5s")
 - [ ] No error message displayed
-- [ ] Response is cached (next identical query shows "Cached response" badge)
+- [ ] Response is cached (next identical query shows "Cached" badge)
 
 ### Status
 - **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
@@ -53,9 +53,9 @@ Notes: _____________________________________________________________________
 
 ---
 
-## Test Scenario 2: News Category Routing
+## Test Scenario 2: News Category
 
-**Objective**: Verify news queries route to correct provider
+**Objective**: Verify news queries are classified as news. The category does not choose the model: every query tries the top-ranked models from `23_router-model-ranking` in order.
 
 ### Steps
 1. Clear query field
@@ -66,7 +66,8 @@ Notes: _____________________________________________________________________
 ### Expected Results
 - [ ] Response received within 10 seconds
 - [ ] Category shows: "business_news"
-- [ ] Model shows: "gemini-1.5-flash" (primary for news)
+- [ ] Model shows a provider (gemini, groq or openrouter); which one depends on the current ranking, not the category
+- [ ] Asking again shortly after is not served from cache (news is never cached)
 - [ ] Response time displays
 - [ ] Response content is relevant to news
 
@@ -77,9 +78,9 @@ Notes: _____________________________________________________________________
 
 ---
 
-## Test Scenario 3: Creative Category Routing
+## Test Scenario 3: Creative Category
 
-**Objective**: Verify creative queries route to correct provider
+**Objective**: Verify creative queries are classified as creative. The category does not choose the model.
 
 ### Steps
 1. Clear query field
@@ -90,7 +91,7 @@ Notes: _____________________________________________________________________
 ### Expected Results
 - [ ] Response received within 10 seconds
 - [ ] Category shows: "creative"
-- [ ] Model shows: "mixtral-8x7b-32768" (primary for creative)
+- [ ] Model shows a provider (gemini, groq or openrouter); which one depends on the current ranking
 - [ ] Response is creative content (poem, story, etc.)
 - [ ] Response time displays
 
@@ -114,7 +115,7 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] Response displays **instantly** (under 500ms)
-- [ ] "Cached response" badge appears
+- [ ] "Cached" badge appears
 - [ ] Response text is **identical** to first query
 - [ ] Response time shows 0ms or cache load time
 - [ ] Model and Category same as original query
@@ -137,7 +138,7 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] Response loads (5-10 seconds, not cached)
-- [ ] "Cached response" badge **does NOT** appear
+- [ ] "Cached" badge **does NOT** appear
 - [ ] Response time shows 5-10 seconds (API call time)
 - [ ] Response content is different from previous query
 
@@ -163,7 +164,7 @@ Notes: _____________________________________________________________________
 ### Expected Results
 - [ ] Offline banner shows: "No internet connection" (red)
 - [ ] Error message shows: "No internet connection. Query will be saved and synced when online."
-- [ ] "Query saved. Will sync when online." badge appears
+- [ ] Message "Query saved. Will sync when connection is restored." and a "Queued" badge appear
 - [ ] No response text shown
 - [ ] App doesn't crash
 - [ ] Input field remains functional
@@ -190,8 +191,8 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] All 3 queries queue without crashing
-- [ ] Each shows "Query saved" badge
-- [ ] Each shows "Will sync when online"
+- [ ] Each shows "Query saved. Will sync when connection is restored."
+- [ ] Each shows a "Queued" badge
 - [ ] Queue count shows 3 pending queries (in logs)
 - [ ] No error messages
 
@@ -219,7 +220,7 @@ Notes: _____________________________________________________________________
 - [ ] Queued query responses appear one by one (or all at once)
 - [ ] Response times may be longer (includes offline period)
 - [ ] All 3 responses from Scenarios 6-7 appear with metadata
-- [ ] "Will sync when online" badges removed
+- [ ] "Queued" badges removed
 
 ### Status
 - **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
@@ -242,10 +243,10 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] Sync pauses when network lost
-- [ ] Sync retries when network restored (exponential backoff: 1s, 5s, 30s)
+- [ ] Sync runs again when network is restored (no fixed backoff schedule)
 - [ ] Queued responses eventually appear (after retries)
 - [ ] No crashes during network transitions
-- [ ] Error message shown if sync fails after 3 attempts
+- [ ] After 3 failed attempts (or a permanent error) the entry is marked `failed` and kept on the device; it is not retried
 
 ### Status
 - **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
@@ -288,7 +289,8 @@ Notes: _____________________________________________________________________
 ### Expected Results
 - [ ] First few queries succeed normally
 - [ ] If rate limited: Error shows "Rate limited. All providers are busy. Please try again in a moment."
-- [ ] Failover works (secondary/tertiary provider used)
+- [ ] Failover works: a model that returned 429 is skipped until its limit resets, and the next ranked model is used
+- [ ] Per-IP limit: more than 30 queries per minute from one device gets HTTP 429
 - [ ] No app crash
 - [ ] User can retry after waiting
 
@@ -306,11 +308,12 @@ Notes: _____________________________________________________________________
 ### Steps
 1. Ensure online
 2. Send query
-3. Wait 15+ seconds (beyond timeout)
+3. Wait 35+ seconds (beyond the 30 s timeout)
 
 ### Expected Results
-- [ ] After 10 seconds: App shows timeout error or "Request timed out. Check your internet connection."
-- [ ] If backend slow: Response may appear after 10+ seconds
+- [ ] If the server is asleep: the wake-up banner "Waiting for the server to wake up… (m:ss)" appears first (up to 90 s)
+- [ ] After 30 seconds: "Timeout after 30000ms. Backend may be starting up (Render cold start). Please try again."
+- [ ] A timeout counts as a network error, so the query is queued for the next sync
 - [ ] App doesn't freeze
 - [ ] User can retry
 
@@ -321,9 +324,9 @@ Notes: _____________________________________________________________________
 
 ---
 
-## Test Scenario 13: Failover Behavior (Provider Failure)
+## Test Scenario 13: Failover Behavior (Model Failure)
 
-**Objective**: Verify secondary/tertiary providers used on primary failure
+**Objective**: Verify the next ranked model is used when one fails
 
 **Note**: This requires manually testing or using network proxy to simulate provider failure. For MVP, we trust backend failover logic.
 
@@ -333,8 +336,8 @@ Notes: _____________________________________________________________________
 3. Or: Use Charles Proxy to block primary provider
 
 ### Expected Results
-- [ ] When primary fails, secondary provider (Groq) is used
-- [ ] When secondary fails, tertiary (OpenRouter) is used
+- [ ] When the top-ranked model fails, the next model in `23_router-model-ranking` is tried (up to 10)
+- [ ] `failover_count` in the response shows how many models failed first
 - [ ] User receives response from whichever provider succeeds
 - [ ] Response metadata shows which provider was used
 
@@ -383,8 +386,9 @@ Notes: _____________________________________________________________________
 - [ ] Settings screen displays
 - [ ] Shows app version (e.g., "1.0.0")
 - [ ] Shows cache size if available
-- [ ] Clear Cache button exists (optional for MVP)
-- [ ] Privacy statement displayed
+- [ ] Clear Cache works (asks to confirm, then empties the cache)
+- [ ] Clear Chat History works (asks to confirm, then empties the chat)
+- [ ] Privacy statement opens
 
 ### Status
 - **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
@@ -393,10 +397,71 @@ Notes: _____________________________________________________________________
 
 ---
 
+## Test Scenario 16: Age Gate
+
+### Steps
+1. Clear app data and launch the app
+
+### Expected Results
+- [ ] The 18+ age gate appears before the chat
+- [ ] Confirming 18+ unlocks the app and is remembered after restart
+- [ ] Choosing under 18 keeps the app locked, also after restart
+
+### Status
+- **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
+
+---
+
+## Test Scenario 17: Region Block (HTTP 451)
+
+### Steps
+1. Use a VPN exit in the EU, EEA, UK or Switzerland
+2. Send a query, then queue one offline and sync
+
+### Expected Results
+- [ ] The app shows "Sorry, JustAsk isn't available in your region yet." (or the server's message) and does not retry
+- [ ] A queued query that gets 451 is marked `failed` without retry
+
+### Status
+- **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
+
+---
+
+## Test Scenario 18: Server Wake-Up
+
+### Steps
+1. Leave the server idle for 15+ minutes
+2. Send a query
+
+### Expected Results
+- [ ] After about 3 s, the banner "Waiting for the server to wake up… (m:ss)" appears and counts up
+- [ ] The answer arrives once the server is up (usually about a minute)
+- [ ] If there is no answer within 90 s, the app gives up and shows an error
+
+### Status
+- **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
+
+---
+
+## Test Scenario 19: Chat History and Cache Exclusions
+
+### Steps
+1. Send 2 queries, close the app fully, reopen it
+2. Ask "What is the latest bitcoin price?" twice
+
+### Expected Results
+- [ ] The earlier chat is still shown after reopening
+- [ ] The second bitcoin query is not served from cache (time-sensitive and financial queries are never cached)
+
+### Status
+- **Pass** ✅ / **Fail** ❌ / **Blocked** ⏸️
+
+---
+
 ## Summary Results
 
 ### Test Execution Summary
-- Total Scenarios: 15
+- Total Scenarios: 19
 - Passed: ___ / 15
 - Failed: ___ / 15
 - Blocked: ___ / 15
