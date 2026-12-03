@@ -21,7 +21,7 @@ A free AI assistant platform that routes user queries to the best available AI m
 ## How It Works
 
 1. User sends query via mobile app (adults only; an 18+ gate opens the app)
-2. API blocks the EU, EEA, UK and Switzerland (HTTP 451), then classifies the query
+2. API blocks the EU, EEA, UK and Switzerland (HTTP 451), then classifies the query (the category is logged and returned; it does not change which model answers)
 3. API reads the top 10 models from the ranking table in Supabase (cached 5 minutes)
 4. The ranking is built by hand with a script, from 4 factors:
    - Intelligence (47%)
@@ -35,7 +35,7 @@ A free AI assistant platform that routes user queries to the best available AI m
 
 ## Database
 
-- **Supabase** PostgreSQL (shared by all services)
+- **Supabase** PostgreSQL, used by the registry, the ranking scripts, the dashboard and the API (the API reads only the ranking table). The app does not use it.
 - Schema `justask`: model lists (staging and live), benchmark scores, model-to-benchmark map, rate limits, ranking, analytics. See [database-map.md](./database-map.md).
 
 ---
