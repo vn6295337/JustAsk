@@ -1,6 +1,6 @@
 # JustAsk Platform - Architecture
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-03
 
 - Tables, who writes them and the publish rules: [database-map.md](./database-map.md) and [database-tables.md](./database-tables.md).
 - Registry pipeline details: [registry/architecture.md](./registry/architecture.md).
@@ -15,19 +15,22 @@ Four packages in one repository, sharing one Supabase project (schema `justask`)
    - One pipeline per provider: Google, Groq, OpenRouter.
    - Daily (GitHub Actions): refresh `10_free-models-staging`, then compare it with `11_free-models-live` and report the difference.
    - Deploy (manual workflow, per provider): copy `10` to `11` if the publish gate passes. The same step writes `22_router-provider-rate-limits` and rebuilds `21_router-model-benchmark-map`.
+   - The nightly AA refresh (item 3) also rebuilds `21_router-model-benchmark-map` (`src/utils/model_aa_mapping.py`).
 
 2. **justask-dashboard** (visualization, React + TypeScript + Vite, Chart.js)
    - Hosted on Vercel (`vercel.json`).
    - Reads `11_free-models-live` and `30_analytics-daily-model-counts`; refreshes every 5 minutes.
 
 3. **justask-router** (ranking scripts)
-   - `refresh_aa_performance_metrics.py`: nightly (GitHub Actions), writes `20_router-benchmark-scores` from the Artificial Analysis Free API.
+   - `refresh_aa_performance_metrics.py`: nightly (GitHub Actions), writes `20_router-benchmark-scores` from the Artificial Analysis Free API. The same workflow then rebuilds table 21.
+   - `populate_rate_limits.js`: run by hand, reads `11_free-models-live` and writes `22_router-provider-rate-limits`.
    - `populate_model_selection_score.js`: run by hand, writes `23_router-model-ranking`.
    - Its Express server (`/best-models`, `/select-model`) is no longer called by the API (since #17).
 
 4. **justask** (app + API)
    - `app/`: React Native (Expo) app with an 18+ age gate, local SQLite chat history, response cache and offline queue.
    - `api/`: Node.js Express server on Render (free plan, sleeps when idle). Reads the ranking from Supabase and calls the providers.
+   - Note: `justask/api/render.yaml` also sets `minInstances: 1`; whether Render honors it on the free plan is not settled by the repo.
 
 ---
 
@@ -41,6 +44,7 @@ graph TB
     Registry[justask-registry<br/>daily pipelines + manual deploy]
     AARefresh[refresh_aa_performance_metrics.py<br/>nightly]
     Ranking[populate_model_selection_score.js<br/>manual]
+    RateLimits[populate_rate_limits.js<br/>manual]
 
     T10[(10_free-models-staging)]
     T11[(11_free-models-live)]
@@ -61,7 +65,9 @@ graph TB
     Registry -->|deploy| T22
     T11 -->|deploy| T21
     AA --> AARefresh --> T20
-    T11 -->|pg_cron nightly| T30
+    AARefresh -->|nightly rebuild| T21
+    T11 --> RateLimits --> T22
+    T11 -->|pg_cron nightly, job defined in Supabase| T30
 
     T11 --> Ranking
     T20 --> Ranking
@@ -96,17 +102,17 @@ graph TB
 1. Region block: HTTP 451 for the EU, EEA, UK, Switzerland and related territories (local DB-IP Lite file; the server will not start without it).
 2. Token check, only if `API_AUTH_TOKEN` is set.
 3. Per-IP rate limit, then query validation.
-4. Keyword-based classification.
+4. Keyword-based classification. The category does not change which model answers: it is logged and returned, and the app uses it only to skip caching news and financial answers.
 5. Top 10 models from `23_router-model-ranking`: cached 5 minutes, 3-second timeout, last good copy on error, then a last-resort chain of Gemma models found at startup (`routing/lastResort.js`): Google `gemma-*-*-it`, then OpenRouter `google/gemma-*-*-it:free`, newest version and largest size first; pinned `gemma-4-31b-it` models if a list cannot be read.
-6. Try models in rank order. Skip a model that returned HTTP 429 until its limit resets (Retry-After or X-RateLimit-Reset; default 60 s), and a provider over the local per-minute limit.
-7. Return the answer with model name, rank, selection score, category, response time and failover count.
+6. Try models in rank order. Skip a model that returned HTTP 429 until its limit resets (Retry-After or X-RateLimit-Reset; default 60 s), and a provider over the local per-minute limit (hard-coded in `config/constants.js` `RATE_LIMITS`: Gemini 60, Groq 30, OpenRouter 100; table 22 is not read at runtime).
+7. Return the answer with model name, provider (`llm_used`), rank, selection score, category, classification confidence, response time and failover count.
 
 ### 4. Resilience
 - **Ranking**: in-memory cache plus last good copy if Supabase fails.
 - **Failover**: ranked chain, with 429 skip.
-- **Offline**: the app queues questions in SQLite and syncs them through `/api/queue/sync`.
+- **Offline**: the app queues questions in SQLite and syncs them through `/api/queue/sync` (same region, token and validation checks as `/api/query`; at most 20 queries per batch, a 20-second time budget, 4 requests per minute per IP, one sync at a time).
 - **Response cache**: in the app, 7 days.
-- **Sleeping server**: the free Render plan sleeps after 15 minutes idle; the first request waits for it to wake. Wake-up messages in the app are in PR #11 (open).
+- **Sleeping server**: the free Render plan sleeps after 15 minutes idle; the first request waits for it to wake. The app shows wake-up messages while it waits (PR #11).
 
 ### 5. Privacy & Security
 - **Provider keys**: Render environment variables, never in client code.

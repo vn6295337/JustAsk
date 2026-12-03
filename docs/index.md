@@ -2,7 +2,7 @@
 
 **Organized by topic for easy navigation.**
 
-> Many docs predate the 2026-11 changes: the router merged into the API (#17), the `ims` schema dropped (#8), and the Europe block and age gate added (#9). Docs marked *(outdated)* still describe the old design. Current: [database-map.md](./database-map.md), [database-tables.md](./database-tables.md), [registry/architecture.md](./registry/architecture.md).
+> Many docs predate the 2026-11 changes: the router merged into the API (#17), the `ims` schema dropped (#8), and the Europe block and age gate added (#9). Docs marked *(outdated)* still describe the old design. Current: [architecture.md](./architecture.md), [database-map.md](./database-map.md), [database-tables.md](./database-tables.md), [integrations.md](./integrations.md), [app/app-how-it-works.md](./app/app-how-it-works.md), [registry/security.md](./registry/security.md).
 
 ---
 
@@ -56,17 +56,17 @@
 ## Architecture
 *System design, data flows*
 
-- [architecture.md](./architecture.md) - Platform architecture *(outdated: router, `ims` schema, 5-factor formula)*
-- [app/system-overview.md](./app/system-overview.md) - System layers, data flows, routing
-- [app/app-how-it-works.md](./app/app-how-it-works.md) - Mobile app architecture and flow *(outdated: API calls the router)*
-- [integrations.md](./integrations.md) - How the modules connect *(outdated: router, `ims` schema)*
+- [architecture.md](./architecture.md) - Platform architecture
+- [app/system-overview.md](./app/system-overview.md) - System layers, data flows, routing *(outdated: category-based provider routing)*
+- [app/app-how-it-works.md](./app/app-how-it-works.md) - Mobile app architecture and flow
+- [integrations.md](./integrations.md) - How the modules connect
 
 ---
 
 ## API
 *Endpoint reference, examples*
 
-- [api/endpoints.md](./api/endpoints.md) - Endpoints, request/response, examples
+- [api/endpoints.md](./api/endpoints.md) - Endpoints, request/response, examples *(outdated: category-based routing, Gemini 1.5 and Mixtral models)*
 
 ---
 
@@ -75,15 +75,15 @@
 
 - [database-map.md](./database-map.md) - Current tables (schema `justask`), groups, who writes them
 - [database-tables.md](./database-tables.md) - Plain-English reference for the main tables
-- [api/schema.md](./api/schema.md) - Tables, columns, indexes, relations (pre-2026-11 names)
-- [registry/security.md](./registry/security.md) - Row Level Security *(outdated: `ims` schema)*
+- [api/schema.md](./api/schema.md) - The app's on-device SQLite tables (not Supabase)
+- [registry/security.md](./registry/security.md) - Row Level Security
 
 ---
 
 ## Registry
 *Model discovery pipelines (Google, Groq, OpenRouter)*
 
-- [registry/architecture.md](./registry/architecture.md) - Pipeline architecture
+- [registry/architecture.md](./registry/architecture.md) - Pipeline architecture *(outdated: `working_version` and `ai_models_main` table names)*
 
 ---
 
@@ -161,6 +161,7 @@ docs/
 ├── api/        (endpoints, schema, backend, apk-build, apk-release, configuration, troubleshooting)
 ├── app/        (system-overview, app-how-it-works)
 ├── audit/      (2026-11-02 audit, one file per package)
+├── executive_briefings/  (session briefings and handoffs)
 ├── registry/   (architecture, security)
 ├── router/     (aa-refresh-offline-tests)
 └── archive/router/  (retired router server docs, 01-10)
