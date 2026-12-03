@@ -2,6 +2,14 @@
 
 Static review, 2026-11-02. Paths relative to `justask-router/selector-service/`.
 
+## Status as of 2026-12-03
+
+The record below is kept as written. Spot-checked against the code:
+
+- **Server findings (`src/`):** the API no longer calls the router server (#17), but the service may still be deployed on Render with these findings. Handoff 001 (open task) lists suspending it; its live state was not checked here.
+- **Fixed:** anon INSERT/UPDATE policies on the ranking and rate-limit tables dropped (`database/applied/2026-11-10_01_remove-public-write-access.sql`); `populate_model_selection_score.js` and `populate_rate_limits.js` prune stale rows by default; `refresh_aa_performance_metrics.py` checks record counts (`AA_MIN_RECORDS`, `AA_MIN_RATIO_OF_EXISTING`).
+- Findings not listed here were not rechecked.
+
 ## High
 - `scripts/db/create_model_selection_score_table.sql:71-84`, `create_rate_limits_table.sql:36-52` — anon INSERT/UPDATE with `USING(true)`; anon key can alter rankings and enforced limits. `CREATE POLICY` not idempotent.
 - `src/index.js:341,362` — `/cache/refresh`, `/rate-limits/reset` unauthenticated; `cors()` open; `/health` exposes per-model limits/usage.

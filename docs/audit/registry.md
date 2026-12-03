@@ -2,6 +2,14 @@
 
 Static review, 2026-11-02. `reg` = `justask-registry/src`, `wf` = `.github/workflows`.
 
+## Status as of 2026-12-03
+
+The record below is kept as written. Spot-checked against the code:
+
+- **Fixed:** deploy workflows exit 1 if the table 21 rebuild fails; `key_client.py` reads its URL from the environment; a publish gate blocks a staged list more than 20% smaller than the live one (`src/utils/publish_gate.py`).
+- **Renamed:** `working_version` is now `justask."10_free-models-staging"`, `ai_models_main` is `11_free-models-live`, and `ims."30_rate_limits"` is `22_router-provider-rate-limits`.
+- Findings not listed here were not rechecked.
+
 ## High
 - `reg/pipelines/groq/steps/step_08_refresh_working.py:285-292` (same: google step_07:284, openrouter step_20:316; deploy: google step_08:238, groq step_09, openrouter step_21:241) — post-insert rollback only re-INSERTs backup; new rows already committed → duplicate rows in `working_version`/`ai_models_main`.
 - `reg/utils/db.py:196-209` + groq step_09:213-217, step_08:220 — DELETE commits before INSERT; interruption leaves provider with zero rows; backup only in memory.

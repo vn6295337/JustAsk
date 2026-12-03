@@ -4,6 +4,16 @@
 - Method: static read-only review by one agent per package. Nothing was executed. Generated outputs and `components/ui` skipped.
 - Status column below is updated as items are fixed.
 
+## Status as of 2026-12-03
+
+The record below is kept as written. What has changed since:
+
+- **The fixes are committed, and the migrations are applied.** The Status column and "Fix status (2026-11-04)" below still say otherwise. Migrations: `database/applied/2026-11-10_01` to `_03` (public write access removed, pipeline writer grants, analytics functions locked).
+- **The two migration files named under "Pending manual steps" were never committed.** The same changes are in `database/applied/2026-11-10_01_remove-public-write-access.sql` and `2026-11-10_03_lock-analytics-functions.sql`.
+- **Table names changed.** `analytics_history`, `ai_models_main`, `working_version`, `ims."30_rate_limits"` and `ims."40_model_selection_score"` moved into schema `justask` with numbered names (`2026-11-10_04_justask-schema.sql`). See [../database-map.md](../database-map.md).
+- **The analytics RPC decision is made:** `insert_analytics_snapshot` and `collect_daily_analytics` are revoked from public roles (`_03`).
+- **Still open or not checked here:** the anon write policy on `model_validations` (not in any applied migration), and live RLS on the `secrets` table.
+
 ## Reports
 
 | File | Package |
