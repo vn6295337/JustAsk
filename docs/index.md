@@ -83,7 +83,7 @@
 ## Registry
 *Model discovery pipelines (Google, Groq, OpenRouter)*
 
-- [registry/architecture.md](./registry/architecture.md) - Pipeline architecture *(outdated: `working_version` and `ai_models_main` table names)*
+- [registry/architecture.md](./registry/architecture.md) - Pipeline architecture
 
 ---
 
