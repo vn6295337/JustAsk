@@ -28,7 +28,7 @@
 ## Overview
 *Product, business case*
 
-- [overview.md](./overview.md) - Platform overview *(outdated: lists the router as a separate service)*
+- [overview.md](./overview.md) - Platform overview
 - [product-spec.md](./product-spec.md) - Product spec draft (2026-11-07)
 - [business.md](./business.md) - Why JustAsk was built *(outdated: router)*
 - [pitch.md](./pitch.md) - Enterprise AI orchestration investment pitch
@@ -48,8 +48,8 @@
 
 - [contributing.md](./contributing.md) - Setup, git workflow, PR checklist
 - [git_operations.md](./git_operations.md) - Git operations
-- [dependencies.md](./dependencies.md) - Dependencies across packages *(outdated: router)*
-- [directory-structure.md](./directory-structure.md) - Repository layout *(outdated: router)*
+- [dependencies.md](./dependencies.md) - Dependencies across packages
+- [directory-structure.md](./directory-structure.md) - Repository layout
 
 ---
 
@@ -57,7 +57,7 @@
 *System design, data flows*
 
 - [architecture.md](./architecture.md) - Platform architecture
-- [app/system-overview.md](./app/system-overview.md) - System layers, data flows, routing *(outdated: category-based provider routing)*
+- [app/system-overview.md](./app/system-overview.md) - System layers, data flows, routing
 - [app/app-how-it-works.md](./app/app-how-it-works.md) - Mobile app architecture and flow
 - [integrations.md](./integrations.md) - How the modules connect
 
@@ -66,7 +66,7 @@
 ## API
 *Endpoint reference, examples*
 
-- [api/endpoints.md](./api/endpoints.md) - Endpoints, request/response, examples *(outdated: category-based routing, Gemini 1.5 and Mixtral models)*
+- [api/endpoints.md](./api/endpoints.md) - Endpoints, request/response, examples
 
 ---
 
@@ -110,7 +110,7 @@
 ## Deployment
 *Backend & APK build, release*
 
-- [deployment.md](./deployment.md) - Where each service deploys, environment variables *(outdated: router service section)*
+- [deployment.md](./deployment.md) - Where each service deploys, environment variables
 - [api/backend.md](./api/backend.md) - Backend deployment to Render
 - [api/apk-build.md](./api/apk-build.md) - Detailed build steps
 - [api/apk-release.md](./api/apk-release.md) - GitHub release, version control

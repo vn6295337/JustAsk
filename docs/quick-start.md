@@ -34,8 +34,7 @@ eas build --platform android --type apk
 ```
 
 ### Step 3: When prompted
-- Press Enter for default profile (production)
-- Choose: APK (not App Bundle)
+- The committed `eas.json` `production` profile builds an App Bundle, not an APK, and EAS sets the version code (remote versioning with `autoIncrement`). To get an APK, add `"android": {"buildType": "apk"}` to the profile you build with. See [api/apk-build.md](./api/apk-build.md).
 
 ### Step 4: Wait 5-15 minutes
 - Monitor at: https://expo.dev/dashboard
@@ -56,6 +55,8 @@ eas build --platform android --type apk
 ---
 
 ## Release to GitHub (Phase 4.3)
+
+> No release or tag exists yet (checked 2026-12-03), and the app is not distributed. The steps below are the plan.
 
 ### Step 1: Create GitHub release
 ```bash
@@ -159,9 +160,9 @@ Share with beta testers via:
 ## Need Help?
 
 Refer to:
-- `APK_BUILD_STEPS.md` - Detailed build guide
-- `INSTALL.md` - Installation troubleshooting
-- `PHASE_4_BUILD_RELEASE.md` - Complete reference
+- [api/apk-build.md](./api/apk-build.md) - Detailed build guide
+- [installation.md](./installation.md) - Installation troubleshooting
+- [api/apk-release.md](./api/apk-release.md) - Complete reference
 
 ---
 
