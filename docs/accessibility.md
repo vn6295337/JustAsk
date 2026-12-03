@@ -9,6 +9,21 @@ Tested by: ____________________
 
 ---
 
+## Known Gaps in the Code (checked 2026-12-03)
+
+These tests are expected to fail until the code adds labels:
+
+| Test | Gap | Where |
+|---|---|---|
+| 1, 2a | The send button is an icon-only `TouchableOpacity` with no `accessibilityLabel` or `accessibilityRole` | `justask/app/src/screens/HomeScreen.js` |
+| 1 | The input has no `accessibilityLabel`; its announced name depends on the platform reading the placeholder "Ask me something..." | `HomeScreen.js` |
+| 2b | The offline banner's `cloud-offline-outline` icon has no label; only the text next to it is read | `HomeScreen.js` |
+| 2d | The badge icons have no label; only the text "Cached" or "Queued" is read | `justask/app/src/components/MessageBubble.js` |
+
+`HomeScreen.js`, `SettingsScreen.js` and `MessageBubble.js` set no accessibility props. The only ones in the app are in `AgeGate.js` and `PrivacyModal.js` (button roles, a "Close" label) and `ServerStatusBanner.js` (`accessibilityLiveRegion="polite"`).
+
+---
+
 ## Pre-Test Setup
 
 ### Environment
@@ -49,7 +64,7 @@ Tested by: ____________________
    - Settings tab
 
 ### Expected Results
-- [ ] Input field announced: "Ask me something, text input"
+- [ ] Input field announced: "Ask me something..., text input"
 - [ ] Send button announced: "Send button"
 - [ ] Response area announced with content
 - [ ] Settings tab announced
@@ -151,11 +166,11 @@ Notes: _____________________________________________________________________
 ### Test 2d: Response Badges
 **Steps**
 1. Cache a response (send same query twice)
-2. Focus on "Cached response" badge
+2. Focus on the "Cached" badge
 3. Verify announcement
 
 ### Expected Results
-- [ ] Announced: "Cached response" badge
+- [ ] Announced: "Cached" (or "Queued" for a queued answer)
 - [ ] Icon described (layers icon = cached)
 - [ ] User understands badge purpose
 
@@ -511,6 +526,30 @@ Notes: _____________________________________________________________________
 - [ ] Error messages explain problem and solution
 - [ ] Language is simple (8th grade reading level or lower, ideally)
 - [ ] Abbreviations explained
+
+### Status
+- **Pass** ✅ / **Fail** ❌
+
+Notes: _____________________________________________________________________
+
+---
+
+## Accessibility Test 13: Age Gate, Privacy Statement and Wake-Up Banner
+
+**Objective**: Screens added after this guide was written are usable with TalkBack
+
+### Steps
+1. Clear app data, then launch the app with TalkBack on
+2. On the age gate (`AgeGate.js`), move through the text and both buttons
+3. Open the privacy statement from the age gate, then close it (`PrivacyModal.js`)
+4. Confirm age, wait at least 15 minutes for the server to sleep, then send a query
+5. Listen for the wake-up banner (`ServerStatusBanner.js`)
+
+### Expected Results
+- [ ] Both age-gate choices are announced as buttons with their text
+- [ ] The privacy link is announced as a link
+- [ ] The privacy statement is readable and "Close" is announced
+- [ ] The banner text "Waiting for the server to wake up… (m:ss)" is announced without moving focus (live region)
 
 ### Status
 - **Pass** ✅ / **Fail** ❌

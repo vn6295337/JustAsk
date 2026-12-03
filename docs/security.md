@@ -9,6 +9,21 @@ Tested by: ____________________
 
 ---
 
+## Controls in the Code
+
+| Control | Where |
+|---|---|
+| Region block: HTTP 451 for the EU, EEA, UK and Switzerland | `justask/api/src/middleware/regionBlock.js` |
+| Optional shared token: 401 without it, only when `API_AUTH_TOKEN` is set. The app's copy (`EXPO_PUBLIC_API_TOKEN`) is bundled in the APK and can be extracted, so it slows abuse but is not real auth | `justask/api/src/middleware/auth.js`, `justask/api/.env.example` |
+| Per-IP limits: 30 queries and 4 syncs per minute | `justask/api/src/rate-limiting/limiter.js` |
+| Input validation: 1-2000 characters; rejects HTML script/iframe tags and event-handler attributes | `justask/api/src/middleware/validate.js` |
+| `helmet` security headers and a CORS allowlist | `justask/api/src/index.js` |
+| Request logging with `morgan('tiny')`, which leaves out IP addresses | `justask/api/src/index.js` |
+| OpenRouter requests set `data_collection: 'deny'` | `justask/api/src/providers/openrouter.js` |
+| 18+ age gate on first launch | `justask/app/src/components/AgeGate.js` |
+
+---
+
 ## Pre-Test Setup
 
 ### Environment
@@ -82,9 +97,9 @@ Notes: _____________________________________________________________________
 
 ### Expected Results
 - [ ] POST /api/query contains only: `{ query: "..." }`
-- [ ] No API keys in headers
-- [ ] No authentication tokens exposed
-- [ ] Response contains: `{ response, llm_used, category }`
+- [ ] No provider API keys in headers
+- [ ] `Authorization: Bearer <token>` is present only if `EXPO_PUBLIC_API_TOKEN` was set at build time (expected; it is extractable)
+- [ ] Response contains: `{ response, llm_used, model_name, model_rank, selection_score, category, response_time, confidence, failover_count }`
 - [ ] HTTPS used (padlock icon in browser)
 
 ### Status
@@ -138,7 +153,7 @@ Notes: _____________________________________________________________________
 - [ ] No requests to analytics services
 - [ ] No requests to third-party servers
 - [ ] No Firebase, Mixpanel, Segment, etc.
-- [ ] Backend stores nothing (stateless)
+- [ ] Backend keeps no query history (only in-memory state: ranking cache, 429 cooldowns, per-IP counters)
 - [ ] No cookies or persistent session tokens
 
 ### Status
@@ -214,9 +229,9 @@ Notes: _____________________________________________________________________
 2. Send query
 
 ### Expected Results
-- [ ] App handles long input gracefully
-- [ ] Backend validation enforced (max ~2000 chars)
-- [ ] Error message if too long: "Input too long"
+- [ ] App handles long input gracefully (the app has no length check of its own)
+- [ ] Backend validation enforced (max 2000 chars)
+- [ ] Backend error (HTTP 400): "Query cannot exceed 2000 characters (received N)"
 - [ ] No app crash
 - [ ] No buffer overflow
 
@@ -259,7 +274,9 @@ Notes: _____________________________________________________________________
 3. Observe response
 
 ### Expected Results
-- [ ] Backend accepts unauthenticated requests (by design - public API)
+- [ ] If `API_AUTH_TOKEN` is unset: backend accepts unauthenticated requests (by design, public API)
+- [ ] If `API_AUTH_TOKEN` is set: backend returns 401 without the token
+- [ ] From the EU, EEA, UK or Switzerland: backend returns 451
 - [ ] Response is normal
 - [ ] Backend doesn't expose sensitive data
 - [ ] No admin endpoints accessible without auth
@@ -295,7 +312,7 @@ Notes: _____________________________________________________________________
 **Steps**
 1. Extract APK and read `AndroidManifest.xml`
 2. Review requested permissions
-3. Check against `app.json` in source
+3. Check against `app.config.js` in source (`android.permissions`)
 
 ### Expected Results
 - [ ] Only requests: `android.permission.INTERNET`
@@ -330,10 +347,10 @@ Notes: _____________________________________________________________________
 ### Test 5c: Privacy Statement Visible
 **Steps**
 1. Open app Settings screen
-2. Look for privacy statement
+2. Open the privacy statement (`PrivacyModal`, text in `src/legal/privacyText.js`)
 
 ### Expected Results
-- [ ] Privacy statement visible: "Queries stored locally only, no history"
+- [ ] Privacy statement visible and says: questions go to Google (Gemini), Groq or OpenRouter; Google may use them and its staff may read them; the server does not save questions or answers; chat history stays on the phone until deleted in Settings
 - [ ] No claim of cloud backup (false promise)
 - [ ] Statement is accurate
 
