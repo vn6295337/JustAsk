@@ -1,10 +1,10 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-12-03 02:07:01 IST
+Generated: 2026-12-04 05:40:53 IST
 ================================================================================
 
 SUMMARY:
-  Total models      : 10
+  Total models      : 12
   Input             : 15_standardized_modalities.json
   Config            : provider_enrichment.json
   Processor         : step_16_enrich_provider.py
@@ -12,22 +12,26 @@ SUMMARY:
 
 ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
-UNKNOWN PROVIDERS (2 models):
+UNKNOWN PROVIDERS (4 models):
   Add these provider mappings to provider_enrichment.json:
+    "particle-ai": ["Provider Name", "Country"],
     "recursive": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
+    "~recursive": ["Provider Name", "Country"],
 
-UNKNOWN OFFICIAL URLS (2 unique families):
+UNKNOWN OFFICIAL URLS (4 unique families):
   Add these URL mappings to family_official_urls:
+    "particle-ai": "https://official-url-here",
     "recursive": "https://official-url-here",
     "scaledown": "https://official-url-here",
+    "~recursive": "https://official-url-here",
 
 ==================================================
 
 MODEL PROVIDER DISTRIBUTION:
    4 models: NVIDIA
+   4 models: Unknown
    2 models: Google
-   2 models: Unknown
    1 models: Liquid AI
    1 models: OpenRouter
 
@@ -35,7 +39,7 @@ Total unique model providers: 5
 
 MODEL PROVIDER COUNTRY DISTRIBUTION:
    8 models: United States
-   2 models: Unknown
+   4 models: Unknown
 
 Total unique countries: 2
 
@@ -44,10 +48,12 @@ MODEL FAMILY DISTRIBUTION:
    2 models: gemma
    1 models: liquid ai
    1 models: openrouter
+   1 models: particle-ai
    1 models: recursive
    1 models: scaledown
+   1 models: ~recursive
 
-Total unique model families: 6
+Total unique model families: 8
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -164,13 +170,27 @@ MODEL 8: openrouter/free
 
 ================================================================================
 
-MODEL 9: recursive/flint-v1.0-20261021
+MODEL 9: particle-ai/particle-1-20261027
 --------------------------------------------------
-  ID: recursive/flint-v1.0:free
-  Original Name: Recursive: Flint (free)
-  HuggingFace ID: RecursiveSI/flint
-  Canonical Slug: recursive/flint-v1.0-20261021
-  Clean Model Name: Flint
+  ID: particle-ai/particle-1:free
+  Original Name: Particle AI: Particle-1 (free)
+  HuggingFace ID: None
+  Canonical Slug: particle-ai/particle-1-20261027
+  Clean Model Name: Particle-1
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: particle-ai
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 10: recursive/flint-v1.1-20261202
+--------------------------------------------------
+  ID: recursive/flint-v1.1:free
+  Original Name: Recursive: Flint 1.1 (free)
+  HuggingFace ID: RecursiveSI/flint-v1.1
+  Canonical Slug: recursive/flint-v1.1-20261202
+  Clean Model Name: Flint 1.1
   Model Provider: Unknown
   Model Provider Country: Unknown
   Model Family: recursive
@@ -178,7 +198,7 @@ MODEL 9: recursive/flint-v1.0-20261021
 
 ================================================================================
 
-MODEL 10: scaledown/toolcall-20261201
+MODEL 11: scaledown/toolcall-20261201
 --------------------------------------------------
   ID: scaledown/toolcall:free
   Original Name: ScaleDown: Toolcall (free)
@@ -188,5 +208,19 @@ MODEL 10: scaledown/toolcall-20261201
   Model Provider: Unknown
   Model Provider Country: Unknown
   Model Family: scaledown
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 12: ~recursive/flint-latest
+--------------------------------------------------
+  ID: ~recursive/flint-latest:free
+  Original Name: Recursive: Flint Latest (free)
+  HuggingFace ID: None
+  Canonical Slug: ~recursive/flint-latest
+  Clean Model Name: Flint Latest
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: ~recursive
   Official URL: Unknown
 

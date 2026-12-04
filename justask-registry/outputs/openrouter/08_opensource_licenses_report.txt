@@ -1,6 +1,6 @@
 ================================================================================
 OPENSOURCE LICENSE MODELS REPORT
-Generated: 2026-12-03 02:06:56 IST
+Generated: 2026-12-04 05:40:47 IST
 ================================================================================
 
 SUMMARY:
@@ -18,10 +18,10 @@ Total license types: 1
 DETAILED OPENSOURCE MODEL LISTINGS:
 ================================================================================
 
-MODEL 1: recursive/flint-v1.0-20261021
+MODEL 1: recursive/flint-v1.1-20261202
 --------------------------------------------------
-  ID              : recursive/flint-v1.0:free
-  Canonical Slug  : recursive/flint-v1.0-20261021
-  HuggingFace ID  : RecursiveSI/flint
+  ID              : recursive/flint-v1.1:free
+  Canonical Slug  : recursive/flint-v1.1-20261202
+  HuggingFace ID  : RecursiveSI/flint-v1.1
   License Name    : APACHE-2.0
 

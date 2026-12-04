@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-03 02:06:47 IST
+Generated: 2026-12-04 05:40:38 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 432
+  Total models: 436
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  88 models
@@ -221,7 +221,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5:batch
     - claude-sonnet-latest
 
-  Z.ai               :  22 models
+  Z.ai               :  24 models
     - glm-4.5
     - glm-4.5-air
     - glm-4.5v
@@ -236,6 +236,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - glm-5.3
     - glm-5.3-flash
     - glm-5.3-flash:batch
+    - glm-5.3-flash:tee
     - glm-5.3-flashx
     - glm-5.3-flashx-legal
     - glm-5.3-prime
@@ -243,6 +244,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - glm-5.4
     - glm-5v-turbo
     - glm-flash-latest
+    - glm-flash-latest:tee
     - glm-latest
 
   Mistral            :  22 models
@@ -269,11 +271,12 @@ PROVIDER BREAKDOWN (Descending Order):
     - pixtral-large-2502
     - voxtral-small-24b-2507
 
-  DeepSeek           :  20 models
+  DeepSeek           :  22 models
     - deepseek-chat
     - deepseek-chat-v3-0324
     - deepseek-chat-v3.1
     - deepseek-flash-latest
+    - deepseek-flash-latest:tee
     - deepseek-pro-latest
     - deepseek-r1-0528
     - deepseek-v3.1-terminus
@@ -289,6 +292,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - deepseek-v4.1-flash
     - deepseek-v4.1-flash-1017
     - deepseek-v4.1-flash-1017:batch
+    - deepseek-v4.1-flash-1017:tee
     - deepseek-v4.1-flash:batch
 
   Meta               :  15 models
@@ -351,6 +355,14 @@ PROVIDER BREAKDOWN (Descending Order):
     - hy4-flash
     - hy4-preview
 
+  MiniMax            :   6 models
+    - minimax-m2.5
+    - minimax-m2.7
+    - minimax-m3
+    - minimax-m3.1-flash
+    - minimax-m3:batch
+    - minimax-m4
+
   AionLabs           :   6 models
     - aion-2.0
     - aion-3.0
@@ -373,13 +385,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - inkling-small
     - inkling-small:batch
 
-  MiniMax            :   5 models
-    - minimax-m2.5
-    - minimax-m2.7
-    - minimax-m3
-    - minimax-m3.1-flash
-    - minimax-m3:batch
-
   Cohere             :   5 models
     - command-a
     - command-a-plus
@@ -401,12 +406,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - sonar-pro-search
     - sonar-reasoning-pro
 
-  Upstage            :   4 models
-    - solar-mini-4-5
-    - solar-mini4
-    - solar-pro-4-contributor
-    - solar-pro4
-
   Xiaomi             :   4 models
     - mimo-v2.6-flash
     - mimo-v2.6-flash-mopd
@@ -424,10 +423,10 @@ PROVIDER BREAKDOWN (Descending Order):
     - summarize
     - toolcall:free
 
-  StepFun            :   3 models
-    - step-3.7-flash
-    - step-5
-    - step-5-preview
+  Upstage            :   3 models
+    - solar-mini-4-5
+    - solar-pro-4-contributor
+    - solar-pro4
 
   LiquidAI           :   3 models
     - lfm-2.5-24b-a2b
@@ -449,9 +448,21 @@ PROVIDER BREAKDOWN (Descending Order):
     - skyfall-36b-v2
     - unslopnemo-12b
 
+  Recursive          :   2 models
+    - flint-latest:free
+    - flint-v1.1:free
+
+  StepFun            :   2 models
+    - step-3.7-flash
+    - step-5
+
   Baidu              :   2 models
     - ernie-5.5-flash-preview:free
     - ernie-light-dt-1.0-intl
+
+  Particle AI        :   2 models
+    - particle-1
+    - particle-1:free
 
   PrismML            :   2 models
     - ternary-bonsai-2-27b
@@ -481,12 +492,6 @@ PROVIDER BREAKDOWN (Descending Order):
   Motif Technologies :   1 models
     - motif-3
 
-  Particle AI        :   1 models
-    - particle-1
-
-  Recursive          :   1 models
-    - flint-v1.0:free
-
   Elorian            :   1 models
     - glimpse
 
@@ -514,9 +519,6 @@ PROVIDER BREAKDOWN (Descending Order):
   Venice             :   1 models
     - dolphin-mistral-24b-venice-edition
 
-  TNG                :   1 models
-    - deepseek-r1t2-chimera
-
   Microsoft          :   1 models
     - phi-4
 
@@ -532,4 +534,4 @@ PROVIDER BREAKDOWN (Descending Order):
   OpenRouter         :   1 models
     - fusion
 
-Total providers: 54
+Total providers: 53

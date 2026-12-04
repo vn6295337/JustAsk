@@ -1,6 +1,6 @@
 ================================================================================
 OTHER MODEL LICENSE NAME EXTRACTIONS REPORT
-Generated: 2026-12-03 02:06:56 IST
+Generated: 2026-12-04 05:40:47 IST
 ================================================================================
 
 SUMMARY:
@@ -20,21 +20,21 @@ Total license types: 4
 DETAILED MODEL EXTRACTION RESULTS:
 ================================================================================
 
-MODEL 1: liquid/lfm-3-1.7b-20261106
+MODEL 1: recursive/flint-v1.1-20261202
+--------------------------------------------------
+  ID               : recursive/flint-v1.1:free
+  Canonical Slug   : recursive/flint-v1.1-20261202
+  HuggingFace ID   : RecursiveSI/flint-v1.1
+  Extracted License: apache-2.0
+
+================================================================================
+
+MODEL 2: liquid/lfm-3-1.7b-20261106
 --------------------------------------------------
   ID               : liquid/lfm-3-1.7b:free
   Canonical Slug   : liquid/lfm-3-1.7b-20261106
   HuggingFace ID   : LiquidAI/LFM3-1.7B
   Extracted License: lfm1.0
-
-================================================================================
-
-MODEL 2: recursive/flint-v1.0-20261021
---------------------------------------------------
-  ID               : recursive/flint-v1.0:free
-  Canonical Slug   : recursive/flint-v1.0-20261021
-  HuggingFace ID   : RecursiveSI/flint
-  Extracted License: apache-2.0
 
 ================================================================================
 

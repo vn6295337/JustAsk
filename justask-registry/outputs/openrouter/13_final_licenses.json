@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 02:07:00 IST",
+    "generated_at": "2026-12-04 05:40:52 IST",
     "total_models": 16,
     "pipeline_stage": "M_final_list_of_licenses"
   },
@@ -150,13 +150,13 @@
       "source_category": "proprietary"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "original_name": "Recursive: Flint (free)",
-      "hugging_face_id": "RecursiveSI/flint",
-      "clean_model_name": "Flint",
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "original_name": "Recursive: Flint 1.1 (free)",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "clean_model_name": "Flint 1.1",
       "license_info_text": "info",
-      "license_info_url": "https://huggingface.co/RecursiveSI/flint/blob/main/LICENSE",
+      "license_info_url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE",
       "license_name": "APACHE-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "source_category": "opensource"

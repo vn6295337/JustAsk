@@ -1,10 +1,18 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 02:06:56 IST",
+    "generated_at": "2026-12-04 05:40:47 IST",
     "total_models": 6,
     "pipeline_stage": "G_standardize_other_license_names_from_hf"
   },
   "models": [
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "name": "Recursive: Flint 1.1 (free)",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "raw_extracted_license": "apache-2.0",
+      "standardized_license_name": "APACHE-2.0"
+    },
     {
       "id": "liquid/lfm-3-1.7b:free",
       "canonical_slug": "liquid/lfm-3-1.7b-20261106",
@@ -12,14 +20,6 @@
       "hugging_face_id": "LiquidAI/LFM3-1.7B",
       "raw_extracted_license": "lfm1.0",
       "standardized_license_name": "LFM1.0"
-    },
-    {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "name": "Recursive: Flint (free)",
-      "hugging_face_id": "RecursiveSI/flint",
-      "raw_extracted_license": "apache-2.0",
-      "standardized_license_name": "APACHE-2.0"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",

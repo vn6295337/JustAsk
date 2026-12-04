@@ -1,6 +1,6 @@
 ================================================================================
 OTHER LICENSE INFO URLS REPORT
-Generated: 2026-12-03 02:06:51 IST
+Generated: 2026-12-04 05:40:43 IST
 ================================================================================
 
 SUMMARY:
@@ -36,12 +36,12 @@ MODEL 2: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 3: recursive/flint-v1.0-20261021
+MODEL 3: recursive/flint-v1.1-20261202
 --------------------------------------------------
-  ID              : recursive/flint-v1.0:free
-  Canonical Slug  : recursive/flint-v1.0-20261021
-  HuggingFace ID  : RecursiveSI/flint
-  License Info URL: https://huggingface.co/RecursiveSI/flint/blob/main/LICENSE
+  ID              : recursive/flint-v1.1:free
+  Canonical Slug  : recursive/flint-v1.1-20261202
+  HuggingFace ID  : RecursiveSI/flint-v1.1
+  License Info URL: https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE
 
 ================================================================================
 

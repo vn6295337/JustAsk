@@ -1,10 +1,48 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 02:07:02 IST",
-    "total_models": 10,
+    "generated_at": "2026-12-04 05:40:54 IST",
+    "total_models": 12,
     "pipeline_stage": "18_filter_db_data"
   },
   "models": [
+    {
+      "id": "",
+      "inference_provider": "OpenRouter",
+      "model_provider": "Unknown",
+      "human_readable_name": "Flint Latest",
+      "provider_slug": "flint-latest",
+      "model_provider_country": "Unknown",
+      "official_url": "Unknown",
+      "input_modalities": "Text",
+      "output_modalities": "Text",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "",
+      "license_url": "",
+      "rate_limits": "20 requests/min 50/day",
+      "provider_api_access": "https://openrouter.ai/settings/keys",
+      "created_at": "2026-12-04T00:10:53.894946+00:00",
+      "updated_at": "2026-12-04T00:10:53.894946+00:00"
+    },
+    {
+      "id": "",
+      "inference_provider": "OpenRouter",
+      "model_provider": "Unknown",
+      "human_readable_name": "Flint 1.1",
+      "provider_slug": "flint-v1.1-20261202",
+      "model_provider_country": "Unknown",
+      "official_url": "Unknown",
+      "input_modalities": "Text",
+      "output_modalities": "Text",
+      "license_info_text": "info",
+      "license_info_url": "https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE",
+      "license_name": "APACHE-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "rate_limits": "20 requests/min 50/day",
+      "provider_api_access": "https://openrouter.ai/settings/keys",
+      "created_at": "2026-12-04T00:10:53.894952+00:00",
+      "updated_at": "2026-12-04T00:10:53.894952+00:00"
+    },
     {
       "id": "",
       "inference_provider": "OpenRouter",
@@ -21,8 +59,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995877+00:00",
-      "updated_at": "2026-12-02T20:37:01.995877+00:00"
+      "created_at": "2026-12-04T00:10:53.894955+00:00",
+      "updated_at": "2026-12-04T00:10:53.894955+00:00"
     },
     {
       "id": "",
@@ -40,27 +78,27 @@
       "license_url": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/LICENSE",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995882+00:00",
-      "updated_at": "2026-12-02T20:37:01.995882+00:00"
+      "created_at": "2026-12-04T00:10:53.894958+00:00",
+      "updated_at": "2026-12-04T00:10:53.894958+00:00"
     },
     {
       "id": "",
       "inference_provider": "OpenRouter",
       "model_provider": "Unknown",
-      "human_readable_name": "Flint",
-      "provider_slug": "flint-v1.0-20261021",
+      "human_readable_name": "Particle-1",
+      "provider_slug": "particle-1-20261027",
       "model_provider_country": "Unknown",
       "official_url": "Unknown",
-      "input_modalities": "Text",
+      "input_modalities": "Text, Image",
       "output_modalities": "Text",
-      "license_info_text": "info",
-      "license_info_url": "https://huggingface.co/RecursiveSI/flint/blob/main/LICENSE",
-      "license_name": "APACHE-2.0",
-      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "",
+      "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995885+00:00",
-      "updated_at": "2026-12-02T20:37:01.995885+00:00"
+      "created_at": "2026-12-04T00:10:53.894960+00:00",
+      "updated_at": "2026-12-04T00:10:53.894960+00:00"
     },
     {
       "id": "",
@@ -78,8 +116,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995889+00:00",
-      "updated_at": "2026-12-02T20:37:01.995889+00:00"
+      "created_at": "2026-12-04T00:10:53.894963+00:00",
+      "updated_at": "2026-12-04T00:10:53.894963+00:00"
     },
     {
       "id": "",
@@ -97,8 +135,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16/blob/main/LICENSE",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995892+00:00",
-      "updated_at": "2026-12-02T20:37:01.995892+00:00"
+      "created_at": "2026-12-04T00:10:53.894965+00:00",
+      "updated_at": "2026-12-04T00:10:53.894965+00:00"
     },
     {
       "id": "",
@@ -116,8 +154,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995894+00:00",
-      "updated_at": "2026-12-02T20:37:01.995894+00:00"
+      "created_at": "2026-12-04T00:10:53.894970+00:00",
+      "updated_at": "2026-12-04T00:10:53.894970+00:00"
     },
     {
       "id": "",
@@ -135,8 +173,8 @@
       "license_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995896+00:00",
-      "updated_at": "2026-12-02T20:37:01.995896+00:00"
+      "created_at": "2026-12-04T00:10:53.894976+00:00",
+      "updated_at": "2026-12-04T00:10:53.894976+00:00"
     },
     {
       "id": "",
@@ -154,8 +192,8 @@
       "license_url": "https://ai.google.dev/gemma/terms",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995901+00:00",
-      "updated_at": "2026-12-02T20:37:01.995901+00:00"
+      "created_at": "2026-12-04T00:10:53.894979+00:00",
+      "updated_at": "2026-12-04T00:10:53.894979+00:00"
     },
     {
       "id": "",
@@ -173,8 +211,8 @@
       "license_url": "https://ai.google.dev/gemma/terms",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995905+00:00",
-      "updated_at": "2026-12-02T20:37:01.995905+00:00"
+      "created_at": "2026-12-04T00:10:53.894981+00:00",
+      "updated_at": "2026-12-04T00:10:53.894981+00:00"
     },
     {
       "id": "",
@@ -192,8 +230,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-02T20:37:01.995908+00:00",
-      "updated_at": "2026-12-02T20:37:01.995908+00:00"
+      "created_at": "2026-12-04T00:10:53.894983+00:00",
+      "updated_at": "2026-12-04T00:10:53.894983+00:00"
     }
   ]
 }

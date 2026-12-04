@@ -1,10 +1,38 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 02:07:01 IST",
-    "total_models": 10,
+    "generated_at": "2026-12-04 05:40:53 IST",
+    "total_models": 12,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
   "models": [
+    {
+      "id": "~recursive/flint-latest:free",
+      "canonical_slug": "~recursive/flint-latest",
+      "original_name": "Recursive: Flint Latest (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Flint Latest",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "original_name": "Recursive: Flint 1.1 (free)",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "clean_model_name": "Flint 1.1",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
     {
       "id": "scaledown/toolcall:free",
       "canonical_slug": "scaledown/toolcall-20261201",
@@ -34,16 +62,16 @@
       "google_enhancement_status": "no_google_model"
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "original_name": "Recursive: Flint (free)",
-      "hugging_face_id": "RecursiveSI/flint",
-      "clean_model_name": "Flint",
-      "raw_input_modalities": "text",
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "original_name": "Particle AI: Particle-1 (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Particle-1",
+      "raw_input_modalities": "text, image",
       "raw_output_modalities": "text",
-      "enhanced_input_modalities": "text",
+      "enhanced_input_modalities": "text, image",
       "enhanced_output_modalities": "text",
-      "standardized_input_modalities": "Text",
+      "standardized_input_modalities": "Text, Image",
       "standardized_output_modalities": "Text",
       "google_enhancement_status": "no_google_model"
     },

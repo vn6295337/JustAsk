@@ -1,6 +1,6 @@
 ================================================================================
 FINAL CONSOLIDATED LICENSE LIST REPORT
-Generated: 2026-12-03 02:07:00 IST
+Generated: 2026-12-04 05:40:52 IST
 ================================================================================
 
 SUMMARY:
@@ -138,15 +138,15 @@ MODEL 7: google/gemma-4-31b-it-20260402
 
 ================================================================================
 
-MODEL 8: recursive/flint-v1.0-20261021
+MODEL 8: recursive/flint-v1.1-20261202
 --------------------------------------------------
-  ID: recursive/flint-v1.0:free
-  Original Name: Recursive: Flint (free)
-  HuggingFace ID: RecursiveSI/flint
-  Canonical Slug: recursive/flint-v1.0-20261021
-  Clean Model Name: Flint
+  ID: recursive/flint-v1.1:free
+  Original Name: Recursive: Flint 1.1 (free)
+  HuggingFace ID: RecursiveSI/flint-v1.1
+  Canonical Slug: recursive/flint-v1.1-20261202
+  Clean Model Name: Flint 1.1
   License Info Text: info
-  License Info URL: https://huggingface.co/RecursiveSI/flint/blob/main/LICENSE
+  License Info URL: https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE
   License Name: APACHE-2.0
   License URL: https://www.apache.org/licenses/LICENSE-2.0
   Source Category: opensource

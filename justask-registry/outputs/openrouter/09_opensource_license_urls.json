@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 02:06:57 IST",
+    "generated_at": "2026-12-04 05:40:48 IST",
     "total_models": 1,
     "pipeline_stage": "I_opensource_license_urls"
   },
   "models": [
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "name": "Recursive: Flint (free)",
-      "hugging_face_id": "RecursiveSI/flint",
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "name": "Recursive: Flint 1.1 (free)",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
       "license_name": "APACHE-2.0",
       "official_license_url": "https://www.apache.org/licenses/LICENSE-2.0"
     }
