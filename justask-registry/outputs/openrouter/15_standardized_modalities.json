@@ -1,10 +1,24 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04 05:40:53 IST",
-    "total_models": 12,
+    "generated_at": "2026-12-05 12:04:53 IST",
+    "total_models": 13,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "original_name": "Tinsel Alpha",
+      "hugging_face_id": null,
+      "clean_model_name": "Tinsel Alpha",
+      "raw_input_modalities": "text, image, video, file, audio",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text, image, video, file, audio",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text, Image, Audio, Video, File",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
     {
       "id": "~recursive/flint-latest:free",
       "canonical_slug": "~recursive/flint-latest",

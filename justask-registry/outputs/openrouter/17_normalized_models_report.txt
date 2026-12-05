@@ -1,6 +1,6 @@
 ================================================================================
 CREATED DATABASE SCHEMA - DATA QUALITY REPORT
-Generated: 2026-12-04 05:40:53 IST
+Generated: 2026-12-05 12:04:53 IST
 ================================================================================
 
 DATA QUALITY ISSUES:
@@ -9,7 +9,7 @@ DATA QUALITY ISSUES:
 MISSING OR EMPTY VALUES:
 ------------------------------
 
-LICENSE INFO TEXT (11 models):
+LICENSE INFO TEXT (12 models):
   - Flint Latest
   - Free Models Router
   - Gemma 4 26B A4b IT 20260403
@@ -20,9 +20,10 @@ LICENSE INFO TEXT (11 models):
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
   - Particle-1
+  - Tinsel Alpha
   - Toolcall
 
-LICENSE INFO URL (11 models):
+LICENSE INFO URL (12 models):
   - Flint Latest
   - Free Models Router
   - Gemma 4 26B A4b IT 20260403
@@ -33,37 +34,41 @@ LICENSE INFO URL (11 models):
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
   - Particle-1
+  - Tinsel Alpha
   - Toolcall
 
-LICENSE NAME (4 models):
+LICENSE NAME (5 models):
   - Flint Latest
   - Free Models Router
   - Particle-1
+  - Tinsel Alpha
   - Toolcall
 
-LICENSE URL (4 models):
+LICENSE URL (5 models):
   - Flint Latest
   - Free Models Router
   - Particle-1
+  - Tinsel Alpha
   - Toolcall
 
 UNKNOWN OR 'NOT FOUND' VALUES:
 ------------------------------
 
-MODEL PROVIDER (4 models):
+MODEL PROVIDER (5 models):
   - Flint 1.1
   - Flint Latest
   - Particle-1
+  - Tinsel Alpha
   - Toolcall
 
 DATA QUALITY SUMMARY:
 ------------------------------
-Total models: 12
-Missing license info text: 11 (91.7%)
-Missing license info url: 11 (91.7%)
-Missing license name: 4 (33.3%)
-Missing license url: 4 (33.3%)
-Unknown model provider: 4 (33.3%)
+Total models: 13
+Missing license info text: 12 (92.3%)
+Missing license info url: 12 (92.3%)
+Missing license name: 5 (38.5%)
+Missing license url: 5 (38.5%)
+Unknown model provider: 5 (38.5%)
 
 ================================================================================
 
@@ -180,7 +185,17 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 12. Toolcall
+ 12. Tinsel Alpha
+     Provider           : Unknown (Unknown)
+     Modalities         : Text, Image, Audio, Video, File → Text
+     License            : 
+     License Info       : 
+     License URL        : 
+     Official URL       : Unknown
+     Rate Limits        : 20 requests/min 50/day
+     Provider API Access: https://openrouter.ai/settings/keys
+
+ 13. Toolcall
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 

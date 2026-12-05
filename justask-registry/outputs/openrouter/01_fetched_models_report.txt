@@ -1,6 +1,6 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-04 05:40:38 IST
+Generated: 2026-12-05 12:04:42 IST
 ================================================================================
 
 SUMMARY:
@@ -151,7 +151,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - lyria-3-clip-preview
     - lyria-3-pro-preview
 
-  Qwen               :  40 models
+  Qwen               :  41 models
     - qwen-plus
     - qwen2.5-vl-72b-instruct
     - qwen3-14b
@@ -191,6 +191,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3.8-max-0902:batch
     - qwen3.8-max-prime
     - qwen3.8-omni-flash
+    - qwen4-35b-a3b
     - qwen4-max
 
   Anthropic          :  26 models
@@ -519,14 +520,14 @@ PROVIDER BREAKDOWN (Descending Order):
   Venice             :   1 models
     - dolphin-mistral-24b-venice-edition
 
+  TNG                :   1 models
+    - deepseek-r1t2-chimera
+
   Microsoft          :   1 models
     - phi-4
 
   Sao10K             :   1 models
     - l3-lunaris-8b
-
-  Mancer             :   1 models
-    - weaver
 
   TypeSafe           :   1 models
     - jev-router
