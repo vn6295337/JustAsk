@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05 12:04:54 IST",
+    "generated_at": "2026-12-06 11:51:37 IST",
     "total_models": 13,
     "pipeline_stage": "18_filter_db_data"
   },
@@ -21,8 +21,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985101+00:00",
-      "updated_at": "2026-12-05T06:34:53.985101+00:00"
+      "created_at": "2026-12-06T06:21:37.550590+00:00",
+      "updated_at": "2026-12-06T06:21:37.550590+00:00"
     },
     {
       "id": "",
@@ -40,8 +40,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985105+00:00",
-      "updated_at": "2026-12-05T06:34:53.985105+00:00"
+      "created_at": "2026-12-06T06:21:37.550596+00:00",
+      "updated_at": "2026-12-06T06:21:37.550596+00:00"
     },
     {
       "id": "",
@@ -59,8 +59,8 @@
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985108+00:00",
-      "updated_at": "2026-12-05T06:34:53.985108+00:00"
+      "created_at": "2026-12-06T06:21:37.550599+00:00",
+      "updated_at": "2026-12-06T06:21:37.550599+00:00"
     },
     {
       "id": "",
@@ -78,8 +78,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985110+00:00",
-      "updated_at": "2026-12-05T06:34:53.985110+00:00"
+      "created_at": "2026-12-06T06:21:37.550602+00:00",
+      "updated_at": "2026-12-06T06:21:37.550602+00:00"
     },
     {
       "id": "",
@@ -97,8 +97,8 @@
       "license_url": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/LICENSE",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985112+00:00",
-      "updated_at": "2026-12-05T06:34:53.985112+00:00"
+      "created_at": "2026-12-06T06:21:37.550604+00:00",
+      "updated_at": "2026-12-06T06:21:37.550604+00:00"
     },
     {
       "id": "",
@@ -116,8 +116,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985114+00:00",
-      "updated_at": "2026-12-05T06:34:53.985114+00:00"
+      "created_at": "2026-12-06T06:21:37.550606+00:00",
+      "updated_at": "2026-12-06T06:21:37.550606+00:00"
     },
     {
       "id": "",
@@ -135,8 +135,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985117+00:00",
-      "updated_at": "2026-12-05T06:34:53.985117+00:00"
+      "created_at": "2026-12-06T06:21:37.550611+00:00",
+      "updated_at": "2026-12-06T06:21:37.550611+00:00"
     },
     {
       "id": "",
@@ -154,8 +154,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16/blob/main/LICENSE",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985122+00:00",
-      "updated_at": "2026-12-05T06:34:53.985122+00:00"
+      "created_at": "2026-12-06T06:21:37.550616+00:00",
+      "updated_at": "2026-12-06T06:21:37.550616+00:00"
     },
     {
       "id": "",
@@ -173,8 +173,8 @@
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985125+00:00",
-      "updated_at": "2026-12-05T06:34:53.985125+00:00"
+      "created_at": "2026-12-06T06:21:37.550619+00:00",
+      "updated_at": "2026-12-06T06:21:37.550619+00:00"
     },
     {
       "id": "",
@@ -192,8 +192,8 @@
       "license_url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16/blob/main/README.md",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985128+00:00",
-      "updated_at": "2026-12-05T06:34:53.985128+00:00"
+      "created_at": "2026-12-06T06:21:37.550622+00:00",
+      "updated_at": "2026-12-06T06:21:37.550622+00:00"
     },
     {
       "id": "",
@@ -211,8 +211,8 @@
       "license_url": "https://ai.google.dev/gemma/terms",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985130+00:00",
-      "updated_at": "2026-12-05T06:34:53.985130+00:00"
+      "created_at": "2026-12-06T06:21:37.550624+00:00",
+      "updated_at": "2026-12-06T06:21:37.550624+00:00"
     },
     {
       "id": "",
@@ -230,8 +230,8 @@
       "license_url": "https://ai.google.dev/gemma/terms",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985131+00:00",
-      "updated_at": "2026-12-05T06:34:53.985131+00:00"
+      "created_at": "2026-12-06T06:21:37.550626+00:00",
+      "updated_at": "2026-12-06T06:21:37.550626+00:00"
     },
     {
       "id": "",
@@ -249,8 +249,8 @@
       "license_url": "",
       "rate_limits": "20 requests/min 50/day",
       "provider_api_access": "https://openrouter.ai/settings/keys",
-      "created_at": "2026-12-05T06:34:53.985133+00:00",
-      "updated_at": "2026-12-05T06:34:53.985133+00:00"
+      "created_at": "2026-12-06T06:21:37.550628+00:00",
+      "updated_at": "2026-12-06T06:21:37.550628+00:00"
     }
   ]
 }
