@@ -1,6 +1,6 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-06 11:51:24 IST
+Generated: 2026-12-07 12:20:04 IST
 ================================================================================
 
 SUMMARY:
@@ -452,7 +452,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - step-5
 
   Baidu              :   2 models
-    - ernie-5.5-flash-preview:free
+    - ernie-5.5-flash-preview
     - ernie-light-dt-1.0-intl
 
   Particle AI        :   2 models
