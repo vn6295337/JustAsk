@@ -1,28 +1,28 @@
 Supabase Groq Working Version Refresh Report
-Last Run: 2026-12-07 06:49:37
+Last Run: 2026-12-08 10:10:48
 ============================================================
 
-2026-12-07 06:49:37,320 - INFO - ============================================================
-2026-12-07 06:49:37,320 - INFO - SUPABASE GROQ DATA REFRESH STARTED
-2026-12-07 06:49:37,320 - INFO - ============================================================
-2026-12-07 06:49:38,443 - INFO - ✅ Database connection established
-2026-12-07 06:49:38,444 - INFO -    Target table: justask."10_free-models-staging"
-2026-12-07 06:49:38,899 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/groq/06_normalized_models.json...
-2026-12-07 06:49:38,900 - INFO - ✅ Loaded 6 valid Groq models from JSON
-2026-12-07 06:49:38,900 - INFO - 🧹 Preparing data for database insertion...
-2026-12-07 06:49:38,900 - INFO - ✅ Prepared 6 models for insertion
-2026-12-07 06:49:38,900 - INFO - 📤 Atomically replacing 6 -> 6 Groq rows in justask."10_free-models-staging"...
-2026-12-07 06:49:39,659 - INFO - ✅ Replaced and verified 6 models (committed)
-2026-12-07 06:49:39,660 - INFO - ============================================================
-2026-12-07 06:49:39,660 - INFO - 🎉 SUPABASE GROQ DATA REFRESH COMPLETED SUCCESSFULLY
-2026-12-07 06:49:39,660 - INFO - ============================================================
-2026-12-07 06:49:39,660 - INFO - 📊 Summary:
-2026-12-07 06:49:39,660 - INFO -    • Initial Groq records: 6
-2026-12-07 06:49:39,660 - INFO -    • Records deleted: 6
-2026-12-07 06:49:39,660 - INFO -    • New records inserted: 6
-2026-12-07 06:49:39,660 - INFO -    • Final record count: 6
-2026-12-07 06:49:39,660 - INFO -    • Model-AA mappings: Refreshed for Groq
-2026-12-07 06:49:39,660 - INFO -    • Processing time: 0:00:02.339285
-2026-12-07 06:49:39,660 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/groq/07_refresh_working_report.txt
-2026-12-07 06:49:39,660 - INFO - ============================================================
-2026-12-07 06:49:39,660 - INFO - Database connection closed
+2026-12-08 10:10:48,922 - INFO - ============================================================
+2026-12-08 10:10:48,922 - INFO - SUPABASE GROQ DATA REFRESH STARTED
+2026-12-08 10:10:48,922 - INFO - ============================================================
+2026-12-08 10:10:50,348 - INFO - ✅ Database connection established
+2026-12-08 10:10:50,348 - INFO -    Target table: justask."10_free-models-staging"
+2026-12-08 10:10:50,817 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/groq/06_normalized_models.json...
+2026-12-08 10:10:50,817 - INFO - ✅ Loaded 6 valid Groq models from JSON
+2026-12-08 10:10:50,818 - INFO - 🧹 Preparing data for database insertion...
+2026-12-08 10:10:50,818 - INFO - ✅ Prepared 6 models for insertion
+2026-12-08 10:10:50,818 - INFO - 📤 Atomically replacing 6 -> 6 Groq rows in justask."10_free-models-staging"...
+2026-12-08 10:10:51,758 - INFO - ✅ Replaced and verified 6 models (committed)
+2026-12-08 10:10:51,758 - INFO - ============================================================
+2026-12-08 10:10:51,758 - INFO - 🎉 SUPABASE GROQ DATA REFRESH COMPLETED SUCCESSFULLY
+2026-12-08 10:10:51,758 - INFO - ============================================================
+2026-12-08 10:10:51,758 - INFO - 📊 Summary:
+2026-12-08 10:10:51,758 - INFO -    • Initial Groq records: 6
+2026-12-08 10:10:51,758 - INFO -    • Records deleted: 6
+2026-12-08 10:10:51,758 - INFO -    • New records inserted: 6
+2026-12-08 10:10:51,758 - INFO -    • Final record count: 6
+2026-12-08 10:10:51,758 - INFO -    • Model-AA mappings: Refreshed for Groq
+2026-12-08 10:10:51,758 - INFO -    • Processing time: 0:00:02.835798
+2026-12-08 10:10:51,758 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/groq/07_refresh_working_report.txt
+2026-12-08 10:10:51,758 - INFO - ============================================================
+2026-12-08 10:10:51,759 - INFO - Database connection closed
