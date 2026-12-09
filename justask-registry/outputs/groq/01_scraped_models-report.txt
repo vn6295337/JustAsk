@@ -1,7 +1,7 @@
 GROQ PRODUCTION MODELS EXTRACTION REPORT
 ================================================================================
 
-Generated: 2026-12-08T10:10:15.038878
+Generated: 2026-12-09T10:10:00.914162
 Total Models: 6
 
 MODELS BY SOURCE:
