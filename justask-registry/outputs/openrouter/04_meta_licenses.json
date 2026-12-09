@@ -1,8 +1,20 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08 15:41:36 IST",
-    "total_models": 0,
+    "generated_at": "2026-12-09 15:41:04 IST",
+    "total_models": 1,
     "pipeline_stage": "D_extract_meta_licenses"
   },
-  "models": []
+  "models": [
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
+      "original_name": "Meta: Muse Ember 1.1 (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Muse Ember 1.1",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "UNKNOWN",
+      "license_url": "Unknown"
+    }
+  ]
 }

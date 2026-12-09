@@ -1,6 +1,6 @@
 ================================================================================
 RAW MODALITIES EXTRACTION REPORT
-Generated: 2026-12-08 15:41:49 IST
+Generated: 2026-12-09 15:41:16 IST
 ================================================================================
 
 SUMMARY:
@@ -181,13 +181,13 @@ MODEL 12: nvidia/nemotron-3.5-super-vl-20261015
 
 ================================================================================
 
-MODEL 13: stealth/tinsel-alpha
+MODEL 13: meta/muse-ember-1.1-20261208
 --------------------------------------------------
-  ID: stealth/tinsel-alpha
-  Original Name: Tinsel Alpha
+  ID: meta/muse-ember-1.1:free
+  Original Name: Meta: Muse Ember 1.1 (free)
   HuggingFace ID: None
-  Canonical Slug: stealth/tinsel-alpha
-  Clean Model Name: Tinsel Alpha
+  Canonical Slug: meta/muse-ember-1.1-20261208
+  Clean Model Name: Muse Ember 1.1
   Raw Input Modalities: text, image, video, file, audio
   Raw Output Modalities: text
 

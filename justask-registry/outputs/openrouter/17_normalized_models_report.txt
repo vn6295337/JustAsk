@@ -1,6 +1,6 @@
 ================================================================================
 CREATED DATABASE SCHEMA - DATA QUALITY REPORT
-Generated: 2026-12-08 15:41:49 IST
+Generated: 2026-12-09 15:41:17 IST
 ================================================================================
 
 DATA QUALITY ISSUES:
@@ -15,12 +15,12 @@ LICENSE INFO TEXT (12 models):
   - Gemma 4 26B A4b IT 20260403
   - Gemma 4 31B IT 20260402
   - LFM3-1.7B
+  - Muse Ember 1.1
   - Nemotron 3 Nano Omni
   - Nemotron 3 Ultra
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
   - Particle-1
-  - Tinsel Alpha
   - Toolcall
 
 LICENSE INFO URL (12 models):
@@ -29,46 +29,47 @@ LICENSE INFO URL (12 models):
   - Gemma 4 26B A4b IT 20260403
   - Gemma 4 31B IT 20260402
   - LFM3-1.7B
+  - Muse Ember 1.1
   - Nemotron 3 Nano Omni
   - Nemotron 3 Ultra
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
   - Particle-1
-  - Tinsel Alpha
   - Toolcall
 
-LICENSE NAME (5 models):
+LICENSE NAME (4 models):
   - Flint Latest
   - Free Models Router
   - Particle-1
-  - Tinsel Alpha
   - Toolcall
 
-LICENSE URL (5 models):
+LICENSE URL (4 models):
   - Flint Latest
   - Free Models Router
   - Particle-1
-  - Tinsel Alpha
   - Toolcall
 
 UNKNOWN OR 'NOT FOUND' VALUES:
 ------------------------------
 
-MODEL PROVIDER (5 models):
+MODEL PROVIDER (4 models):
   - Flint 1.1
   - Flint Latest
   - Particle-1
-  - Tinsel Alpha
   - Toolcall
+
+LICENSE NAME (1 models):
+  - Muse Ember 1.1
 
 DATA QUALITY SUMMARY:
 ------------------------------
 Total models: 13
 Missing license info text: 12 (92.3%)
 Missing license info url: 12 (92.3%)
-Missing license name: 5 (38.5%)
-Missing license url: 5 (38.5%)
-Unknown model provider: 5 (38.5%)
+Missing license name: 4 (30.8%)
+Missing license url: 4 (30.8%)
+Unknown model provider: 4 (30.8%)
+Unknown license name: 1 (7.7%)
 
 ================================================================================
 
@@ -105,7 +106,17 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  4. Nemotron 3 Nano Omni
+  4. Muse Ember 1.1
+     Provider           : Meta (United States)
+     Modalities         : Text, Image, Audio, Video, File → Text
+     License            : UNKNOWN
+     License Info       : 
+     License URL        : Unknown
+     Official URL       : https://llama.meta.com/
+     Rate Limits        : 20 requests/min 50/day
+     Provider API Access: https://openrouter.ai/settings/keys
+
+  5. Nemotron 3 Nano Omni
      Provider           : NVIDIA (United States)
      Modalities         : Text, Image, Audio, Video → Text
      License            : NVIDIA
@@ -115,7 +126,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  5. Nemotron 3 Ultra
+  6. Nemotron 3 Ultra
      Provider           : NVIDIA (United States)
      Modalities         : Text → Text
      License            : OPENMDW-1.1
@@ -125,7 +136,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  6. Nemotron 3.5 Lightning
+  7. Nemotron 3.5 Lightning
      Provider           : NVIDIA (United States)
      Modalities         : Text → Text
      License            : OPENMDW-1.1
@@ -135,7 +146,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  7. Nemotron 3.5 Super VL
+  8. Nemotron 3.5 Super VL
      Provider           : NVIDIA (United States)
      Modalities         : Text, Image, Video → Text
      License            : OPENMDW-1.1
@@ -145,7 +156,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  8. Free Models Router
+  9. Free Models Router
      Provider           : OpenRouter (United States)
      Modalities         : Text, Image → Text
      License            : 
@@ -155,7 +166,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
-  9. Flint 1.1
+ 10. Flint 1.1
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : APACHE-2.0
@@ -165,7 +176,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 10. Flint Latest
+ 11. Flint Latest
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 
@@ -175,19 +186,9 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 11. Particle-1
+ 12. Particle-1
      Provider           : Unknown (Unknown)
      Modalities         : Text, Image → Text
-     License            : 
-     License Info       : 
-     License URL        : 
-     Official URL       : Unknown
-     Rate Limits        : 20 requests/min 50/day
-     Provider API Access: https://openrouter.ai/settings/keys
-
- 12. Tinsel Alpha
-     Provider           : Unknown (Unknown)
-     Modalities         : Text, Image, Audio, Video, File → Text
      License            : 
      License Info       : 
      License URL        : 

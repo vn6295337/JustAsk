@@ -1,6 +1,6 @@
 ================================================================================
 STANDARDIZED MODALITIES REPORT
-Generated: 2026-12-08 15:41:49 IST
+Generated: 2026-12-09 15:41:16 IST
 ================================================================================
 
 SUMMARY:
@@ -168,13 +168,13 @@ MODEL 9: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 10: stealth/tinsel-alpha
+MODEL 10: meta/muse-ember-1.1-20261208
 --------------------------------------------------
-  ID: stealth/tinsel-alpha
-  Original Name: Tinsel Alpha
+  ID: meta/muse-ember-1.1:free
+  Original Name: Meta: Muse Ember 1.1 (free)
   HuggingFace ID: None
-  Canonical Slug: stealth/tinsel-alpha
-  Clean Model Name: Tinsel Alpha
+  Canonical Slug: meta/muse-ember-1.1-20261208
+  Clean Model Name: Muse Ember 1.1
   Raw Input Modalities: text, image, video, file, audio
   Raw Output Modalities: text
   Standardized Input Modalities: Text, Image, Audio, Video, File

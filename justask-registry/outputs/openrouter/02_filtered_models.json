@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08 15:41:35 IST",
+    "generated_at": "2026-12-09 15:41:03 IST",
     "total_models": 13,
     "pipeline_stage": "B_filter_models"
   },
   "models": [
     {
-      "id": "stealth/tinsel-alpha",
-      "canonical_slug": "stealth/tinsel-alpha",
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
       "hugging_face_id": null,
       "is_open_weight": false,
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "context_length": 1048576,
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -35,7 +35,7 @@
       },
       "top_provider": {
         "context_length": 1048576,
-        "max_completion_tokens": 943718,
+        "max_completion_tokens": 524288,
         "is_moderated": false
       },
       "per_request_limits": null,
@@ -44,19 +44,22 @@
         "max_tokens",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
         "top_p"
       ],
       "default_parameters": {},
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": "2026-12-08",
+      "expiration_date": null,
       "links": {
-        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
       },
       "endpoints": [
         "/api/v1/chat/completions",
@@ -67,7 +70,12 @@
       "reasoning": {
         "mandatory": true,
         "supported_efforts": [
-          "max"
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
         ],
         "default_effort": "max"
       }
@@ -477,29 +485,29 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 909,
-            "win_rate": 21.2,
+            "elo": 906,
+            "win_rate": 20.9,
             "rank": 36
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1090,
-            "win_rate": 35.7,
+            "elo": 1087,
+            "win_rate": 35.4,
             "rank": 46
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1071,
-            "win_rate": 26.2,
-            "rank": 100
+            "elo": 1069,
+            "win_rate": 26,
+            "rank": 101
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.3,
+            "win_rate": 31.4,
             "rank": 96
           },
           {
@@ -526,16 +534,16 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1128,
+            "elo": 1127,
             "win_rate": 31.2,
-            "rank": 90
+            "rank": 93
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203,
-            "win_rate": 34.2,
-            "rank": 96
+            "elo": 1204,
+            "win_rate": 34.3,
+            "rank": 95
           }
         ],
         "artificial_analysis": {
@@ -699,9 +707,16 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1114,
-            "win_rate": 37.4,
+            "elo": 1115,
+            "win_rate": 37.6,
             "rank": 43
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1160,
+            "win_rate": 47.6,
+            "rank": 20
           },
           {
             "arena": "models",
@@ -713,9 +728,9 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1094,
+            "elo": 1088,
             "win_rate": 39.2,
-            "rank": 66
+            "rank": 67
           },
           {
             "arena": "models",
@@ -728,7 +743,7 @@
             "arena": "models",
             "category": "dataviz",
             "elo": 1135,
-            "win_rate": 37.4,
+            "win_rate": 37.5,
             "rank": 94
           },
           {
@@ -757,7 +772,7 @@
             "category": "website",
             "elo": 1178,
             "win_rate": 34.3,
-            "rank": 104
+            "rank": 105
           }
         ],
         "artificial_analysis": {

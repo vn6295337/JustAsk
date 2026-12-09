@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-08 15:41:35 IST
+Generated: 2026-12-09 15:41:03 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 435
+  Total models: 440
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  85 models
@@ -94,7 +94,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - o3
     - o3-pro
 
-  Google             :  55 models
+  Google             :  57 models
     - gemini-2.5-flash-image
     - gemini-2.5-flash-lite
     - gemini-2.5-pro-preview
@@ -135,6 +135,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - gemini-hydrogen-latest
     - gemini-nano-banana-2.1
     - gemini-nano-banana-2.1:batch
+    - gemini-nano-banana-3
     - gemini-neon-latest
     - gemini-omni-1.1-flash
     - gemini-omni-1.2-flash
@@ -148,10 +149,11 @@ PROVIDER BREAKDOWN (Descending Order):
     - gemma-4-26b-a4b-it:tee
     - gemma-4-31b-it
     - gemma-4-31b-it:free
+    - gemma-4-31b-it:tee
     - lyria-3-clip-preview
     - lyria-3-pro-preview
 
-  Qwen               :  42 models
+  Qwen               :  45 models
     - qwen-plus
     - qwen2.5-vl-72b-instruct
     - qwen3-14b
@@ -169,6 +171,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3-vl-8b-instruct
     - qwen3.5-122b-a10b
     - qwen3.5-27b
+    - qwen3.5-27b:tee
     - qwen3.5-35b-a3b
     - qwen3.5-397b-a17b
     - qwen3.5-9b
@@ -176,6 +179,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3.5-plus-02-15
     - qwen3.5-plus-20260420
     - qwen3.6-27b
+    - qwen3.6-27b:tee
     - qwen3.6-35b-a3b
     - qwen3.6-flash
     - qwen3.6-plus
@@ -186,6 +190,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3.8-2.4t-a95b
     - qwen3.8-27b
     - qwen3.8-27b:batch
+    - qwen3.8-27b:tee
     - qwen3.8-flash
     - qwen3.8-max-0902
     - qwen3.8-max-0902:batch
@@ -194,34 +199,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen4-35b-a3b
     - qwen4-35b-a3b:tee
     - qwen4-max
-
-  Z.ai               :  26 models
-    - glm-4.5
-    - glm-4.5-air
-    - glm-4.5v
-    - glm-4.6
-    - glm-4.6v
-    - glm-4.7
-    - glm-4.7-flash
-    - glm-5
-    - glm-5-turbo
-    - glm-5.1
-    - glm-5.1:tee
-    - glm-5.2
-    - glm-5.2:tee
-    - glm-5.3
-    - glm-5.3-flash
-    - glm-5.3-flash:batch
-    - glm-5.3-flash:tee
-    - glm-5.3-flashx
-    - glm-5.3-flashx-legal
-    - glm-5.3-prime
-    - glm-5.3:batch
-    - glm-5.4
-    - glm-5v-turbo
-    - glm-flash-latest
-    - glm-flash-latest:tee
-    - glm-latest
 
   Anthropic          :  26 models
     - claude-fable-5
@@ -250,6 +227,33 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5
     - claude-sonnet-5.5:batch
     - claude-sonnet-latest
+
+  Z.ai               :  25 models
+    - glm-4.5
+    - glm-4.5-air
+    - glm-4.5v
+    - glm-4.6
+    - glm-4.6v
+    - glm-4.7
+    - glm-4.7-flash
+    - glm-5
+    - glm-5-turbo
+    - glm-5.1
+    - glm-5.1:tee
+    - glm-5.2
+    - glm-5.3
+    - glm-5.3-flash
+    - glm-5.3-flash:batch
+    - glm-5.3-flash:tee
+    - glm-5.3-flashx
+    - glm-5.3-flashx-legal
+    - glm-5.3-prime
+    - glm-5.3:batch
+    - glm-5.4
+    - glm-5v-turbo
+    - glm-flash-latest
+    - glm-flash-latest:tee
+    - glm-latest
 
   DeepSeek           :  22 models
     - deepseek-chat
@@ -296,7 +300,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - pixtral-large-2502
     - voxtral-small-24b-2507
 
-  Meta               :  15 models
+  Meta               :  16 models
     - llama-3.1-70b-instruct
     - llama-3.1-8b-instruct
     - llama-3.2-3b-instruct
@@ -305,6 +309,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - llama-4-scout
     - llama-guard-4-12b
     - muse-ember
+    - muse-ember-1.1:free
     - muse-glimmer-30b
     - muse-glimmer-30b:batch
     - muse-spark-1.1

@@ -1,18 +1,18 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-08 15:41:35 IST
+Generated: 2026-12-09 15:41:03 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
-  Total models processed: 435
+  Total models processed: 440
   Models passed all filters: 13
-  Models excluded: 422
+  Models excluded: 427
   Success rate: 3.0%
 
 STEP-BY-STEP FILTERING BREAKDOWN:
   Step 1 - Free Pricing Filter:
-    Input: 435 models
-    Excluded: 420 models (non-free pricing)
+    Input: 440 models
+    Excluded: 425 models (non-free pricing)
     Remaining: 15 models
 
   Step 2 - Billing Description Filter:
@@ -33,7 +33,7 @@ STEP-BY-STEP FILTERING BREAKDOWN:
 ================================================================================
 STEP 1 - FREE PRICING FILTER RESULTS
 ================================================================================
-Excluded 420 models with non-free pricing (details omitted due to volume)
+Excluded 425 models with non-free pricing (details omitted due to volume)
 
 ================================================================================
 STEP 2 - BILLING DESCRIPTION FILTER RESULTS (DETAILED)
@@ -98,10 +98,10 @@ PROVIDER: GOOGLE (2 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
-PROVIDER: STEALTH (1 models)
+PROVIDER: META (1 models)
 --------------------------------------------------
-   1. Tinsel Alpha
-      ID: stealth/tinsel-alpha
+   1. Meta: Muse Ember 1.1 (free)
+      ID: meta/muse-ember-1.1:free
       Pricing: prompt=0, completion=0, request=N/A
 
 
@@ -137,9 +137,9 @@ PROVIDER: OPENROUTER (1 models)
 FINAL SUMMARY:
   Total providers: 8
   Total models passed all filters: 13
-  Models excluded by pricing: 420
+  Models excluded by pricing: 425
   Models excluded by billing description: 0
   Models excluded by keywords: 2
   Models excluded by deduplication: 0
-  Total exclusions: 422
+  Total exclusions: 427
   ✓ All filtered models accounted for

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08 15:41:48 IST",
-    "total_models": 16,
+    "generated_at": "2026-12-09 15:41:16 IST",
+    "total_models": 17,
     "pipeline_stage": "M_final_list_of_licenses"
   },
   "models": [
@@ -64,6 +64,18 @@
       "license_name": "LFM1.0",
       "license_url": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/main/LICENSE",
       "source_category": "custom"
+    },
+    {
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
+      "original_name": "Meta: Muse Ember 1.1 (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Muse Ember 1.1",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "UNKNOWN",
+      "license_url": "Unknown",
+      "source_category": "meta"
     },
     {
       "id": "mistralai/devstral-2512:free",
