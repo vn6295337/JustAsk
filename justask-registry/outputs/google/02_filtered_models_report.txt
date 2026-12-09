@@ -1,11 +1,11 @@
 === GOOGLE MODELS FILTERING REPORT ===
-Generated: 2026-12-08 15:39:24 IST
+Generated: 2026-12-09 15:39:12 IST
 
 === SUMMARY ===
-Total Input Models: 67
-Models Included: 35
+Total Input Models: 68
+Models Included: 36
 Models Excluded: 32
-Filtering Success Rate: 52.2%
+Filtering Success Rate: 52.9%
 
 === EXCLUDED MODELS ===
  1. gemini-2.5-flash-preview-tts
@@ -52,31 +52,32 @@ Filtering Success Rate: 52.2%
  8. gemini-3.1-flash-image
  9. gemini-3.1-flash-lite-image
 10. gemini-nano-banana-2.1
-11. gemini-3.5-flash
-12. gemini-3.5-flash-lite
-13. gemini-omni-1.1-flash
-14. gemini-omni-1.2-flash
-15. gemini-3.5-transcribe
-16. gemini-3.6-flash
-17. gemini-3.7-flash
-18. gemini-3.8-flash
-19. gemini-4-argon
-20. gemini-4-carbon
-21. gemini-4-hydrogen
-22. gemini-4-neon
-23. lyria-3.5
-24. gemini-3.8-flash-tts
-25. gemini-3.8-flash-lite-tts
-26. gemini-embedding-001
-27. gemini-embedding-2
-28. aqa
-29. gemini-3.5-transcribe-live
-30. gemini-3.8-live
-31. gemini-3.8-live-extended-thinking
-32. gemini-4-live
-33. genie-4
-34. gemini-4-live-translate
-35. gemini-decision-1
+11. gemini-nano-banana-3
+12. gemini-3.5-flash
+13. gemini-3.5-flash-lite
+14. gemini-omni-1.1-flash
+15. gemini-omni-1.2-flash
+16. gemini-3.5-transcribe
+17. gemini-3.6-flash
+18. gemini-3.7-flash
+19. gemini-3.8-flash
+20. gemini-4-argon
+21. gemini-4-carbon
+22. gemini-4-hydrogen
+23. gemini-4-neon
+24. lyria-3.5
+25. gemini-3.8-flash-tts
+26. gemini-3.8-flash-lite-tts
+27. gemini-embedding-001
+28. gemini-embedding-2
+29. aqa
+30. gemini-3.5-transcribe-live
+31. gemini-3.8-live
+32. gemini-3.8-live-extended-thinking
+33. gemini-4-live
+34. genie-4
+35. gemini-4-live-translate
+36. gemini-decision-1
 
 === EXCLUSION BREAKDOWN ===
 28 models: Experimental/Preview model - production-ready models only
