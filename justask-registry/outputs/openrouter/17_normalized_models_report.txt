@@ -1,6 +1,6 @@
 ================================================================================
 CREATED DATABASE SCHEMA - DATA QUALITY REPORT
-Generated: 2026-12-09 15:41:17 IST
+Generated: 2026-12-10 19:02:33 IST
 ================================================================================
 
 DATA QUALITY ISSUES:
@@ -9,7 +9,7 @@ DATA QUALITY ISSUES:
 MISSING OR EMPTY VALUES:
 ------------------------------
 
-LICENSE INFO TEXT (12 models):
+LICENSE INFO TEXT (11 models):
   - Flint Latest
   - Free Models Router
   - Gemma 4 26B A4b IT 20260403
@@ -20,10 +20,9 @@ LICENSE INFO TEXT (12 models):
   - Nemotron 3 Ultra
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
-  - Particle-1
   - Toolcall
 
-LICENSE INFO URL (12 models):
+LICENSE INFO URL (11 models):
   - Flint Latest
   - Free Models Router
   - Gemma 4 26B A4b IT 20260403
@@ -34,28 +33,24 @@ LICENSE INFO URL (12 models):
   - Nemotron 3 Ultra
   - Nemotron 3.5 Lightning
   - Nemotron 3.5 Super VL
-  - Particle-1
   - Toolcall
 
-LICENSE NAME (4 models):
+LICENSE NAME (3 models):
   - Flint Latest
   - Free Models Router
-  - Particle-1
   - Toolcall
 
-LICENSE URL (4 models):
+LICENSE URL (3 models):
   - Flint Latest
   - Free Models Router
-  - Particle-1
   - Toolcall
 
 UNKNOWN OR 'NOT FOUND' VALUES:
 ------------------------------
 
-MODEL PROVIDER (4 models):
+MODEL PROVIDER (3 models):
   - Flint 1.1
   - Flint Latest
-  - Particle-1
   - Toolcall
 
 LICENSE NAME (1 models):
@@ -63,13 +58,13 @@ LICENSE NAME (1 models):
 
 DATA QUALITY SUMMARY:
 ------------------------------
-Total models: 13
-Missing license info text: 12 (92.3%)
-Missing license info url: 12 (92.3%)
-Missing license name: 4 (30.8%)
-Missing license url: 4 (30.8%)
-Unknown model provider: 4 (30.8%)
-Unknown license name: 1 (7.7%)
+Total models: 12
+Missing license info text: 11 (91.7%)
+Missing license info url: 11 (91.7%)
+Missing license name: 3 (25.0%)
+Missing license url: 3 (25.0%)
+Unknown model provider: 3 (25.0%)
+Unknown license name: 1 (8.3%)
 
 ================================================================================
 
@@ -186,17 +181,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 12. Particle-1
-     Provider           : Unknown (Unknown)
-     Modalities         : Text, Image → Text
-     License            : 
-     License Info       : 
-     License URL        : 
-     Official URL       : Unknown
-     Rate Limits        : 20 requests/min 50/day
-     Provider API Access: https://openrouter.ai/settings/keys
-
- 13. Toolcall
+ 12. Toolcall
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 

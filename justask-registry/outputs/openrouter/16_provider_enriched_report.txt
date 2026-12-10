@@ -1,10 +1,10 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-12-09 15:41:17 IST
+Generated: 2026-12-10 19:02:32 IST
 ================================================================================
 
 SUMMARY:
-  Total models      : 13
+  Total models      : 12
   Input             : 15_standardized_modalities.json
   Config            : provider_enrichment.json
   Processor         : step_16_enrich_provider.py
@@ -12,16 +12,14 @@ SUMMARY:
 
 ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
-UNKNOWN PROVIDERS (4 models):
+UNKNOWN PROVIDERS (3 models):
   Add these provider mappings to provider_enrichment.json:
-    "particle-ai": ["Provider Name", "Country"],
     "recursive": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
     "~recursive": ["Provider Name", "Country"],
 
-UNKNOWN OFFICIAL URLS (4 unique families):
+UNKNOWN OFFICIAL URLS (3 unique families):
   Add these URL mappings to family_official_urls:
-    "particle-ai": "https://official-url-here",
     "recursive": "https://official-url-here",
     "scaledown": "https://official-url-here",
     "~recursive": "https://official-url-here",
@@ -30,7 +28,7 @@ UNKNOWN OFFICIAL URLS (4 unique families):
 
 MODEL PROVIDER DISTRIBUTION:
    4 models: NVIDIA
-   4 models: Unknown
+   3 models: Unknown
    2 models: Google
    1 models: Liquid AI
    1 models: Meta
@@ -40,7 +38,7 @@ Total unique model providers: 6
 
 MODEL PROVIDER COUNTRY DISTRIBUTION:
    9 models: United States
-   4 models: Unknown
+   3 models: Unknown
 
 Total unique countries: 2
 
@@ -50,12 +48,11 @@ MODEL FAMILY DISTRIBUTION:
    1 models: liquid ai
    1 models: meta
    1 models: openrouter
-   1 models: particle-ai
    1 models: recursive
    1 models: scaledown
    1 models: ~recursive
 
-Total unique model families: 9
+Total unique model families: 8
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -186,21 +183,7 @@ MODEL 9: openrouter/free
 
 ================================================================================
 
-MODEL 10: particle-ai/particle-1-20261027
---------------------------------------------------
-  ID: particle-ai/particle-1:free
-  Original Name: Particle AI: Particle-1 (free)
-  HuggingFace ID: None
-  Canonical Slug: particle-ai/particle-1-20261027
-  Clean Model Name: Particle-1
-  Model Provider: Unknown
-  Model Provider Country: Unknown
-  Model Family: particle-ai
-  Official URL: Unknown
-
-================================================================================
-
-MODEL 11: recursive/flint-v1.1-20261202
+MODEL 10: recursive/flint-v1.1-20261202
 --------------------------------------------------
   ID: recursive/flint-v1.1:free
   Original Name: Recursive: Flint 1.1 (free)
@@ -214,7 +197,7 @@ MODEL 11: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 12: scaledown/toolcall-20261201
+MODEL 11: scaledown/toolcall-20261201
 --------------------------------------------------
   ID: scaledown/toolcall:free
   Original Name: ScaleDown: Toolcall (free)
@@ -228,7 +211,7 @@ MODEL 12: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 13: ~recursive/flint-latest
+MODEL 12: ~recursive/flint-latest
 --------------------------------------------------
   ID: ~recursive/flint-latest:free
   Original Name: Recursive: Flint Latest (free)

@@ -1,10 +1,10 @@
 ================================================================================
 RAW MODALITIES EXTRACTION REPORT
-Generated: 2026-12-09 15:41:16 IST
+Generated: 2026-12-10 19:02:32 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 13
+  Total models : 12
   Input        : 02_filtered_models.json
   Processor    : step_14_extract_modalities.py
   Output       : 14_raw_modalities.json
@@ -12,23 +12,23 @@ SUMMARY:
 RAW INPUT MODALITIES DISTRIBUTION:
    6 models: text
    2 models: image, text, video
-   2 models: text, image
    1 models: text, audio, image, video
+   1 models: text, image
    1 models: text, image, video
    1 models: text, image, video, file, audio
 
 Total unique input types: 6
 
 RAW OUTPUT MODALITIES DISTRIBUTION:
-  13 models: text
+  12 models: text
 
 Total unique output types: 1
 
 RAW MODALITY COMBINATIONS (INPUT → OUTPUT):
    6 models: text → text
    2 models: image, text, video → text
-   2 models: text, image → text
    1 models: text, audio, image, video → text
+   1 models: text, image → text
    1 models: text, image, video → text
    1 models: text, image, video, file, audio → text
 
@@ -157,19 +157,7 @@ MODEL 10: openrouter/free
 
 ================================================================================
 
-MODEL 11: particle-ai/particle-1-20261027
---------------------------------------------------
-  ID: particle-ai/particle-1:free
-  Original Name: Particle AI: Particle-1 (free)
-  HuggingFace ID: None
-  Canonical Slug: particle-ai/particle-1-20261027
-  Clean Model Name: Particle-1
-  Raw Input Modalities: text, image
-  Raw Output Modalities: text
-
-================================================================================
-
-MODEL 12: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 11: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)
@@ -181,7 +169,7 @@ MODEL 12: nvidia/nemotron-3.5-super-vl-20261015
 
 ================================================================================
 
-MODEL 13: meta/muse-ember-1.1-20261208
+MODEL 12: meta/muse-ember-1.1-20261208
 --------------------------------------------------
   ID: meta/muse-ember-1.1:free
   Original Name: Meta: Muse Ember 1.1 (free)

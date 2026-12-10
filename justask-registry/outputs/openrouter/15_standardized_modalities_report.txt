@@ -1,10 +1,10 @@
 ================================================================================
 STANDARDIZED MODALITIES REPORT
-Generated: 2026-12-09 15:41:16 IST
+Generated: 2026-12-10 19:02:32 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 13
+  Total models : 12
   Input        : 14_raw_modalities.json
   Config       : modality_standardization.json
   Processor    : step_15_standardize_modalities.py
@@ -13,29 +13,29 @@ SUMMARY:
 STANDARDIZED INPUT MODALITIES DISTRIBUTION:
    6 models: Text
    3 models: Text, Image, Video
-   2 models: Text, Image
+   1 models: Text, Image
    1 models: Text, Image, Audio, Video
    1 models: Text, Image, Audio, Video, File
 
 Total unique input types: 5
 
 STANDARDIZED OUTPUT MODALITIES DISTRIBUTION:
-  13 models: Text
+  12 models: Text
 
 Total unique output types: 1
 
 STANDARDIZED MODALITY COMBINATIONS (INPUT → OUTPUT):
    6 models: Text → Text
    3 models: Text, Image, Video → Text
-   2 models: Text, Image → Text
+   1 models: Text, Image → Text
    1 models: Text, Image, Audio, Video → Text
    1 models: Text, Image, Audio, Video, File → Text
 
 Total unique combinations: 5
 
 STANDARDIZATION IMPACT ANALYSIS:
-  Input modalities changed: 13 models
-  Output modalities changed: 13 models
+  Input modalities changed: 12 models
+  Output modalities changed: 12 models
   Input modalities unchanged: 0 models
   Output modalities unchanged: 0 models
 
@@ -140,21 +140,7 @@ MODEL 7: openrouter/free
 
 ================================================================================
 
-MODEL 8: particle-ai/particle-1-20261027
---------------------------------------------------
-  ID: particle-ai/particle-1:free
-  Original Name: Particle AI: Particle-1 (free)
-  HuggingFace ID: None
-  Canonical Slug: particle-ai/particle-1-20261027
-  Clean Model Name: Particle-1
-  Raw Input Modalities: text, image
-  Raw Output Modalities: text
-  Standardized Input Modalities: Text, Image
-  Standardized Output Modalities: Text
-
-================================================================================
-
-MODEL 9: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 8: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -168,7 +154,7 @@ MODEL 9: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 10: meta/muse-ember-1.1-20261208
+MODEL 9: meta/muse-ember-1.1-20261208
 --------------------------------------------------
   ID: meta/muse-ember-1.1:free
   Original Name: Meta: Muse Ember 1.1 (free)
@@ -182,7 +168,7 @@ MODEL 10: meta/muse-ember-1.1-20261208
 
 ================================================================================
 
-MODEL 11: google/gemma-4-26b-a4b-it-20260403
+MODEL 10: google/gemma-4-26b-a4b-it-20260403
 --------------------------------------------------
   ID: google/gemma-4-26b-a4b-it:free
   Original Name: Google: Gemma 4 26B A4B  (free)
@@ -196,7 +182,7 @@ MODEL 11: google/gemma-4-26b-a4b-it-20260403
 
 ================================================================================
 
-MODEL 12: google/gemma-4-31b-it-20260402
+MODEL 11: google/gemma-4-31b-it-20260402
 --------------------------------------------------
   ID: google/gemma-4-31b-it:free
   Original Name: Google: Gemma 4 31B (free)
@@ -210,7 +196,7 @@ MODEL 12: google/gemma-4-31b-it-20260402
 
 ================================================================================
 
-MODEL 13: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 12: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)

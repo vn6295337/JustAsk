@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-09 15:41:03 IST
+Generated: 2026-12-10 19:02:18 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 440
+  Total models: 438
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  85 models
@@ -352,15 +352,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - grok-4.7
     - grok-4.7:batch
 
-  Tencent            :   7 models
-    - hy-mt2-1.8b
-    - hy-mt2-30b-a3b
-    - hy-mt2-7b
-    - hy3
-    - hy4
-    - hy4-flash
-    - hy4-preview
-
   MiniMax            :   6 models
     - minimax-m2.5
     - minimax-m2.7
@@ -384,6 +375,14 @@ PROVIDER BREAKDOWN (Descending Order):
     - inkling-2-small
     - inkling-small
     - inkling-small:batch
+
+  Tencent            :   6 models
+    - hy-mt2-1.8b
+    - hy-mt2-30b-a3b
+    - hy-mt2-7b
+    - hy3
+    - hy4
+    - hy4-flash
 
   AionLabs           :   6 models
     - aion-2.0
@@ -467,10 +466,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - ernie-5.5-flash-preview
     - ernie-light-dt-1.0-intl
 
-  Particle AI        :   2 models
-    - particle-1
-    - particle-1:free
-
   PrismML            :   2 models
     - ternary-bonsai-2-27b
     - ternary-bonsai-2-9b
@@ -498,6 +493,9 @@ PROVIDER BREAKDOWN (Descending Order):
 
   Motif Technologies :   1 models
     - motif-3
+
+  Particle AI        :   1 models
+    - particle-1
 
   Elorian            :   1 models
     - glimpse
