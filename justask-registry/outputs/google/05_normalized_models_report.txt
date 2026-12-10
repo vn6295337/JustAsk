@@ -1,5 +1,5 @@
 === GOOGLE MODELS DATA NORMALIZATION REPORT ===
-Generated: 2026-12-09 15:39:16 IST
+Generated: 2026-12-10 19:00:17 IST
 
 === SUMMARY ===
 Total Models Processed: 36
@@ -21,8 +21,8 @@ Normalization Success Rate: 100.0%
      License URL: https://www.apache.org/licenses/LICENSE-2.0
      Rate Limits: 30 requests/min, 15K tokens/min, 14,400 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.899452+00:00
-     Updated At: 2026-12-09T10:09:16.899457+00:00
+     Created At: 2026-12-10T13:30:17.799418+00:00
+     Updated At: 2026-12-10T13:30:17.799424+00:00
 
   2. Gemma 4 31B IT
      ID: 
@@ -38,8 +38,8 @@ Normalization Success Rate: 100.0%
      License URL: https://www.apache.org/licenses/LICENSE-2.0
      Rate Limits: 30 requests/min, 15K tokens/min, 14,400 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.899717+00:00
-     Updated At: 2026-12-09T10:09:16.899720+00:00
+     Created At: 2026-12-10T13:30:17.799532+00:00
+     Updated At: 2026-12-10T13:30:17.799533+00:00
 
   3. Gemini 2.5 Pro
      ID: 
@@ -55,8 +55,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 5 requests/min, 250K tokens/min, 100 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.899908+00:00
-     Updated At: 2026-12-09T10:09:16.899911+00:00
+     Created At: 2026-12-10T13:30:17.799619+00:00
+     Updated At: 2026-12-10T13:30:17.799619+00:00
 
   4. Gemini 2.5 Flash
      ID: 
@@ -72,8 +72,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 10 requests/min, 250K tokens/min, 250 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.900093+00:00
-     Updated At: 2026-12-09T10:09:16.900096+00:00
+     Created At: 2026-12-10T13:30:17.799698+00:00
+     Updated At: 2026-12-10T13:30:17.799699+00:00
 
   5. Gemini 2.5 Flash-Lite
      ID: 
@@ -89,8 +89,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 10 requests/min, 250K tokens/min, 250 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.900305+00:00
-     Updated At: 2026-12-09T10:09:16.900308+00:00
+     Created At: 2026-12-10T13:30:17.799774+00:00
+     Updated At: 2026-12-10T13:30:17.799775+00:00
 
   6. Gemini 3.1 Flash-Lite
      ID: 
@@ -106,8 +106,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.900496+00:00
-     Updated At: 2026-12-09T10:09:16.900498+00:00
+     Created At: 2026-12-10T13:30:17.799874+00:00
+     Updated At: 2026-12-10T13:30:17.799875+00:00
 
   7. Gemini 3 Pro Image
      ID: 
@@ -123,8 +123,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.900687+00:00
-     Updated At: 2026-12-09T10:09:16.900690+00:00
+     Created At: 2026-12-10T13:30:17.799958+00:00
+     Updated At: 2026-12-10T13:30:17.799959+00:00
 
   8. Gemini 3.1 Flash Image
      ID: 
@@ -140,8 +140,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.900874+00:00
-     Updated At: 2026-12-09T10:09:16.900877+00:00
+     Created At: 2026-12-10T13:30:17.800041+00:00
+     Updated At: 2026-12-10T13:30:17.800042+00:00
 
   9. Gemini 3.1 Flash-Lite Image
      ID: 
@@ -157,8 +157,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.901057+00:00
-     Updated At: 2026-12-09T10:09:16.901060+00:00
+     Created At: 2026-12-10T13:30:17.800122+00:00
+     Updated At: 2026-12-10T13:30:17.800123+00:00
 
  10. Gemini Nano Banana 2.1
      ID: 
@@ -174,8 +174,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.901283+00:00
-     Updated At: 2026-12-09T10:09:16.901286+00:00
+     Created At: 2026-12-10T13:30:17.800198+00:00
+     Updated At: 2026-12-10T13:30:17.800198+00:00
 
  11. Gemini Nano Banana 3
      ID: 
@@ -191,8 +191,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.901483+00:00
-     Updated At: 2026-12-09T10:09:16.901485+00:00
+     Created At: 2026-12-10T13:30:17.800273+00:00
+     Updated At: 2026-12-10T13:30:17.800274+00:00
 
  12. Gemini 3.5 Flash
      ID: 
@@ -208,8 +208,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.901666+00:00
-     Updated At: 2026-12-09T10:09:16.901669+00:00
+     Created At: 2026-12-10T13:30:17.800346+00:00
+     Updated At: 2026-12-10T13:30:17.800347+00:00
 
  13. Gemini 3.5 Flash-Lite
      ID: 
@@ -225,8 +225,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.901843+00:00
-     Updated At: 2026-12-09T10:09:16.901845+00:00
+     Created At: 2026-12-10T13:30:17.800420+00:00
+     Updated At: 2026-12-10T13:30:17.800421+00:00
 
  14. Gemini Omni 1.1 Flash
      ID: 
@@ -242,8 +242,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902015+00:00
-     Updated At: 2026-12-09T10:09:16.902018+00:00
+     Created At: 2026-12-10T13:30:17.800501+00:00
+     Updated At: 2026-12-10T13:30:17.800502+00:00
 
  15. Gemini Omni 1.2 Flash
      ID: 
@@ -259,8 +259,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902224+00:00
-     Updated At: 2026-12-09T10:09:16.902227+00:00
+     Created At: 2026-12-10T13:30:17.800573+00:00
+     Updated At: 2026-12-10T13:30:17.800574+00:00
 
  16. Gemini 3.5 Transcribe
      ID: 
@@ -276,8 +276,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902401+00:00
-     Updated At: 2026-12-09T10:09:16.902403+00:00
+     Created At: 2026-12-10T13:30:17.800646+00:00
+     Updated At: 2026-12-10T13:30:17.800647+00:00
 
  17. Gemini 3.6 Flash
      ID: 
@@ -293,8 +293,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902570+00:00
-     Updated At: 2026-12-09T10:09:16.902572+00:00
+     Created At: 2026-12-10T13:30:17.800718+00:00
+     Updated At: 2026-12-10T13:30:17.800719+00:00
 
  18. Gemini 3.7 Flash
      ID: 
@@ -310,8 +310,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902736+00:00
-     Updated At: 2026-12-09T10:09:16.902738+00:00
+     Created At: 2026-12-10T13:30:17.800795+00:00
+     Updated At: 2026-12-10T13:30:17.800797+00:00
 
  19. Gemini 3.8 Flash
      ID: 
@@ -327,8 +327,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.902908+00:00
-     Updated At: 2026-12-09T10:09:16.902911+00:00
+     Created At: 2026-12-10T13:30:17.800905+00:00
+     Updated At: 2026-12-10T13:30:17.800907+00:00
 
  20. Gemini 4 Argon
      ID: 
@@ -344,8 +344,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903082+00:00
-     Updated At: 2026-12-09T10:09:16.903085+00:00
+     Created At: 2026-12-10T13:30:17.800982+00:00
+     Updated At: 2026-12-10T13:30:17.800982+00:00
 
  21. Gemini 4 Carbon
      ID: 
@@ -361,8 +361,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903277+00:00
-     Updated At: 2026-12-09T10:09:16.903279+00:00
+     Created At: 2026-12-10T13:30:17.801055+00:00
+     Updated At: 2026-12-10T13:30:17.801056+00:00
 
  22. Gemini 4 Hydrogen
      ID: 
@@ -378,8 +378,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903453+00:00
-     Updated At: 2026-12-09T10:09:16.903456+00:00
+     Created At: 2026-12-10T13:30:17.801132+00:00
+     Updated At: 2026-12-10T13:30:17.801133+00:00
 
  23. Gemini 4 Neon
      ID: 
@@ -395,8 +395,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903627+00:00
-     Updated At: 2026-12-09T10:09:16.903629+00:00
+     Created At: 2026-12-10T13:30:17.801207+00:00
+     Updated At: 2026-12-10T13:30:17.801208+00:00
 
  24. Lyria 3.5
      ID: 
@@ -412,8 +412,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903794+00:00
-     Updated At: 2026-12-09T10:09:16.903797+00:00
+     Created At: 2026-12-10T13:30:17.801280+00:00
+     Updated At: 2026-12-10T13:30:17.801281+00:00
 
  25. Gemini 3.8 Flash Tts
      ID: 
@@ -429,8 +429,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.903964+00:00
-     Updated At: 2026-12-09T10:09:16.903966+00:00
+     Created At: 2026-12-10T13:30:17.801355+00:00
+     Updated At: 2026-12-10T13:30:17.801356+00:00
 
  26. Gemini 3.8 Flash-Lite Tts
      ID: 
@@ -446,8 +446,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904134+00:00
-     Updated At: 2026-12-09T10:09:16.904137+00:00
+     Created At: 2026-12-10T13:30:17.801432+00:00
+     Updated At: 2026-12-10T13:30:17.801432+00:00
 
  27. Gemini Embedding 001
      ID: 
@@ -463,8 +463,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 100 requests/min, 30K tokens/min, 1,000 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904326+00:00
-     Updated At: 2026-12-09T10:09:16.904328+00:00
+     Created At: 2026-12-10T13:30:17.801504+00:00
+     Updated At: 2026-12-10T13:30:17.801505+00:00
 
  28. Gemini Embedding 2
      ID: 
@@ -480,8 +480,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 100 requests/min, 30K tokens/min, 1,000 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904492+00:00
-     Updated At: 2026-12-09T10:09:16.904495+00:00
+     Created At: 2026-12-10T13:30:17.801572+00:00
+     Updated At: 2026-12-10T13:30:17.801572+00:00
 
  29. AQA
      ID: 
@@ -497,8 +497,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904612+00:00
-     Updated At: 2026-12-09T10:09:16.904614+00:00
+     Created At: 2026-12-10T13:30:17.801622+00:00
+     Updated At: 2026-12-10T13:30:17.801623+00:00
 
  30. Gemini 3.5 Transcribe Live
      ID: 
@@ -514,8 +514,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904793+00:00
-     Updated At: 2026-12-09T10:09:16.904796+00:00
+     Created At: 2026-12-10T13:30:17.801699+00:00
+     Updated At: 2026-12-10T13:30:17.801700+00:00
 
  31. Gemini 3.8 Live
      ID: 
@@ -531,8 +531,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.904962+00:00
-     Updated At: 2026-12-09T10:09:16.904965+00:00
+     Created At: 2026-12-10T13:30:17.801769+00:00
+     Updated At: 2026-12-10T13:30:17.801770+00:00
 
  32. Gemini 3.8 Live Extended Thinking
      ID: 
@@ -548,8 +548,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.905148+00:00
-     Updated At: 2026-12-09T10:09:16.905152+00:00
+     Created At: 2026-12-10T13:30:17.801863+00:00
+     Updated At: 2026-12-10T13:30:17.801865+00:00
 
  33. Gemini 4 Live
      ID: 
@@ -565,8 +565,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.905352+00:00
-     Updated At: 2026-12-09T10:09:16.905355+00:00
+     Created At: 2026-12-10T13:30:17.801941+00:00
+     Updated At: 2026-12-10T13:30:17.801942+00:00
 
  34. Genie 4
      ID: 
@@ -582,8 +582,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.905518+00:00
-     Updated At: 2026-12-09T10:09:16.905520+00:00
+     Created At: 2026-12-10T13:30:17.802013+00:00
+     Updated At: 2026-12-10T13:30:17.802014+00:00
 
  35. Gemini 4 Live Translate
      ID: 
@@ -599,8 +599,8 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.905697+00:00
-     Updated At: 2026-12-09T10:09:16.905700+00:00
+     Created At: 2026-12-10T13:30:17.802087+00:00
+     Updated At: 2026-12-10T13:30:17.802088+00:00
 
  36. Gemini Decision 1
      ID: 
@@ -616,5 +616,5 @@ Normalization Success Rate: 100.0%
      License URL: https://ai.google.dev/gemini-api/terms
      Rate Limits: 15 requests/min, 1M tokens/min, 200 requests/day
      Provider API Access: https://aistudio.google.com/apikey
-     Created At: 2026-12-09T10:09:16.905874+00:00
-     Updated At: 2026-12-09T10:09:16.905878+00:00
+     Created At: 2026-12-10T13:30:17.802159+00:00
+     Updated At: 2026-12-10T13:30:17.802160+00:00
