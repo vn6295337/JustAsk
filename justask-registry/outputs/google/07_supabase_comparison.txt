@@ -1,16 +1,16 @@
 FIELD COMPARISON REPORT: GOOGLE PIPELINE vs SUPABASE
 ================================================================================
-Generated: 2026-12-10 19:00:25 IST
+Generated: 2026-12-11 19:30:46 IST
 ================================================================================
 
 SUMMARY STATISTICS
 --------------------------------------------------------------------------------
 
 1. OVERALL STATISTICS:
-   • Total models processed: 36
+   • Total models processed: 38
    • Models in both systems: 28
    • Models with differences: 0
-   • Models in pipeline only (not in Supabase): 8
+   • Models in pipeline only (not in Supabase): 10
    • Models in Supabase only (not in pipeline): 0
 
 2. FIELD-BY-FIELD ANALYSIS (for models in both systems):
@@ -55,8 +55,8 @@ SUMMARY STATISTICS
      - Differences: 0
 
 3. CATEGORIZED BREAKDOWN:
-   • New models (pipeline only): 8
-     Models: Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Live, Gemini 4 Live Translate, Gemini 4 Neon, Gemini Decision 1, Gemini Nano Banana 3, Genie 4
+   • New models (pipeline only): 10
+     Models: Gemini 4 Carbon, Gemini 4 Hydrogen, Gemini 4 Live, Gemini 4 Live Translate, Gemini 4 Neon, Gemini Decision 1, Gemini Nano Banana 3, Gemini Transcribe 1, Gemini Transcribe Live 1, Genie 4
    • Existing models with differences: 0
 
 ================================================================================
@@ -700,6 +700,46 @@ license_name              | GEMINI                                             |
 license_url               | https://ai.google.dev/gemini-api/terms             | https://ai.google.dev/gemini-api/terms            
 rate_limits               | 15 requests/min, 1M tokens/min, 200 requests/day   | 15 requests/min, 1M tokens/min, 200 requests/day  
 provider_api_access       | https://aistudio.google.com/apikey                 | https://aistudio.google.com/apikey                
+
+==================================================================================================================================
+
+MODEL: Gemini Transcribe 1
+----------------------------------------------------------------------------------------------------------------------------------
+Field Name                | Draft (table 10)                                   | Live (table 11)                                   
+----------------------------------------------------------------------------------------------------------------------------------
+inference_provider        | Google                                             |                                                   
+model_provider            | Google                                             |                                                   
+human_readable_name       | Gemini Transcribe 1                                |                                                   
+model_provider_country    | United States                                      |                                                   
+official_url              | https://deepmind.google/models/gemini/             |                                                   
+input_modalities          | Unknown                                            |                                                   
+output_modalities         | Unknown                                            |                                                   
+license_info_text         | Google                                             |                                                   
+license_info_url          | https://developers.google.com/terms                |                                                   
+license_name              | GEMINI                                             |                                                   
+license_url               | https://ai.google.dev/gemini-api/terms             |                                                   
+rate_limits               | 15 requests/min, 1M tokens/min, 200 requests/day   |                                                   
+provider_api_access       | https://aistudio.google.com/apikey                 |                                                   
+
+==================================================================================================================================
+
+MODEL: Gemini Transcribe Live 1
+----------------------------------------------------------------------------------------------------------------------------------
+Field Name                | Draft (table 10)                                   | Live (table 11)                                   
+----------------------------------------------------------------------------------------------------------------------------------
+inference_provider        | Google                                             |                                                   
+model_provider            | Google                                             |                                                   
+human_readable_name       | Gemini Transcribe Live 1                           |                                                   
+model_provider_country    | United States                                      |                                                   
+official_url              | https://deepmind.google/models/gemini/             |                                                   
+input_modalities          | Unknown                                            |                                                   
+output_modalities         | Unknown                                            |                                                   
+license_info_text         | Google                                             |                                                   
+license_info_url          | https://developers.google.com/terms                |                                                   
+license_name              | GEMINI                                             |                                                   
+license_url               | https://ai.google.dev/gemini-api/terms             |                                                   
+rate_limits               | 15 requests/min, 1M tokens/min, 200 requests/day   |                                                   
+provider_api_access       | https://aistudio.google.com/apikey                 |                                                   
 
 ==================================================================================================================================
 

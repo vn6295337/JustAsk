@@ -1,11 +1,11 @@
 === GOOGLE MODELS FILTERING REPORT ===
-Generated: 2026-12-10 19:00:12 IST
+Generated: 2026-12-11 19:30:35 IST
 
 === SUMMARY ===
-Total Input Models: 68
-Models Included: 36
+Total Input Models: 70
+Models Included: 38
 Models Excluded: 32
-Filtering Success Rate: 52.9%
+Filtering Success Rate: 54.3%
 
 === EXCLUDED MODELS ===
  1. gemini-2.5-flash-preview-tts
@@ -68,16 +68,18 @@ Filtering Success Rate: 52.9%
 24. lyria-3.5
 25. gemini-3.8-flash-tts
 26. gemini-3.8-flash-lite-tts
-27. gemini-embedding-001
-28. gemini-embedding-2
-29. aqa
-30. gemini-3.5-transcribe-live
-31. gemini-3.8-live
-32. gemini-3.8-live-extended-thinking
-33. gemini-4-live
-34. genie-4
-35. gemini-4-live-translate
-36. gemini-decision-1
+27. gemini-transcribe-1
+28. gemini-embedding-001
+29. gemini-embedding-2
+30. aqa
+31. gemini-3.5-transcribe-live
+32. gemini-3.8-live
+33. gemini-3.8-live-extended-thinking
+34. gemini-4-live
+35. genie-4
+36. gemini-4-live-translate
+37. gemini-transcribe-live-1
+38. gemini-decision-1
 
 === EXCLUSION BREAKDOWN ===
 28 models: Experimental/Preview model - production-ready models only
