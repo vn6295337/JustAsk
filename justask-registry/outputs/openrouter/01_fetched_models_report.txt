@@ -1,13 +1,13 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-10 19:02:18 IST
+Generated: 2026-12-11 19:32:09 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 438
+  Total models: 432
 
 PROVIDER BREAKDOWN (Descending Order):
-  OpenAI             :  85 models
+  OpenAI             :  80 models
     - gpt-4.1
     - gpt-4.1-mini
     - gpt-4.1-nano
@@ -18,11 +18,8 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-4o-mini
     - gpt-4o-mini-2024-07-18
     - gpt-5
-    - gpt-5-image
     - gpt-5-mini
     - gpt-5-nano
-    - gpt-5-nano:batch
-    - gpt-5-pro
     - gpt-5.1
     - gpt-5.1-codex
     - gpt-5.1-codex-max
@@ -91,8 +88,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-oss-safeguard-20b
     - gpt-sol-latest
     - gpt-terra-latest
-    - o3
-    - o3-pro
 
   Google             :  57 models
     - gemini-2.5-flash-image
@@ -376,14 +371,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - inkling-small
     - inkling-small:batch
 
-  Tencent            :   6 models
-    - hy-mt2-1.8b
-    - hy-mt2-30b-a3b
-    - hy-mt2-7b
-    - hy3
-    - hy4
-    - hy4-flash
-
   AionLabs           :   6 models
     - aion-2.0
     - aion-3.0
@@ -391,6 +378,13 @@ PROVIDER BREAKDOWN (Descending Order):
     - aion-3.5
     - aion-3.5-mini
     - aion-rp-llama-3.1-8b
+
+  Tencent            :   5 models
+    - hy-mt2-1.8b
+    - hy-mt2-30b-a3b
+    - hy-mt2-7b
+    - hy4
+    - hy4-flash
 
   Cohere             :   5 models
     - command-a
