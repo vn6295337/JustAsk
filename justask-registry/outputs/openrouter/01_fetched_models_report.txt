@@ -1,13 +1,13 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-11 19:32:09 IST
+Generated: 2026-12-12 19:30:09 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 432
+  Total models: 434
 
 PROVIDER BREAKDOWN (Descending Order):
-  OpenAI             :  80 models
+  OpenAI             :  82 models
     - gpt-4.1
     - gpt-4.1-mini
     - gpt-4.1-nano
@@ -75,6 +75,8 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-6.2-sol-pro
     - gpt-6.2-sol-pro:batch
     - gpt-6.2-sol:batch
+    - gpt-6.3-astra
+    - gpt-6.3-astra:batch
     - gpt-astra-latest
     - gpt-audio
     - gpt-audio-mini
