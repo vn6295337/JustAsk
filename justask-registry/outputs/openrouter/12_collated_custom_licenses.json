@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13 17:38:56 IST",
-    "total_models": 5,
+    "generated_at": "2026-12-14 18:28:45 IST",
+    "total_models": 6,
     "pipeline_stage": "L_collate_custom_licenses"
   },
   "models": [
@@ -26,6 +26,17 @@
       "license_info_url": "",
       "license_name": "OPENMDW-1.1",
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/main/README.md"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "original_name": "Z.ai: GLM 5.3 (free)",
+      "hugging_face_id": "zai-org/GLM-5.3",
+      "clean_model_name": "GLM 5.3",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "GLM-5.3",
+      "license_url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE"
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",

@@ -1,21 +1,22 @@
 ================================================================================
 OTHER MODEL LICENSE NAME EXTRACTIONS REPORT
-Generated: 2026-12-13 17:38:52 IST
+Generated: 2026-12-14 18:28:40 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 6
+  Total models : 7
   Input        : 05_hf_license_urls.json
   Processor    : step_06_fetch_hf_license_names.py
   Output       : 06_hf_license_names.json
 
 LICENSE DISTRIBUTION:
   apache-2.0: 1
+  glm-5.3: 1
   lfm1.0: 1
   nvidia-open-model-agreement: 1
   openmdw-1.1: 3
 
-Total license types: 4
+Total license types: 5
 
 DETAILED MODEL EXTRACTION RESULTS:
 ================================================================================
@@ -47,7 +48,16 @@ MODEL 3: nvidia/nemotron-3.5-super-vl-20261015
 
 ================================================================================
 
-MODEL 4: nvidia/nemotron-3.5-lightning-20260807
+MODEL 4: z-ai/glm-5.3-20260816
+--------------------------------------------------
+  ID               : z-ai/glm-5.3:free
+  Canonical Slug   : z-ai/glm-5.3-20260816
+  HuggingFace ID   : zai-org/GLM-5.3
+  Extracted License: glm-5.3
+
+================================================================================
+
+MODEL 5: nvidia/nemotron-3.5-lightning-20260807
 --------------------------------------------------
   ID               : nvidia/nemotron-3.5-lightning:free
   Canonical Slug   : nvidia/nemotron-3.5-lightning-20260807
@@ -56,7 +66,7 @@ MODEL 4: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 5: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 6: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID               : nvidia/nemotron-3-ultra-550b-a55b:free
   Canonical Slug   : nvidia/nemotron-3-ultra-550b-a55b-20260604
@@ -65,7 +75,7 @@ MODEL 5: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 6: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 7: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID               : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Canonical Slug   : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428

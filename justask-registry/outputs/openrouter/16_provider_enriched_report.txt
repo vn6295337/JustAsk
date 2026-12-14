@@ -1,10 +1,10 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-12-13 17:38:57 IST
+Generated: 2026-12-14 18:28:46 IST
 ================================================================================
 
 SUMMARY:
-  Total models      : 12
+  Total models      : 14
   Input             : 15_standardized_modalities.json
   Config            : provider_enrichment.json
   Processor         : step_16_enrich_provider.py
@@ -12,35 +12,39 @@ SUMMARY:
 
 ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
-UNKNOWN PROVIDERS (3 models):
+UNKNOWN PROVIDERS (4 models):
   Add these provider mappings to provider_enrichment.json:
     "recursive": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
     "~recursive": ["Provider Name", "Country"],
+    "~z-ai": ["Provider Name", "Country"],
 
-UNKNOWN OFFICIAL URLS (3 unique families):
+UNKNOWN OFFICIAL URLS (4 unique families):
   Add these URL mappings to family_official_urls:
     "recursive": "https://official-url-here",
     "scaledown": "https://official-url-here",
     "~recursive": "https://official-url-here",
+    "~z-ai": "https://official-url-here",
 
 ==================================================
 
 MODEL PROVIDER DISTRIBUTION:
    4 models: NVIDIA
-   3 models: Unknown
+   4 models: Unknown
    2 models: Google
    1 models: Liquid AI
    1 models: Meta
    1 models: OpenRouter
+   1 models: Z.AI
 
-Total unique model providers: 6
+Total unique model providers: 7
 
 MODEL PROVIDER COUNTRY DISTRIBUTION:
    9 models: United States
-   3 models: Unknown
+   4 models: Unknown
+   1 models: China
 
-Total unique countries: 2
+Total unique countries: 3
 
 MODEL FAMILY DISTRIBUTION:
    4 models: nvidia
@@ -50,9 +54,11 @@ MODEL FAMILY DISTRIBUTION:
    1 models: openrouter
    1 models: recursive
    1 models: scaledown
+   1 models: z.ai
    1 models: ~recursive
+   1 models: ~z-ai
 
-Total unique model families: 8
+Total unique model families: 10
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -211,7 +217,21 @@ MODEL 11: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 12: ~recursive/flint-latest
+MODEL 12: z-ai/glm-5.3-20260816
+--------------------------------------------------
+  ID: z-ai/glm-5.3:free
+  Original Name: Z.ai: GLM 5.3 (free)
+  HuggingFace ID: zai-org/GLM-5.3
+  Canonical Slug: z-ai/glm-5.3-20260816
+  Clean Model Name: GLM 5.3
+  Model Provider: Z.AI
+  Model Provider Country: China
+  Model Family: z.ai
+  Official URL: https://zhipuai.cn/en/
+
+================================================================================
+
+MODEL 13: ~recursive/flint-latest
 --------------------------------------------------
   ID: ~recursive/flint-latest:free
   Original Name: Recursive: Flint Latest (free)
@@ -221,5 +241,19 @@ MODEL 12: ~recursive/flint-latest
   Model Provider: Unknown
   Model Provider Country: Unknown
   Model Family: ~recursive
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 14: ~z-ai/glm-latest
+--------------------------------------------------
+  ID: ~z-ai/glm-latest:free
+  Original Name: Z.ai: GLM Latest (free)
+  HuggingFace ID: None
+  Canonical Slug: ~z-ai/glm-latest
+  Clean Model Name: GLM Latest
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: ~z-ai
   Official URL: Unknown
 

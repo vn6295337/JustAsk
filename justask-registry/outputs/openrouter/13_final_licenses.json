@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13 17:38:56 IST",
-    "total_models": 17,
+    "generated_at": "2026-12-14 18:28:46 IST",
+    "total_models": 18,
     "pipeline_stage": "M_final_list_of_licenses"
   },
   "models": [
@@ -208,6 +208,18 @@
       "license_name": "xAI",
       "license_url": "https://x.ai/legal",
       "source_category": "proprietary"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "original_name": "Z.ai: GLM 5.3 (free)",
+      "hugging_face_id": "zai-org/GLM-5.3",
+      "clean_model_name": "GLM 5.3",
+      "license_info_text": "",
+      "license_info_url": "",
+      "license_name": "GLM-5.3",
+      "license_url": "https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE",
+      "source_category": "custom"
     }
   ]
 }

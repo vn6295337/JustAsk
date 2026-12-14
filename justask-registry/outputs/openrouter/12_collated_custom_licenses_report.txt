@@ -1,23 +1,24 @@
 ================================================================================
 COLLATED CUSTOM LICENSE INFORMATION REPORT
-Generated: 2026-12-13 17:38:56 IST
+Generated: 2026-12-14 18:28:45 IST
 ================================================================================
 
 SUMMARY:
-  Total models        : 5
+  Total models        : 6
   Input sources       : 10_custom_license_urls.json + 05_hf_license_urls.json
   Processor           : step_12_collate_custom.py
   Output              : 12_collated_custom_licenses.json
 
 CUSTOM LICENSE DISTRIBUTION:
    3 models: OPENMDW-1.1
+   1 models: GLM-5.3
    1 models: LFM1.0
    1 models: NVIDIA
 
-Total unique license types: 3
+Total unique license types: 4
 
 LICENSE URL TYPE DISTRIBUTION:
-   2 models: LICENSE file
+   3 models: LICENSE file
    3 models: README.md file
 
 Total URL types: 2
@@ -25,7 +26,21 @@ Total URL types: 2
 DETAILED CUSTOM MODEL INFORMATION:
 ================================================================================
 
-MODEL 1: liquid/lfm-3-1.7b-20261106
+MODEL 1: z-ai/glm-5.3-20260816
+--------------------------------------------------
+  ID: z-ai/glm-5.3:free
+  Original Name: Z.ai: GLM 5.3 (free)
+  HuggingFace ID: zai-org/GLM-5.3
+  Canonical Slug: z-ai/glm-5.3-20260816
+  Clean Model Name: GLM 5.3
+  License Info Text: 
+  License Info URL: 
+  License Name: GLM-5.3
+  License URL: https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE
+
+================================================================================
+
+MODEL 2: liquid/lfm-3-1.7b-20261106
 --------------------------------------------------
   ID: liquid/lfm-3-1.7b:free
   Original Name: LiquidAI: LFM3-1.7B (free)
@@ -39,7 +54,7 @@ MODEL 1: liquid/lfm-3-1.7b-20261106
 
 ================================================================================
 
-MODEL 2: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 3: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -53,7 +68,7 @@ MODEL 2: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 3: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 4: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID: nvidia/nemotron-3-ultra-550b-a55b:free
   Original Name: NVIDIA: Nemotron 3 Ultra (free)
@@ -67,7 +82,7 @@ MODEL 3: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 4: nvidia/nemotron-3.5-lightning-20260807
+MODEL 5: nvidia/nemotron-3.5-lightning-20260807
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-lightning:free
   Original Name: NVIDIA: Nemotron 3.5 Lightning (free)
@@ -81,7 +96,7 @@ MODEL 4: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 5: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 6: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)

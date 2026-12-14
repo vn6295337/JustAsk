@@ -1,35 +1,37 @@
 ================================================================================
 STANDARDIZED OTHER LICENSE NAMES REPORT
-Generated: 2026-12-13 17:38:52 IST
+Generated: 2026-12-14 18:28:41 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 6
+  Total models : 7
   Input        : 06_hf_license_names.json
   Config       : license_standardization_rules.json
   Processor    : step_07_standardize_license_names.py
   Output       : 07_standardized_licenses.json
 
 STANDARDIZATION RESULTS:
-  Models with license transformations: 6
+  Models with license transformations: 7
   Models unchanged: 0
   Transformation rate: 100.0%
 
 STANDARDIZED LICENSE DISTRIBUTION:
   APACHE-2.0: 1 models
+  GLM-5.3: 1 models
   LFM1.0: 1 models
   NVIDIA: 1 models
   OPENMDW-1.1: 3 models
 
-Total license types: 4
+Total license types: 5
 
 LICENSE NAME TRANSFORMATIONS:
   'apache-2.0' → 'APACHE-2.0'
+  'glm-5.3' → 'GLM-5.3'
   'lfm1.0' → 'LFM1.0'
   'nvidia-open-model-agreement' → 'NVIDIA'
   'openmdw-1.1' → 'OPENMDW-1.1'
 
-Total unique transformations: 4
+Total unique transformations: 5
 
 DETAILED MODEL STANDARDIZATION RESULTS:
 ================================================================================
@@ -44,7 +46,17 @@ MODEL 1: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 2: liquid/lfm-3-1.7b-20261106
+MODEL 2: z-ai/glm-5.3-20260816
+--------------------------------------------------
+  ID                     : z-ai/glm-5.3:free
+  Canonical Slug         : z-ai/glm-5.3-20260816
+  HuggingFace ID         : zai-org/GLM-5.3
+  Raw License            : glm-5.3
+  Standardized License   : GLM-5.3
+
+================================================================================
+
+MODEL 3: liquid/lfm-3-1.7b-20261106
 --------------------------------------------------
   ID                     : liquid/lfm-3-1.7b:free
   Canonical Slug         : liquid/lfm-3-1.7b-20261106
@@ -54,7 +66,7 @@ MODEL 2: liquid/lfm-3-1.7b-20261106
 
 ================================================================================
 
-MODEL 3: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 4: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID                     : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Canonical Slug         : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
@@ -64,7 +76,7 @@ MODEL 3: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 4: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 5: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID                     : nvidia/nemotron-3-ultra-550b-a55b:free
   Canonical Slug         : nvidia/nemotron-3-ultra-550b-a55b-20260604
@@ -74,7 +86,7 @@ MODEL 4: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 5: nvidia/nemotron-3.5-lightning-20260807
+MODEL 6: nvidia/nemotron-3.5-lightning-20260807
 --------------------------------------------------
   ID                     : nvidia/nemotron-3.5-lightning:free
   Canonical Slug         : nvidia/nemotron-3.5-lightning-20260807
@@ -84,7 +96,7 @@ MODEL 5: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 6: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 7: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID                     : nvidia/nemotron-3.5-super-vl:free
   Canonical Slug         : nvidia/nemotron-3.5-super-vl-20261015

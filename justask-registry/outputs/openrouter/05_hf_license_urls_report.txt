@@ -1,16 +1,16 @@
 ================================================================================
 OTHER LICENSE INFO URLS REPORT
-Generated: 2026-12-13 17:38:47 IST
+Generated: 2026-12-14 18:28:36 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 6
+  Total models : 7
   Input        : 02_filtered_models.json
   Processor    : step_05_fetch_hf_license_urls.py
   Output       : 05_hf_license_urls.json
 
 LICENSE INFO URL BREAKDOWN:
-   3 models: LICENSE file
+   4 models: LICENSE file
    3 models: README.md file
 
 Total categories: 2
@@ -45,7 +45,16 @@ MODEL 3: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 4: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 4: z-ai/glm-5.3-20260816
+--------------------------------------------------
+  ID              : z-ai/glm-5.3:free
+  Canonical Slug  : z-ai/glm-5.3-20260816
+  HuggingFace ID  : zai-org/GLM-5.3
+  License Info URL: https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE
+
+================================================================================
+
+MODEL 5: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID              : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Canonical Slug  : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
@@ -54,7 +63,7 @@ MODEL 4: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 5: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 6: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID              : nvidia/nemotron-3-ultra-550b-a55b:free
   Canonical Slug  : nvidia/nemotron-3-ultra-550b-a55b-20260604
@@ -63,7 +72,7 @@ MODEL 5: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 6: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 7: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID              : nvidia/nemotron-3.5-super-vl:free
   Canonical Slug  : nvidia/nemotron-3.5-super-vl-20261015

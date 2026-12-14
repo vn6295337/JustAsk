@@ -1,6 +1,6 @@
 ================================================================================
 CREATED DATABASE SCHEMA - DATA QUALITY REPORT
-Generated: 2026-12-13 17:38:57 IST
+Generated: 2026-12-14 18:28:46 IST
 ================================================================================
 
 DATA QUALITY ISSUES:
@@ -9,9 +9,11 @@ DATA QUALITY ISSUES:
 MISSING OR EMPTY VALUES:
 ------------------------------
 
-LICENSE INFO TEXT (11 models):
+LICENSE INFO TEXT (13 models):
   - Flint Latest
   - Free Models Router
+  - GLM 5.3
+  - GLM Latest
   - Gemma 4 26B A4b IT 20260403
   - Gemma 4 31B IT 20260402
   - LFM3-1.7B
@@ -22,9 +24,11 @@ LICENSE INFO TEXT (11 models):
   - Nemotron 3.5 Super VL
   - Toolcall
 
-LICENSE INFO URL (11 models):
+LICENSE INFO URL (13 models):
   - Flint Latest
   - Free Models Router
+  - GLM 5.3
+  - GLM Latest
   - Gemma 4 26B A4b IT 20260403
   - Gemma 4 31B IT 20260402
   - LFM3-1.7B
@@ -35,22 +39,25 @@ LICENSE INFO URL (11 models):
   - Nemotron 3.5 Super VL
   - Toolcall
 
-LICENSE NAME (3 models):
+LICENSE NAME (4 models):
   - Flint Latest
   - Free Models Router
+  - GLM Latest
   - Toolcall
 
-LICENSE URL (3 models):
+LICENSE URL (4 models):
   - Flint Latest
   - Free Models Router
+  - GLM Latest
   - Toolcall
 
 UNKNOWN OR 'NOT FOUND' VALUES:
 ------------------------------
 
-MODEL PROVIDER (3 models):
+MODEL PROVIDER (4 models):
   - Flint 1.1
   - Flint Latest
+  - GLM Latest
   - Toolcall
 
 LICENSE NAME (1 models):
@@ -58,13 +65,13 @@ LICENSE NAME (1 models):
 
 DATA QUALITY SUMMARY:
 ------------------------------
-Total models: 12
-Missing license info text: 11 (91.7%)
-Missing license info url: 11 (91.7%)
-Missing license name: 3 (25.0%)
-Missing license url: 3 (25.0%)
-Unknown model provider: 3 (25.0%)
-Unknown license name: 1 (8.3%)
+Total models: 14
+Missing license info text: 13 (92.9%)
+Missing license info url: 13 (92.9%)
+Missing license name: 4 (28.6%)
+Missing license url: 4 (28.6%)
+Unknown model provider: 4 (28.6%)
+Unknown license name: 1 (7.1%)
 
 ================================================================================
 
@@ -181,12 +188,32 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 12. Toolcall
+ 12. GLM Latest
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 
      License Info       : 
      License URL        : 
      Official URL       : Unknown
+     Rate Limits        : 20 requests/min 50/day
+     Provider API Access: https://openrouter.ai/settings/keys
+
+ 13. Toolcall
+     Provider           : Unknown (Unknown)
+     Modalities         : Text → Text
+     License            : 
+     License Info       : 
+     License URL        : 
+     Official URL       : Unknown
+     Rate Limits        : 20 requests/min 50/day
+     Provider API Access: https://openrouter.ai/settings/keys
+
+ 14. GLM 5.3
+     Provider           : Z.AI (China)
+     Modalities         : Text → Text
+     License            : GLM-5.3
+     License Info       : 
+     License URL        : https://huggingface.co/zai-org/GLM-5.3/blob/main/LICENSE
+     Official URL       : https://zhipuai.cn/en/
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys

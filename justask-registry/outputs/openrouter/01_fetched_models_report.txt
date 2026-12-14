@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-13 17:38:42 IST
+Generated: 2026-12-14 18:28:32 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 434
+  Total models: 436
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  82 models
@@ -197,6 +197,35 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen4-35b-a3b:tee
     - qwen4-max
 
+  Z.ai               :  27 models
+    - glm-4.5
+    - glm-4.5-air
+    - glm-4.5v
+    - glm-4.6
+    - glm-4.6v
+    - glm-4.7
+    - glm-4.7-flash
+    - glm-5
+    - glm-5-turbo
+    - glm-5.1
+    - glm-5.1:tee
+    - glm-5.2
+    - glm-5.3
+    - glm-5.3-flash
+    - glm-5.3-flash:batch
+    - glm-5.3-flash:tee
+    - glm-5.3-flashx
+    - glm-5.3-flashx-legal
+    - glm-5.3-prime
+    - glm-5.3:batch
+    - glm-5.3:free
+    - glm-5.4
+    - glm-5v-turbo
+    - glm-flash-latest
+    - glm-flash-latest:tee
+    - glm-latest
+    - glm-latest:free
+
   Anthropic          :  26 models
     - claude-fable-5
     - claude-fable-5.1
@@ -224,33 +253,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5
     - claude-sonnet-5.5:batch
     - claude-sonnet-latest
-
-  Z.ai               :  25 models
-    - glm-4.5
-    - glm-4.5-air
-    - glm-4.5v
-    - glm-4.6
-    - glm-4.6v
-    - glm-4.7
-    - glm-4.7-flash
-    - glm-5
-    - glm-5-turbo
-    - glm-5.1
-    - glm-5.1:tee
-    - glm-5.2
-    - glm-5.3
-    - glm-5.3-flash
-    - glm-5.3-flash:batch
-    - glm-5.3-flash:tee
-    - glm-5.3-flashx
-    - glm-5.3-flashx-legal
-    - glm-5.3-prime
-    - glm-5.3:batch
-    - glm-5.4
-    - glm-5v-turbo
-    - glm-flash-latest
-    - glm-flash-latest:tee
-    - glm-latest
 
   DeepSeek           :  22 models
     - deepseek-chat

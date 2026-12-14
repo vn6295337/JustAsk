@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13 17:38:57 IST",
-    "total_models": 12,
+    "generated_at": "2026-12-14 18:28:46 IST",
+    "total_models": 14,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
   "models": [
@@ -86,6 +86,34 @@
       "enhanced_input_modalities": "text, image, video",
       "enhanced_output_modalities": "text",
       "standardized_input_modalities": "Text, Image, Video",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
+    {
+      "id": "~z-ai/glm-latest:free",
+      "canonical_slug": "~z-ai/glm-latest",
+      "original_name": "Z.ai: GLM Latest (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "GLM Latest",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
+    {
+      "id": "z-ai/glm-5.3:free",
+      "canonical_slug": "z-ai/glm-5.3-20260816",
+      "original_name": "Z.ai: GLM 5.3 (free)",
+      "hugging_face_id": "zai-org/GLM-5.3",
+      "clean_model_name": "GLM 5.3",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
       "standardized_output_modalities": "Text",
       "google_enhancement_status": "no_google_model"
     },
