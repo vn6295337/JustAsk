@@ -1,28 +1,28 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-14 18:28:32 IST
+Generated: 2026-12-16 00:18:24 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
-  Total models processed: 436
+  Total models processed: 437
   Models passed all filters: 14
-  Models excluded: 422
+  Models excluded: 423
   Success rate: 3.2%
 
 STEP-BY-STEP FILTERING BREAKDOWN:
   Step 1 - Free Pricing Filter:
-    Input: 436 models
-    Excluded: 420 models (non-free pricing)
-    Remaining: 16 models
+    Input: 437 models
+    Excluded: 423 models (non-free pricing)
+    Remaining: 14 models
 
   Step 2 - Billing Description Filter:
-    Input: 16 models
+    Input: 14 models
     Excluded: 0 models (billing requirements in description)
-    Remaining: 16 models
+    Remaining: 14 models
 
   Step 3 - Keyword Filter:
-    Input: 16 models
-    Excluded: 2 models (preview/experimental/beta)
+    Input: 14 models
+    Excluded: 0 models (preview/experimental/beta)
     Remaining: 14 models
 
   Step 4 - Deduplication Filter:
@@ -33,7 +33,7 @@ STEP-BY-STEP FILTERING BREAKDOWN:
 ================================================================================
 STEP 1 - FREE PRICING FILTER RESULTS
 ================================================================================
-Excluded 420 models with non-free pricing (details omitted due to volume)
+Excluded 423 models with non-free pricing (details omitted due to volume)
 
 ================================================================================
 STEP 2 - BILLING DESCRIPTION FILTER RESULTS (DETAILED)
@@ -43,10 +43,7 @@ No models found with billing requirements in description.
 ================================================================================
 STEP 3 - KEYWORD FILTER RESULTS (DETAILED)
 ================================================================================
-EXCLUDED FOR: PREVIEW/EXPERIMENTAL VERSION (2 models)
---------------------------------------------------
-   1. Google: Lyria 3 Clip Preview
-   2. Google: Lyria 3 Pro Preview
+No models excluded for keywords.
 
 ================================================================================
 STEP 4 - DEDUPLICATION FILTER RESULTS (DETAILED)
@@ -141,9 +138,9 @@ PROVIDER: OPENROUTER (1 models)
 FINAL SUMMARY:
   Total providers: 8
   Total models passed all filters: 14
-  Models excluded by pricing: 420
+  Models excluded by pricing: 423
   Models excluded by billing description: 0
-  Models excluded by keywords: 2
+  Models excluded by keywords: 0
   Models excluded by deduplication: 0
-  Total exclusions: 422
+  Total exclusions: 423
   ✓ All filtered models accounted for
