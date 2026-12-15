@@ -1,9 +1,9 @@
 === GOOGLE MODELS MODALITY ENRICHMENT REPORT ===
 
-Generated: 2026-12-14 18:26:40 IST
+Generated: 2026-12-16 00:16:40 IST
 
 === SUMMARY ===
-Total Models: 38
+Total Models: 39
 Hardcoded Matches: 2
 Priority 1 Matches (Exact): 0
 Priority 2 Matches (Normalized): 0
@@ -11,8 +11,8 @@ Embedding Matches: 2
 Gemma Pattern Matches: 0
 Gemini Pattern Matches: 3
 Unique Model Matches: 1
-No Matches: 30
-Overall Match Rate: 21.1%
+No Matches: 31
+Overall Match Rate: 20.5%
 
 === EMBEDDING MATCHES ===
 
@@ -68,14 +68,15 @@ Overall Match Rate: 21.1%
 17. gemini-4-hydrogen
 18. gemini-4-neon
 19. lyria-3.5
-20. gemini-3.8-flash-tts
-21. gemini-3.8-flash-lite-tts
-22. gemini-transcribe-1
-23. gemini-3.5-transcribe-live
-24. gemini-3.8-live
-25. gemini-3.8-live-extended-thinking
-26. gemini-4-live
-27. genie-4
-28. gemini-4-live-translate
-29. gemini-transcribe-live-1
-30. gemini-decision-1
+20. lyria-4
+21. gemini-3.8-flash-tts
+22. gemini-3.8-flash-lite-tts
+23. gemini-transcribe-1
+24. gemini-3.5-transcribe-live
+25. gemini-3.8-live
+26. gemini-3.8-live-extended-thinking
+27. gemini-4-live
+28. genie-4
+29. gemini-4-live-translate
+30. gemini-transcribe-live-1
+31. gemini-decision-1

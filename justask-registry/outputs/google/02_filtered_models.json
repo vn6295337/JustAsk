@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-12-14 18:26:37 IST",
-    "total_models": 38,
+    "generated": "2026-12-16 00:16:36 IST",
+    "total_models": 39,
     "filtering_source": "Google Pipeline B-Filter"
   },
   "models": [
@@ -437,6 +437,23 @@
       "topP": 0.95,
       "topK": 64,
       "maxTemperature": 2
+    },
+    {
+      "name": "models/lyria-4",
+      "version": "4.0",
+      "displayName": "Lyria 4",
+      "description": "Music Generation model",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
+      "supportedGenerationMethods": [
+        "generateContent",
+        "countTokens"
+      ],
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
     },
     {
       "name": "models/gemini-3.8-flash-tts",

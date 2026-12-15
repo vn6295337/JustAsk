@@ -1,7 +1,7 @@
 GOOGLE API MODELS FETCH REPORT
 ==================================================
 
-Generated: 2026-12-14 18:26:37 IST
+Generated: 2026-12-16 00:16:36 IST
 Total Models: 70
 
 MODELS LIST:
@@ -46,33 +46,33 @@ MODELS LIST:
 38. models/lyria-3-clip-preview
 39. models/lyria-3-pro-preview
 40. models/lyria-3.5
-41. models/gemini-3.1-flash-tts-preview
-42. models/gemini-3.8-flash-tts
-43. models/gemini-3.8-flash-lite-tts
-44. models/gemini-robotics-er-2-preview
-45. models/gemini-2.5-computer-use-preview-10-2025
-46. models/gemini-transcribe-1
-47. models/antigravity-preview-05-2026
-48. models/antigravity-preview-09-2026
-49. models/antigravity-preview-latest
-50. models/deep-research-max-preview-04-2026
-51. models/deep-research-preview-04-2026
-52. models/gemini-embedding-001
-53. models/gemini-embedding-2-preview
-54. models/gemini-embedding-2
-55. models/aqa
-56. models/gemini-3.5-transcribe-live
-57. models/gemini-2.5-flash-native-audio-latest
-58. models/gemini-2.5-flash-native-audio-preview-09-2025
-59. models/gemini-2.5-flash-native-audio-preview-12-2025
-60. models/gemini-3.1-flash-live-preview
-61. models/gemini-3.8-live
-62. models/gemini-3.8-live-extended-thinking
-63. models/gemini-4-live
-64. models/genie-4
-65. models/gemini-robotics-er-2-streaming-preview
-66. models/gemini-3.5-live-translate-preview
-67. models/gemini-4-live-translate
-68. models/gemini-transcribe-live-1
-69. models/lyria-realtime-exp
+41. models/lyria-4
+42. models/gemini-3.1-flash-tts-preview
+43. models/gemini-3.8-flash-tts
+44. models/gemini-3.8-flash-lite-tts
+45. models/gemini-robotics-er-2-preview
+46. models/gemini-2.5-computer-use-preview-10-2025
+47. models/gemini-transcribe-1
+48. models/antigravity-preview-05-2026
+49. models/antigravity-preview-09-2026
+50. models/antigravity-preview-latest
+51. models/deep-research-max-preview-04-2026
+52. models/deep-research-preview-04-2026
+53. models/gemini-embedding-001
+54. models/gemini-embedding-2-preview
+55. models/gemini-embedding-2
+56. models/aqa
+57. models/gemini-3.5-transcribe-live
+58. models/gemini-2.5-flash-native-audio-latest
+59. models/gemini-2.5-flash-native-audio-preview-09-2025
+60. models/gemini-2.5-flash-native-audio-preview-12-2025
+61. models/gemini-3.1-flash-live-preview
+62. models/gemini-3.8-live
+63. models/gemini-3.8-live-extended-thinking
+64. models/gemini-4-live
+65. models/genie-4
+66. models/gemini-robotics-er-2-streaming-preview
+67. models/gemini-3.5-live-translate-preview
+68. models/gemini-4-live-translate
+69. models/gemini-transcribe-live-1
 70. models/gemini-decision-1
