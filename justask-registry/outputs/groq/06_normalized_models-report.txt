@@ -1,7 +1,7 @@
 GROQ DATA NORMALIZATION REPORT
 ================================================================================
 
-Generated: 2026-12-14T12:58:05.059043
+Generated: 2026-12-15T18:47:50.156285
 Total Models: 6
 Pipeline Stage: 06_normalize_data
 
