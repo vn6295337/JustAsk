@@ -1,18 +1,18 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-16 00:18:24 IST
+Generated: 2026-12-16 16:47:34 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
-  Total models processed: 437
+  Total models processed: 441
   Models passed all filters: 14
-  Models excluded: 423
+  Models excluded: 427
   Success rate: 3.2%
 
 STEP-BY-STEP FILTERING BREAKDOWN:
   Step 1 - Free Pricing Filter:
-    Input: 437 models
-    Excluded: 423 models (non-free pricing)
+    Input: 441 models
+    Excluded: 427 models (non-free pricing)
     Remaining: 14 models
 
   Step 2 - Billing Description Filter:
@@ -33,7 +33,7 @@ STEP-BY-STEP FILTERING BREAKDOWN:
 ================================================================================
 STEP 1 - FREE PRICING FILTER RESULTS
 ================================================================================
-Excluded 423 models with non-free pricing (details omitted due to volume)
+Excluded 427 models with non-free pricing (details omitted due to volume)
 
 ================================================================================
 STEP 2 - BILLING DESCRIPTION FILTER RESULTS (DETAILED)
@@ -73,6 +73,17 @@ PROVIDER: NVIDIA (4 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
+PROVIDER: SCALEDOWN (2 models)
+--------------------------------------------------
+   1. ScaleDown: Toolcall (free)
+      ID: scaledown/toolcall:free
+      Pricing: prompt=0, completion=0, request=N/A
+
+   2. ScaleDown: Toolcall Fast (free)
+      ID: scaledown/toolcall-fast:free
+      Pricing: prompt=0, completion=0, request=N/A
+
+
 PROVIDER: RECURSIVE (2 models)
 --------------------------------------------------
    1. Recursive: Flint 1.1 (free)
@@ -106,20 +117,6 @@ PROVIDER: GOOGLE (2 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
-PROVIDER: META (1 models)
---------------------------------------------------
-   1. Meta: Muse Ember 1.1 (free)
-      ID: meta/muse-ember-1.1:free
-      Pricing: prompt=0, completion=0, request=N/A
-
-
-PROVIDER: SCALEDOWN (1 models)
---------------------------------------------------
-   1. ScaleDown: Toolcall (free)
-      ID: scaledown/toolcall:free
-      Pricing: prompt=0, completion=0, request=N/A
-
-
 PROVIDER: LIQUIDAI (1 models)
 --------------------------------------------------
    1. LiquidAI: LFM3-1.7B (free)
@@ -136,11 +133,11 @@ PROVIDER: OPENROUTER (1 models)
 
 ================================================================================
 FINAL SUMMARY:
-  Total providers: 8
+  Total providers: 7
   Total models passed all filters: 14
-  Models excluded by pricing: 423
+  Models excluded by pricing: 427
   Models excluded by billing description: 0
   Models excluded by keywords: 0
   Models excluded by deduplication: 0
-  Total exclusions: 423
+  Total exclusions: 427
   ✓ All filtered models accounted for

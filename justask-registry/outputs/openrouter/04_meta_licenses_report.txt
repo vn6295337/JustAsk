@@ -1,31 +1,18 @@
 ================================================================================
 META MODELS LICENSE EXTRACTION REPORT
-Generated: 2026-12-16 00:18:25 IST
+Generated: 2026-12-16 16:47:35 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 1
+  Total models : 0
   Input        : 02_filtered_models.json
   Processor    : step_04_extract_meta_licenses.py
   Output       : 04_meta_licenses.json
 
 LICENSE BREAKDOWN:
-  UNKNOWN: 1 models
 
-Total license types: 1
+Total license types: 0
 
 DETAILED META MODELS WITH LICENSES:
 ================================================================================
-
-MODEL 1: meta/muse-ember-1.1-20261208
---------------------------------------------------
-  ID: meta/muse-ember-1.1:free
-  Original Name: Meta: Muse Ember 1.1 (free)
-  HuggingFace ID: None
-  Canonical Slug: meta/muse-ember-1.1-20261208
-  Clean Model Name: Muse Ember 1.1
-  License Info Text: 
-  License Info URL: 
-  License Name: UNKNOWN
-  License URL: Unknown
 

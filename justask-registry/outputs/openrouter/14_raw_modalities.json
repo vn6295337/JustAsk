@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16 00:18:38 IST",
+    "generated_at": "2026-12-16 16:47:54 IST",
     "total_models": 14,
     "pipeline_stage": "N_extract_raw_modalities"
   },
   "models": [
     {
-      "id": "meta/muse-ember-1.1:free",
-      "canonical_slug": "meta/muse-ember-1.1-20261208",
-      "original_name": "Meta: Muse Ember 1.1 (free)",
+      "id": "scaledown/toolcall-fast:free",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "original_name": "ScaleDown: Toolcall Fast (free)",
       "hugging_face_id": null,
-      "clean_model_name": "Muse Ember 1.1",
-      "raw_input_modalities": "text, image, video, file, audio",
+      "clean_model_name": "Toolcall Fast",
+      "raw_input_modalities": "text",
       "raw_output_modalities": "text"
     },
     {

@@ -1,29 +1,29 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16 00:18:39 IST",
+    "generated_at": "2026-12-16 16:47:54 IST",
     "total_models": 14,
     "pipeline_stage": "P_enrich_provider_info"
   },
   "models": [
     {
-      "id": "meta/muse-ember-1.1:free",
-      "canonical_slug": "meta/muse-ember-1.1-20261208",
-      "provider_slug": "muse-ember-1.1-20261208",
-      "original_name": "Meta: Muse Ember 1.1 (free)",
+      "id": "scaledown/toolcall-fast:free",
+      "canonical_slug": "scaledown/toolcall-fast-20261215",
+      "provider_slug": "toolcall-fast-20261215",
+      "original_name": "ScaleDown: Toolcall Fast (free)",
       "hugging_face_id": null,
-      "clean_model_name": "Muse Ember 1.1",
-      "raw_input_modalities": "text, image, video, file, audio",
+      "clean_model_name": "Toolcall Fast",
+      "raw_input_modalities": "text",
       "raw_output_modalities": "text",
-      "enhanced_input_modalities": "text, image, video, file, audio",
+      "enhanced_input_modalities": "text",
       "enhanced_output_modalities": "text",
-      "standardized_input_modalities": "Text, Image, Audio, Video, File",
+      "standardized_input_modalities": "Text",
       "standardized_output_modalities": "Text",
       "google_enhancement_status": "no_google_model",
       "inference_provider": "OpenRouter",
-      "model_provider": "Meta",
-      "model_provider_country": "United States",
-      "model_family": "meta",
-      "official_url": "https://llama.meta.com/"
+      "model_provider": "Unknown",
+      "model_provider_country": "Unknown",
+      "model_family": "scaledown",
+      "official_url": "Unknown"
     },
     {
       "id": "~recursive/flint-latest:free",

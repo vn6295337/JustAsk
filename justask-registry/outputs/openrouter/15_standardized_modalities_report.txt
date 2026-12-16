@@ -1,6 +1,6 @@
 ================================================================================
 STANDARDIZED MODALITIES REPORT
-Generated: 2026-12-16 00:18:38 IST
+Generated: 2026-12-16 16:47:54 IST
 ================================================================================
 
 SUMMARY:
@@ -11,13 +11,12 @@ SUMMARY:
   Output       : 15_standardized_modalities.json
 
 STANDARDIZED INPUT MODALITIES DISTRIBUTION:
-   8 models: Text
+   9 models: Text
    3 models: Text, Image, Video
    1 models: Text, Image
    1 models: Text, Image, Audio, Video
-   1 models: Text, Image, Audio, Video, File
 
-Total unique input types: 5
+Total unique input types: 4
 
 STANDARDIZED OUTPUT MODALITIES DISTRIBUTION:
   14 models: Text
@@ -25,13 +24,12 @@ STANDARDIZED OUTPUT MODALITIES DISTRIBUTION:
 Total unique output types: 1
 
 STANDARDIZED MODALITY COMBINATIONS (INPUT → OUTPUT):
-   8 models: Text → Text
+   9 models: Text → Text
    3 models: Text, Image, Video → Text
    1 models: Text, Image → Text
    1 models: Text, Image, Audio, Video → Text
-   1 models: Text, Image, Audio, Video, File → Text
 
-Total unique combinations: 5
+Total unique combinations: 4
 
 STANDARDIZATION IMPACT ANALYSIS:
   Input modalities changed: 14 models
@@ -154,7 +152,21 @@ MODEL 8: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 9: openrouter/free
+MODEL 9: scaledown/toolcall-fast-20261215
+--------------------------------------------------
+  ID: scaledown/toolcall-fast:free
+  Original Name: ScaleDown: Toolcall Fast (free)
+  HuggingFace ID: None
+  Canonical Slug: scaledown/toolcall-fast-20261215
+  Clean Model Name: Toolcall Fast
+  Raw Input Modalities: text
+  Raw Output Modalities: text
+  Standardized Input Modalities: Text
+  Standardized Output Modalities: Text
+
+================================================================================
+
+MODEL 10: openrouter/free
 --------------------------------------------------
   ID: openrouter/free
   Original Name: Free Models Router
@@ -168,7 +180,7 @@ MODEL 9: openrouter/free
 
 ================================================================================
 
-MODEL 10: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 11: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -178,20 +190,6 @@ MODEL 10: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
   Raw Input Modalities: text, audio, image, video
   Raw Output Modalities: text
   Standardized Input Modalities: Text, Image, Audio, Video
-  Standardized Output Modalities: Text
-
-================================================================================
-
-MODEL 11: meta/muse-ember-1.1-20261208
---------------------------------------------------
-  ID: meta/muse-ember-1.1:free
-  Original Name: Meta: Muse Ember 1.1 (free)
-  HuggingFace ID: None
-  Canonical Slug: meta/muse-ember-1.1-20261208
-  Clean Model Name: Muse Ember 1.1
-  Raw Input Modalities: text, image, video, file, audio
-  Raw Output Modalities: text
-  Standardized Input Modalities: Text, Image, Audio, Video, File
   Standardized Output Modalities: Text
 
 ================================================================================

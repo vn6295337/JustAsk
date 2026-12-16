@@ -1,6 +1,6 @@
 ================================================================================
 RAW MODALITIES EXTRACTION REPORT
-Generated: 2026-12-16 00:18:38 IST
+Generated: 2026-12-16 16:47:54 IST
 ================================================================================
 
 SUMMARY:
@@ -10,14 +10,13 @@ SUMMARY:
   Output       : 14_raw_modalities.json
 
 RAW INPUT MODALITIES DISTRIBUTION:
-   8 models: text
+   9 models: text
    2 models: image, text, video
    1 models: text, audio, image, video
    1 models: text, image
    1 models: text, image, video
-   1 models: text, image, video, file, audio
 
-Total unique input types: 6
+Total unique input types: 5
 
 RAW OUTPUT MODALITIES DISTRIBUTION:
   14 models: text
@@ -25,14 +24,13 @@ RAW OUTPUT MODALITIES DISTRIBUTION:
 Total unique output types: 1
 
 RAW MODALITY COMBINATIONS (INPUT → OUTPUT):
-   8 models: text → text
+   9 models: text → text
    2 models: image, text, video → text
    1 models: text, audio, image, video → text
    1 models: text, image → text
    1 models: text, image, video → text
-   1 models: text, image, video, file, audio → text
 
-Total unique combinations: 6
+Total unique combinations: 5
 
 DETAILED RAW MODALITY MODEL INFORMATION:
 ================================================================================
@@ -157,7 +155,19 @@ MODEL 10: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 11: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 11: scaledown/toolcall-fast-20261215
+--------------------------------------------------
+  ID: scaledown/toolcall-fast:free
+  Original Name: ScaleDown: Toolcall Fast (free)
+  HuggingFace ID: None
+  Canonical Slug: scaledown/toolcall-fast-20261215
+  Clean Model Name: Toolcall Fast
+  Raw Input Modalities: text
+  Raw Output Modalities: text
+
+================================================================================
+
+MODEL 12: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -169,7 +179,7 @@ MODEL 11: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 12: openrouter/free
+MODEL 13: openrouter/free
 --------------------------------------------------
   ID: openrouter/free
   Original Name: Free Models Router
@@ -181,7 +191,7 @@ MODEL 12: openrouter/free
 
 ================================================================================
 
-MODEL 13: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 14: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)
@@ -189,17 +199,5 @@ MODEL 13: nvidia/nemotron-3.5-super-vl-20261015
   Canonical Slug: nvidia/nemotron-3.5-super-vl-20261015
   Clean Model Name: Nemotron 3.5 Super VL
   Raw Input Modalities: text, image, video
-  Raw Output Modalities: text
-
-================================================================================
-
-MODEL 14: meta/muse-ember-1.1-20261208
---------------------------------------------------
-  ID: meta/muse-ember-1.1:free
-  Original Name: Meta: Muse Ember 1.1 (free)
-  HuggingFace ID: None
-  Canonical Slug: meta/muse-ember-1.1-20261208
-  Clean Model Name: Muse Ember 1.1
-  Raw Input Modalities: text, image, video, file, audio
   Raw Output Modalities: text
 
