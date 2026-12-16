@@ -1,11 +1,11 @@
 === GOOGLE MODELS FILTERING REPORT ===
-Generated: 2026-12-16 00:16:36 IST
+Generated: 2026-12-16 16:45:44 IST
 
 === SUMMARY ===
-Total Input Models: 70
-Models Included: 39
+Total Input Models: 71
+Models Included: 40
 Models Excluded: 31
-Filtering Success Rate: 55.7%
+Filtering Success Rate: 56.3%
 
 === EXCLUDED MODELS ===
  1. gemini-2.5-flash-preview-tts
@@ -80,6 +80,7 @@ Filtering Success Rate: 55.7%
 37. gemini-4-live-translate
 38. gemini-transcribe-live-1
 39. gemini-decision-1
+40. gemini-decision-2
 
 === EXCLUSION BREAKDOWN ===
 27 models: Experimental/Preview model - production-ready models only

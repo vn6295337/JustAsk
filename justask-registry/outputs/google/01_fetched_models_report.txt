@@ -1,8 +1,8 @@
 GOOGLE API MODELS FETCH REPORT
 ==================================================
 
-Generated: 2026-12-16 00:16:36 IST
-Total Models: 70
+Generated: 2026-12-16 16:45:44 IST
+Total Models: 71
 
 MODELS LIST:
 --------------------
@@ -76,3 +76,4 @@ MODELS LIST:
 68. models/gemini-4-live-translate
 69. models/gemini-transcribe-live-1
 70. models/gemini-decision-1
+71. models/gemini-decision-2

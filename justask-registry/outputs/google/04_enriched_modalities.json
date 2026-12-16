@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-12-16 00:16:40 IST",
-    "total_models": 39,
+    "generated": "2026-12-16 16:45:47 IST",
+    "total_models": 40,
     "enrichment_source": "Google Pipeline 04_enrich_modalities"
   },
   "models": [
@@ -848,6 +848,22 @@
         "createDecision"
       ],
       "provider_slug": "gemini-decision-1",
+      "input_modalities": "Unknown",
+      "output_modalities": "Unknown",
+      "modality_source": "unknown",
+      "match_priority": 0
+    },
+    {
+      "name": "models/gemini-decision-2",
+      "version": "gemini-decision-2",
+      "displayName": "Gemini Decision 2",
+      "description": "Gemini Decision 2",
+      "inputTokenLimit": 262144,
+      "outputTokenLimit": 1,
+      "supportedGenerationMethods": [
+        "createDecision"
+      ],
+      "provider_slug": "gemini-decision-2",
       "input_modalities": "Unknown",
       "output_modalities": "Unknown",
       "modality_source": "unknown",

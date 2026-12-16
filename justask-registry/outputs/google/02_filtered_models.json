@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-12-16 00:16:36 IST",
-    "total_models": 39,
+    "generated": "2026-12-16 16:45:44 IST",
+    "total_models": 40,
     "filtering_source": "Google Pipeline B-Filter"
   },
   "models": [
@@ -652,6 +652,17 @@
       "version": "gemini-decision-1",
       "displayName": "Gemini Decision 1",
       "description": "Gemini Decision 1",
+      "inputTokenLimit": 262144,
+      "outputTokenLimit": 1,
+      "supportedGenerationMethods": [
+        "createDecision"
+      ]
+    },
+    {
+      "name": "models/gemini-decision-2",
+      "version": "gemini-decision-2",
+      "displayName": "Gemini Decision 2",
+      "description": "Gemini Decision 2",
       "inputTokenLimit": 262144,
       "outputTokenLimit": 1,
       "supportedGenerationMethods": [
