@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated": "2026-12-16 16:45:44 IST",
-    "total_models": 40,
+    "generated": "2026-12-17 10:28:01 IST",
+    "total_models": 42,
     "filtering_source": "Google Pipeline B-Filter"
   },
   "models": [
@@ -607,6 +607,28 @@
       "topP": 0.95,
       "topK": 64,
       "maxTemperature": 2,
+      "thinking": true
+    },
+    {
+      "name": "models/gemini-live-1",
+      "version": "gemini-live-1",
+      "displayName": "Gemini Live 1",
+      "description": "Gemini Live 1",
+      "inputTokenLimit": 131072,
+      "outputTokenLimit": 65536,
+      "temperature": 1,
+      "topP": 0.95,
+      "topK": 64,
+      "maxTemperature": 2,
+      "thinking": true
+    },
+    {
+      "name": "models/gemini-live-duplex-1",
+      "version": "gemini-live-duplex-1",
+      "displayName": "Gemini Live Duplex 1",
+      "description": "Gemini Live Duplex 1",
+      "inputTokenLimit": 1048576,
+      "outputTokenLimit": 65536,
       "thinking": true
     },
     {

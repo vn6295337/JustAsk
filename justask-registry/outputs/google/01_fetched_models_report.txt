@@ -1,8 +1,8 @@
 GOOGLE API MODELS FETCH REPORT
 ==================================================
 
-Generated: 2026-12-16 16:45:44 IST
-Total Models: 71
+Generated: 2026-12-17 10:28:00 IST
+Total Models: 73
 
 MODELS LIST:
 --------------------
@@ -70,10 +70,12 @@ MODELS LIST:
 62. models/gemini-3.8-live
 63. models/gemini-3.8-live-extended-thinking
 64. models/gemini-4-live
-65. models/genie-4
-66. models/gemini-robotics-er-2-streaming-preview
-67. models/gemini-3.5-live-translate-preview
-68. models/gemini-4-live-translate
-69. models/gemini-transcribe-live-1
-70. models/gemini-decision-1
-71. models/gemini-decision-2
+65. models/gemini-live-1
+66. models/gemini-live-duplex-1
+67. models/genie-4
+68. models/gemini-robotics-er-2-streaming-preview
+69. models/gemini-3.5-live-translate-preview
+70. models/gemini-4-live-translate
+71. models/gemini-transcribe-live-1
+72. models/gemini-decision-1
+73. models/gemini-decision-2
