@@ -1,6 +1,6 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-17 10:30:02 IST
+Generated: 2026-12-18 09:54:32 IST
 ================================================================================
 
 SUMMARY:
@@ -151,7 +151,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - lyria-3-pro-preview
     - lyria-4
 
-  Qwen               :  46 models
+  Qwen               :  45 models
     - qwen-plus
     - qwen2.5-vl-72b-instruct
     - qwen3-14b
@@ -190,7 +190,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3.8-27b:batch
     - qwen3.8-27b:tee
     - qwen3.8-flash
-    - qwen3.8-flash-next
     - qwen3.8-max-0902
     - qwen3.8-max-0902:batch
     - qwen3.8-max-prime
@@ -256,7 +255,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5:batch
     - claude-sonnet-latest
 
-  DeepSeek           :  24 models
+  DeepSeek           :  25 models
     - deepseek-chat
     - deepseek-chat-v3-0324
     - deepseek-chat-v3.1
@@ -280,15 +279,18 @@ PROVIDER BREAKDOWN (Descending Order):
     - deepseek-v4.1-flash-1017:tee
     - deepseek-v4.1-flash-1214
     - deepseek-v4.1-flash-1214:batch
+    - deepseek-v4.1-flash-1214:tee
     - deepseek-v4.1-flash:batch
 
-  Mistral            :  19 models
+  Mistral            :  21 models
     - codestral-2508
     - codestral-2508:batch
     - ministral-14b-2512
     - ministral-3b-2512
     - ministral-8b-2512
     - ministral-8b-2512:batch
+    - mistral-5-flash
+    - mistral-5-nano
     - mistral-large-2512
     - mistral-large-2512:batch
     - mistral-large-4-0
@@ -425,17 +427,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - nova-micro-v1
     - nova-pro-v1
 
-  Morph              :   4 models
-    - morph-v3-fast
-    - morph-v3-fast:batch
-    - morph-v3-large
-    - morph-v3-large:batch
-
-  Upstage            :   3 models
-    - solar-mini-4-5
-    - solar-pro-4-contributor
-    - solar-pro4
-
   LiquidAI           :   3 models
     - lfm-2.5-24b-a2b
     - lfm-3-1.7b
@@ -456,6 +447,11 @@ PROVIDER BREAKDOWN (Descending Order):
     - skyfall-36b-v2
     - unslopnemo-12b
 
+  Morph              :   3 models
+    - morph-v3-fast
+    - morph-v3-large
+    - morph-v3-large:batch
+
   Recursive          :   2 models
     - flint-latest:free
     - flint-v1.1:free
@@ -463,6 +459,10 @@ PROVIDER BREAKDOWN (Descending Order):
   StepFun            :   2 models
     - step-3.7-flash
     - step-5
+
+  Upstage            :   2 models
+    - solar-mini-4-5
+    - solar-pro4
 
   Baidu              :   2 models
     - ernie-5.5-flash-preview
