@@ -1,11 +1,11 @@
 === GOOGLE MODELS FILTERING REPORT ===
-Generated: 2026-12-18 09:52:11 IST
+Generated: 2026-12-19 09:46:52 IST
 
 === SUMMARY ===
-Total Input Models: 73
-Models Included: 42
+Total Input Models: 75
+Models Included: 44
 Models Excluded: 31
-Filtering Success Rate: 57.5%
+Filtering Success Rate: 58.7%
 
 === EXCLUDED MODELS ===
  1. gemini-2.5-flash-preview-tts
@@ -64,25 +64,27 @@ Filtering Success Rate: 57.5%
 21. gemini-4-carbon
 22. gemini-4-hydrogen
 23. gemini-4-neon
-24. lyria-3.5
-25. lyria-4
-26. gemini-3.8-flash-tts
-27. gemini-3.8-flash-lite-tts
-28. gemini-transcribe-1
-29. gemini-embedding-001
-30. gemini-embedding-2
-31. aqa
-32. gemini-3.5-transcribe-live
-33. gemini-3.8-live
-34. gemini-3.8-live-extended-thinking
-35. gemini-4-live
-36. gemini-live-1
-37. gemini-live-duplex-1
-38. genie-4
-39. gemini-4-live-translate
-40. gemini-transcribe-live-1
-41. gemini-decision-1
-42. gemini-decision-2
+24. gemini-helium
+25. gemini-4-helium
+26. lyria-3.5
+27. lyria-4
+28. gemini-3.8-flash-tts
+29. gemini-3.8-flash-lite-tts
+30. gemini-transcribe-1
+31. gemini-embedding-001
+32. gemini-embedding-2
+33. aqa
+34. gemini-3.5-transcribe-live
+35. gemini-3.8-live
+36. gemini-3.8-live-extended-thinking
+37. gemini-4-live
+38. gemini-live-1
+39. gemini-live-duplex-1
+40. genie-4
+41. gemini-4-live-translate
+42. gemini-transcribe-live-1
+43. gemini-decision-1
+44. gemini-decision-2
 
 === EXCLUSION BREAKDOWN ===
 27 models: Experimental/Preview model - production-ready models only

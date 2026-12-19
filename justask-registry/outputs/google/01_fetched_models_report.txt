@@ -1,8 +1,8 @@
 GOOGLE API MODELS FETCH REPORT
 ==================================================
 
-Generated: 2026-12-18 09:52:11 IST
-Total Models: 73
+Generated: 2026-12-19 09:46:52 IST
+Total Models: 75
 
 MODELS LIST:
 --------------------
@@ -43,39 +43,41 @@ MODELS LIST:
 35. models/gemini-4-carbon
 36. models/gemini-4-hydrogen
 37. models/gemini-4-neon
-38. models/lyria-3-clip-preview
-39. models/lyria-3-pro-preview
-40. models/lyria-3.5
-41. models/lyria-4
-42. models/gemini-3.1-flash-tts-preview
-43. models/gemini-3.8-flash-tts
-44. models/gemini-3.8-flash-lite-tts
-45. models/gemini-robotics-er-2-preview
-46. models/gemini-2.5-computer-use-preview-10-2025
-47. models/gemini-transcribe-1
-48. models/antigravity-preview-05-2026
-49. models/antigravity-preview-09-2026
-50. models/antigravity-preview-latest
-51. models/deep-research-max-preview-04-2026
-52. models/deep-research-preview-04-2026
-53. models/gemini-embedding-001
-54. models/gemini-embedding-2-preview
-55. models/gemini-embedding-2
-56. models/aqa
-57. models/gemini-3.5-transcribe-live
-58. models/gemini-2.5-flash-native-audio-latest
-59. models/gemini-2.5-flash-native-audio-preview-09-2025
-60. models/gemini-2.5-flash-native-audio-preview-12-2025
-61. models/gemini-3.1-flash-live-preview
-62. models/gemini-3.8-live
-63. models/gemini-3.8-live-extended-thinking
-64. models/gemini-4-live
-65. models/gemini-live-1
-66. models/gemini-live-duplex-1
-67. models/genie-4
-68. models/gemini-robotics-er-2-streaming-preview
-69. models/gemini-3.5-live-translate-preview
-70. models/gemini-4-live-translate
-71. models/gemini-transcribe-live-1
-72. models/gemini-decision-1
-73. models/gemini-decision-2
+38. models/gemini-helium
+39. models/gemini-4-helium
+40. models/lyria-3-clip-preview
+41. models/lyria-3-pro-preview
+42. models/lyria-3.5
+43. models/lyria-4
+44. models/gemini-3.1-flash-tts-preview
+45. models/gemini-3.8-flash-tts
+46. models/gemini-3.8-flash-lite-tts
+47. models/gemini-robotics-er-2-preview
+48. models/gemini-2.5-computer-use-preview-10-2025
+49. models/gemini-transcribe-1
+50. models/antigravity-preview-05-2026
+51. models/antigravity-preview-09-2026
+52. models/antigravity-preview-latest
+53. models/deep-research-max-preview-04-2026
+54. models/deep-research-preview-04-2026
+55. models/gemini-embedding-001
+56. models/gemini-embedding-2-preview
+57. models/gemini-embedding-2
+58. models/aqa
+59. models/gemini-3.5-transcribe-live
+60. models/gemini-2.5-flash-native-audio-latest
+61. models/gemini-2.5-flash-native-audio-preview-09-2025
+62. models/gemini-2.5-flash-native-audio-preview-12-2025
+63. models/gemini-3.1-flash-live-preview
+64. models/gemini-3.8-live
+65. models/gemini-3.8-live-extended-thinking
+66. models/gemini-4-live
+67. models/gemini-live-1
+68. models/gemini-live-duplex-1
+69. models/genie-4
+70. models/gemini-robotics-er-2-streaming-preview
+71. models/gemini-3.5-live-translate-preview
+72. models/gemini-4-live-translate
+73. models/gemini-transcribe-live-1
+74. models/gemini-decision-1
+75. models/gemini-decision-2
