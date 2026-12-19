@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18 09:54:53 IST",
-    "total_models": 17,
+    "generated_at": "2026-12-19 09:49:15 IST",
+    "total_models": 18,
     "pipeline_stage": "M_final_list_of_licenses"
   },
   "models": [
@@ -124,6 +124,18 @@
       "license_name": "OPENMDW-1.1",
       "license_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16/blob/main/README.md",
       "source_category": "custom"
+    },
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "original_name": "Prime Intellect: INTELLECT-4 (free)",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "clean_model_name": "INTELLECT-4",
+      "license_info_text": "info",
+      "license_info_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/LICENSE",
+      "license_name": "MIT",
+      "license_url": "https://opensource.org/licenses/MIT",
+      "source_category": "opensource"
     },
     {
       "id": "qwen/qwen3.6-plus:free",

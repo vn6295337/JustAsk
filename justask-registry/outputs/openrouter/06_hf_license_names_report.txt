@@ -1,10 +1,10 @@
 ================================================================================
 OTHER MODEL LICENSE NAME EXTRACTIONS REPORT
-Generated: 2026-12-18 09:54:46 IST
+Generated: 2026-12-19 09:49:08 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 7
+  Total models : 8
   Input        : 05_hf_license_urls.json
   Processor    : step_06_fetch_hf_license_names.py
   Output       : 06_hf_license_names.json
@@ -13,15 +13,25 @@ LICENSE DISTRIBUTION:
   apache-2.0: 1
   glm-5.3: 1
   lfm1.0: 1
+  mit: 1
   nvidia-open-model-agreement: 1
   openmdw-1.1: 3
 
-Total license types: 5
+Total license types: 6
 
 DETAILED MODEL EXTRACTION RESULTS:
 ================================================================================
 
-MODEL 1: recursive/flint-v1.1-20261202
+MODEL 1: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID               : prime-intellect/intellect-4:free
+  Canonical Slug   : prime-intellect/intellect-4-20261218
+  HuggingFace ID   : PrimeIntellect/INTELLECT-4
+  Extracted License: mit
+
+================================================================================
+
+MODEL 2: recursive/flint-v1.1-20261202
 --------------------------------------------------
   ID               : recursive/flint-v1.1:free
   Canonical Slug   : recursive/flint-v1.1-20261202
@@ -30,7 +40,7 @@ MODEL 1: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 2: liquid/lfm-3-1.7b-20261106
+MODEL 3: liquid/lfm-3-1.7b-20261106
 --------------------------------------------------
   ID               : liquid/lfm-3-1.7b:free
   Canonical Slug   : liquid/lfm-3-1.7b-20261106
@@ -39,7 +49,7 @@ MODEL 2: liquid/lfm-3-1.7b-20261106
 
 ================================================================================
 
-MODEL 3: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 4: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID               : nvidia/nemotron-3.5-super-vl:free
   Canonical Slug   : nvidia/nemotron-3.5-super-vl-20261015
@@ -48,7 +58,7 @@ MODEL 3: nvidia/nemotron-3.5-super-vl-20261015
 
 ================================================================================
 
-MODEL 4: z-ai/glm-5.3-20260816
+MODEL 5: z-ai/glm-5.3-20260816
 --------------------------------------------------
   ID               : z-ai/glm-5.3:free
   Canonical Slug   : z-ai/glm-5.3-20260816
@@ -57,7 +67,7 @@ MODEL 4: z-ai/glm-5.3-20260816
 
 ================================================================================
 
-MODEL 5: nvidia/nemotron-3.5-lightning-20260807
+MODEL 6: nvidia/nemotron-3.5-lightning-20260807
 --------------------------------------------------
   ID               : nvidia/nemotron-3.5-lightning:free
   Canonical Slug   : nvidia/nemotron-3.5-lightning-20260807
@@ -66,7 +76,7 @@ MODEL 5: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 6: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 7: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID               : nvidia/nemotron-3-ultra-550b-a55b:free
   Canonical Slug   : nvidia/nemotron-3-ultra-550b-a55b-20260604
@@ -75,7 +85,7 @@ MODEL 6: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 7: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 8: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID               : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Canonical Slug   : nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428

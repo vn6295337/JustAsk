@@ -1,10 +1,10 @@
 ================================================================================
 OPENSOURCE LICENSE MODELS REPORT
-Generated: 2026-12-18 09:54:47 IST
+Generated: 2026-12-19 09:49:09 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 1
+  Total models : 2
   Input        : 07_standardized_licenses.json
   Reference    : opensource_license_urls.json
   Processor    : step_08_bucketize_licenses.py
@@ -12,8 +12,9 @@ SUMMARY:
 
 OPENSOURCE LICENSE DISTRIBUTION:
   APACHE-2.0: 1 models
+  MIT: 1 models
 
-Total license types: 1
+Total license types: 2
 
 DETAILED OPENSOURCE MODEL LISTINGS:
 ================================================================================
@@ -24,4 +25,13 @@ MODEL 1: recursive/flint-v1.1-20261202
   Canonical Slug  : recursive/flint-v1.1-20261202
   HuggingFace ID  : RecursiveSI/flint-v1.1
   License Name    : APACHE-2.0
+
+================================================================================
+
+MODEL 2: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID              : prime-intellect/intellect-4:free
+  Canonical Slug  : prime-intellect/intellect-4-20261218
+  HuggingFace ID  : PrimeIntellect/INTELLECT-4
+  License Name    : MIT
 

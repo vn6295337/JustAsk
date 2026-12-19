@@ -1,23 +1,24 @@
 ================================================================================
 COLLATED OPENSOURCE LICENSE INFORMATION REPORT
-Generated: 2026-12-18 09:54:53 IST
+Generated: 2026-12-19 09:49:14 IST
 ================================================================================
 
 SUMMARY:
-  Total models        : 1
+  Total models        : 2
   Input sources       : 3 pipeline stage files
   Processor           : step_11_collate_opensource.py
   Output              : 11_collated_opensource_licenses.json
 
 PIPELINE STAGE COVERAGE:
-  Step 05 (License Info URLs)    : 1 models
-  Step 08 Opensource Names       : 1 models
-  Step 09 Opensource URLs        : 1 models
+  Step 05 (License Info URLs)    : 2 models
+  Step 08 Opensource Names       : 2 models
+  Step 09 Opensource URLs        : 2 models
 
 OPENSOURCE LICENSE DISTRIBUTION:
    1 models: APACHE-2.0
+   1 models: MIT
 
-Total unique license types: 1
+Total unique license types: 2
 
 DETAILED OPENSOURCE MODEL INFORMATION:
 ================================================================================
@@ -33,4 +34,18 @@ MODEL 1: recursive/flint-v1.1-20261202
   License Info URL: https://huggingface.co/RecursiveSI/flint-v1.1/blob/main/LICENSE
   License Name: APACHE-2.0
   License URL: https://www.apache.org/licenses/LICENSE-2.0
+
+================================================================================
+
+MODEL 2: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID: prime-intellect/intellect-4:free
+  Original Name: Prime Intellect: INTELLECT-4 (free)
+  HuggingFace ID: PrimeIntellect/INTELLECT-4
+  Canonical Slug: prime-intellect/intellect-4-20261218
+  Clean Model Name: INTELLECT-4
+  License Info Text: info
+  License Info URL: https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/LICENSE
+  License Name: MIT
+  License URL: https://opensource.org/licenses/MIT
 

@@ -1,16 +1,16 @@
 ================================================================================
 RAW MODALITIES EXTRACTION REPORT
-Generated: 2026-12-18 09:54:53 IST
+Generated: 2026-12-19 09:49:15 IST
 ================================================================================
 
 SUMMARY:
-  Total models : 14
+  Total models : 15
   Input        : 02_filtered_models.json
   Processor    : step_14_extract_modalities.py
   Output       : 14_raw_modalities.json
 
 RAW INPUT MODALITIES DISTRIBUTION:
-   9 models: text
+  10 models: text
    2 models: image, text, video
    1 models: text, audio, image, video
    1 models: text, image
@@ -19,12 +19,12 @@ RAW INPUT MODALITIES DISTRIBUTION:
 Total unique input types: 5
 
 RAW OUTPUT MODALITIES DISTRIBUTION:
-  14 models: text
+  15 models: text
 
 Total unique output types: 1
 
 RAW MODALITY COMBINATIONS (INPUT → OUTPUT):
-   9 models: text → text
+  10 models: text → text
    2 models: image, text, video → text
    1 models: text, audio, image, video → text
    1 models: text, image → text
@@ -107,7 +107,19 @@ MODEL 6: ~z-ai/glm-latest
 
 ================================================================================
 
-MODEL 7: liquid/lfm-3-1.7b-20261106
+MODEL 7: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID: prime-intellect/intellect-4:free
+  Original Name: Prime Intellect: INTELLECT-4 (free)
+  HuggingFace ID: PrimeIntellect/INTELLECT-4
+  Canonical Slug: prime-intellect/intellect-4-20261218
+  Clean Model Name: INTELLECT-4
+  Raw Input Modalities: text
+  Raw Output Modalities: text
+
+================================================================================
+
+MODEL 8: liquid/lfm-3-1.7b-20261106
 --------------------------------------------------
   ID: liquid/lfm-3-1.7b:free
   Original Name: LiquidAI: LFM3-1.7B (free)
@@ -119,7 +131,7 @@ MODEL 7: liquid/lfm-3-1.7b-20261106
 
 ================================================================================
 
-MODEL 8: nvidia/nemotron-3-ultra-550b-a55b-20260604
+MODEL 9: nvidia/nemotron-3-ultra-550b-a55b-20260604
 --------------------------------------------------
   ID: nvidia/nemotron-3-ultra-550b-a55b:free
   Original Name: NVIDIA: Nemotron 3 Ultra (free)
@@ -131,7 +143,7 @@ MODEL 8: nvidia/nemotron-3-ultra-550b-a55b-20260604
 
 ================================================================================
 
-MODEL 9: nvidia/nemotron-3.5-lightning-20260807
+MODEL 10: nvidia/nemotron-3.5-lightning-20260807
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-lightning:free
   Original Name: NVIDIA: Nemotron 3.5 Lightning (free)
@@ -143,7 +155,7 @@ MODEL 9: nvidia/nemotron-3.5-lightning-20260807
 
 ================================================================================
 
-MODEL 10: scaledown/toolcall-20261201
+MODEL 11: scaledown/toolcall-20261201
 --------------------------------------------------
   ID: scaledown/toolcall:free
   Original Name: ScaleDown: Toolcall (free)
@@ -155,7 +167,7 @@ MODEL 10: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 11: scaledown/toolcall-fast-20261215
+MODEL 12: scaledown/toolcall-fast-20261215
 --------------------------------------------------
   ID: scaledown/toolcall-fast:free
   Original Name: ScaleDown: Toolcall Fast (free)
@@ -167,7 +179,7 @@ MODEL 11: scaledown/toolcall-fast-20261215
 
 ================================================================================
 
-MODEL 12: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
+MODEL 13: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 --------------------------------------------------
   ID: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
   Original Name: NVIDIA: Nemotron 3 Nano Omni (free)
@@ -179,7 +191,7 @@ MODEL 12: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428
 
 ================================================================================
 
-MODEL 13: openrouter/free
+MODEL 14: openrouter/free
 --------------------------------------------------
   ID: openrouter/free
   Original Name: Free Models Router
@@ -191,7 +203,7 @@ MODEL 13: openrouter/free
 
 ================================================================================
 
-MODEL 14: nvidia/nemotron-3.5-super-vl-20261015
+MODEL 15: nvidia/nemotron-3.5-super-vl-20261015
 --------------------------------------------------
   ID: nvidia/nemotron-3.5-super-vl:free
   Original Name: NVIDIA: Nemotron 3.5 Super VL (free)

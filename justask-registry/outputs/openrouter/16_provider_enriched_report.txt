@@ -1,10 +1,10 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-12-18 09:54:54 IST
+Generated: 2026-12-19 09:49:16 IST
 ================================================================================
 
 SUMMARY:
-  Total models      : 14
+  Total models      : 15
   Input             : 15_standardized_modalities.json
   Config            : provider_enrichment.json
   Processor         : step_16_enrich_provider.py
@@ -12,16 +12,18 @@ SUMMARY:
 
 ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
-UNKNOWN PROVIDERS (5 models):
+UNKNOWN PROVIDERS (6 models):
   Add these provider mappings to provider_enrichment.json:
+    "prime-intellect": ["Provider Name", "Country"],
     "recursive": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
     "~recursive": ["Provider Name", "Country"],
     "~z-ai": ["Provider Name", "Country"],
 
-UNKNOWN OFFICIAL URLS (5 unique families):
+UNKNOWN OFFICIAL URLS (6 unique families):
   Add these URL mappings to family_official_urls:
+    "prime-intellect": "https://official-url-here",
     "recursive": "https://official-url-here",
     "scaledown": "https://official-url-here",
     "~recursive": "https://official-url-here",
@@ -30,7 +32,7 @@ UNKNOWN OFFICIAL URLS (5 unique families):
 ==================================================
 
 MODEL PROVIDER DISTRIBUTION:
-   5 models: Unknown
+   6 models: Unknown
    4 models: NVIDIA
    2 models: Google
    1 models: Liquid AI
@@ -41,7 +43,7 @@ Total unique model providers: 6
 
 MODEL PROVIDER COUNTRY DISTRIBUTION:
    8 models: United States
-   5 models: Unknown
+   6 models: Unknown
    1 models: China
 
 Total unique countries: 3
@@ -52,12 +54,13 @@ MODEL FAMILY DISTRIBUTION:
    2 models: scaledown
    1 models: liquid ai
    1 models: openrouter
+   1 models: prime-intellect
    1 models: recursive
    1 models: z.ai
    1 models: ~recursive
    1 models: ~z-ai
 
-Total unique model families: 9
+Total unique model families: 10
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -174,7 +177,21 @@ MODEL 8: openrouter/free
 
 ================================================================================
 
-MODEL 9: recursive/flint-v1.1-20261202
+MODEL 9: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID: prime-intellect/intellect-4:free
+  Original Name: Prime Intellect: INTELLECT-4 (free)
+  HuggingFace ID: PrimeIntellect/INTELLECT-4
+  Canonical Slug: prime-intellect/intellect-4-20261218
+  Clean Model Name: INTELLECT-4
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: prime-intellect
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 10: recursive/flint-v1.1-20261202
 --------------------------------------------------
   ID: recursive/flint-v1.1:free
   Original Name: Recursive: Flint 1.1 (free)
@@ -188,7 +205,7 @@ MODEL 9: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 10: scaledown/toolcall-20261201
+MODEL 11: scaledown/toolcall-20261201
 --------------------------------------------------
   ID: scaledown/toolcall:free
   Original Name: ScaleDown: Toolcall (free)
@@ -202,7 +219,7 @@ MODEL 10: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 11: scaledown/toolcall-fast-20261215
+MODEL 12: scaledown/toolcall-fast-20261215
 --------------------------------------------------
   ID: scaledown/toolcall-fast:free
   Original Name: ScaleDown: Toolcall Fast (free)
@@ -216,7 +233,7 @@ MODEL 11: scaledown/toolcall-fast-20261215
 
 ================================================================================
 
-MODEL 12: z-ai/glm-5.3-20260816
+MODEL 13: z-ai/glm-5.3-20260816
 --------------------------------------------------
   ID: z-ai/glm-5.3:free
   Original Name: Z.ai: GLM 5.3 (free)
@@ -230,7 +247,7 @@ MODEL 12: z-ai/glm-5.3-20260816
 
 ================================================================================
 
-MODEL 13: ~recursive/flint-latest
+MODEL 14: ~recursive/flint-latest
 --------------------------------------------------
   ID: ~recursive/flint-latest:free
   Original Name: Recursive: Flint Latest (free)
@@ -244,7 +261,7 @@ MODEL 13: ~recursive/flint-latest
 
 ================================================================================
 
-MODEL 14: ~z-ai/glm-latest
+MODEL 15: ~z-ai/glm-latest
 --------------------------------------------------
   ID: ~z-ai/glm-latest:free
   Original Name: Z.ai: GLM Latest (free)

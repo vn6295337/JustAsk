@@ -1,10 +1,21 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18 09:54:53 IST",
-    "total_models": 1,
+    "generated_at": "2026-12-19 09:49:14 IST",
+    "total_models": 2,
     "pipeline_stage": "K_collate_opensource_licenses"
   },
   "models": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "original_name": "Prime Intellect: INTELLECT-4 (free)",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "clean_model_name": "INTELLECT-4",
+      "license_info_text": "info",
+      "license_info_url": "https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/LICENSE",
+      "license_name": "MIT",
+      "license_url": "https://opensource.org/licenses/MIT"
+    },
     {
       "id": "recursive/flint-v1.1:free",
       "canonical_slug": "recursive/flint-v1.1-20261202",

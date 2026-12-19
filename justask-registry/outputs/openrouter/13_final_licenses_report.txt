@@ -1,10 +1,10 @@
 ================================================================================
 FINAL CONSOLIDATED LICENSE LIST REPORT
-Generated: 2026-12-18 09:54:53 IST
+Generated: 2026-12-19 09:49:15 IST
 ================================================================================
 
 SUMMARY:
-  Total models        : 17
+  Total models        : 18
   Input sources       : 4 pipeline stage files
   Processor           : step_13_final_licenses.py
   Output              : 13_final_licenses.json
@@ -12,7 +12,7 @@ SUMMARY:
 SOURCE CATEGORY DISTRIBUTION:
   Custom: 6 models
   Google: 2 models
-  Opensource: 1 models
+  Opensource: 2 models
   Proprietary: 8 models
 
 FINAL LICENSE DISTRIBUTION:
@@ -25,11 +25,12 @@ FINAL LICENSE DISTRIBUTION:
    1 models: Apache-2.0
    1 models: GLM-5.3
    1 models: LFM1.0
+   1 models: MIT
    1 models: Modified MIT
    1 models: NVIDIA
    1 models: Upstage
 
-Total unique license types: 12
+Total unique license types: 13
 
 DETAILED FINAL MODEL INFORMATION:
 ================================================================================
@@ -169,7 +170,22 @@ MODEL 9: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 10: amazon/nova-2-lite-v1
+MODEL 10: prime-intellect/intellect-4-20261218
+--------------------------------------------------
+  ID: prime-intellect/intellect-4:free
+  Original Name: Prime Intellect: INTELLECT-4 (free)
+  HuggingFace ID: PrimeIntellect/INTELLECT-4
+  Canonical Slug: prime-intellect/intellect-4-20261218
+  Clean Model Name: INTELLECT-4
+  License Info Text: info
+  License Info URL: https://huggingface.co/PrimeIntellect/INTELLECT-4/blob/main/LICENSE
+  License Name: MIT
+  License URL: https://opensource.org/licenses/MIT
+  Source Category: opensource
+
+================================================================================
+
+MODEL 11: amazon/nova-2-lite-v1
 --------------------------------------------------
   ID: amazon/nova-2-lite-v1:free
   Original Name: Amazon/Nova 2 Lite V1
@@ -184,7 +200,7 @@ MODEL 10: amazon/nova-2-lite-v1
 
 ================================================================================
 
-MODEL 11: kwaipilot/kat-coder-pro-v1
+MODEL 12: kwaipilot/kat-coder-pro-v1
 --------------------------------------------------
   ID: kwaipilot/kat-coder-pro-v1:free
   Original Name: Kwaipilot/Kat Coder Pro V1
@@ -199,7 +215,7 @@ MODEL 11: kwaipilot/kat-coder-pro-v1
 
 ================================================================================
 
-MODEL 12: mistralai/devstral-2512
+MODEL 13: mistralai/devstral-2512
 --------------------------------------------------
   ID: mistralai/devstral-2512:free
   Original Name: Mistralai/Devstral 2512
@@ -214,7 +230,7 @@ MODEL 12: mistralai/devstral-2512
 
 ================================================================================
 
-MODEL 13: qwen/qwen3.6-plus
+MODEL 14: qwen/qwen3.6-plus
 --------------------------------------------------
   ID: qwen/qwen3.6-plus:free
   Original Name: Qwen/Qwen3.6 Plus
@@ -229,7 +245,7 @@ MODEL 13: qwen/qwen3.6-plus
 
 ================================================================================
 
-MODEL 14: qwen/qwen3.6-plus-04-02
+MODEL 15: qwen/qwen3.6-plus-04-02
 --------------------------------------------------
   ID: qwen/qwen3.6-plus-04-02:free
   Original Name: Qwen/Qwen3.6 Plus 04 02
@@ -244,7 +260,7 @@ MODEL 14: qwen/qwen3.6-plus-04-02
 
 ================================================================================
 
-MODEL 15: upstage/solar-pro-3
+MODEL 16: upstage/solar-pro-3
 --------------------------------------------------
   ID: upstage/solar-pro-3:free
   Original Name: Upstage/Solar Pro 3
@@ -259,7 +275,7 @@ MODEL 15: upstage/solar-pro-3
 
 ================================================================================
 
-MODEL 16: x-ai/grok-4-fast
+MODEL 17: x-ai/grok-4-fast
 --------------------------------------------------
   ID: x-ai/grok-4-fast:free
   Original Name: X Ai/Grok 4 Fast
@@ -274,7 +290,7 @@ MODEL 16: x-ai/grok-4-fast
 
 ================================================================================
 
-MODEL 17: x-ai/grok-4.1-fast
+MODEL 18: x-ai/grok-4.1-fast
 --------------------------------------------------
   ID: x-ai/grok-4.1-fast:free
   Original Name: X Ai/Grok 4.1 Fast

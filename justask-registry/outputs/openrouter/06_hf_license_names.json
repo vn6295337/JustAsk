@@ -1,10 +1,17 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18 09:54:46 IST",
-    "total_models": 7,
+    "generated_at": "2026-12-19 09:49:08 IST",
+    "total_models": 8,
     "pipeline_stage": "F_fetch_other_license_names_from_hf"
   },
   "models": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "extracted_license": "mit"
+    },
     {
       "id": "recursive/flint-v1.1:free",
       "canonical_slug": "recursive/flint-v1.1-20261202",

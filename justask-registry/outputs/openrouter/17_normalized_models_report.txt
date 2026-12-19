@@ -1,6 +1,6 @@
 ================================================================================
 CREATED DATABASE SCHEMA - DATA QUALITY REPORT
-Generated: 2026-12-18 09:54:54 IST
+Generated: 2026-12-19 09:49:16 IST
 ================================================================================
 
 DATA QUALITY ISSUES:
@@ -56,21 +56,22 @@ LICENSE URL (5 models):
 UNKNOWN OR 'NOT FOUND' VALUES:
 ------------------------------
 
-MODEL PROVIDER (5 models):
+MODEL PROVIDER (6 models):
   - Flint 1.1
   - Flint Latest
   - GLM Latest
+  - INTELLECT-4
   - Toolcall
   - Toolcall Fast
 
 DATA QUALITY SUMMARY:
 ------------------------------
-Total models: 14
-Missing license info text: 13 (92.9%)
-Missing license info url: 13 (92.9%)
-Missing license name: 5 (35.7%)
-Missing license url: 5 (35.7%)
-Unknown model provider: 5 (35.7%)
+Total models: 15
+Missing license info text: 13 (86.7%)
+Missing license info url: 13 (86.7%)
+Missing license name: 5 (33.3%)
+Missing license url: 5 (33.3%)
+Unknown model provider: 6 (40.0%)
 
 ================================================================================
 
@@ -187,7 +188,17 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 12. Toolcall
+ 12. INTELLECT-4
+     Provider           : Unknown (Unknown)
+     Modalities         : Text → Text
+     License            : MIT
+     License Info       : info
+     License URL        : https://opensource.org/licenses/MIT
+     Official URL       : Unknown
+     Rate Limits        : 20 requests/min 50/day
+     Provider API Access: https://openrouter.ai/settings/keys
+
+ 13. Toolcall
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 
@@ -197,7 +208,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 13. Toolcall Fast
+ 14. Toolcall Fast
      Provider           : Unknown (Unknown)
      Modalities         : Text → Text
      License            : 
@@ -207,7 +218,7 @@ COMPLETE MODEL RECORDS:
      Rate Limits        : 20 requests/min 50/day
      Provider API Access: https://openrouter.ai/settings/keys
 
- 14. GLM 5.3
+ 15. GLM 5.3
      Provider           : Z.AI (China)
      Modalities         : Text → Text
      License            : GLM-5.3

@@ -1,10 +1,30 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18 09:54:54 IST",
-    "total_models": 14,
+    "generated_at": "2026-12-19 09:49:16 IST",
+    "total_models": 15,
     "pipeline_stage": "P_enrich_provider_info"
   },
   "models": [
+    {
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "provider_slug": "intellect-4-20261218",
+      "original_name": "Prime Intellect: INTELLECT-4 (free)",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
+      "clean_model_name": "INTELLECT-4",
+      "raw_input_modalities": "text",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model",
+      "inference_provider": "OpenRouter",
+      "model_provider": "Unknown",
+      "model_provider_country": "Unknown",
+      "model_family": "prime-intellect",
+      "official_url": "Unknown"
+    },
     {
       "id": "scaledown/toolcall-fast:free",
       "canonical_slug": "scaledown/toolcall-fast-20261215",
