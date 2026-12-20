@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-19 09:48:55 IST
+Generated: 2026-12-20 09:30:41 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 446
+  Total models: 448
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  82 models
@@ -153,7 +153,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - lyria-3-pro-preview
     - lyria-4
 
-  Qwen               :  45 models
+  Qwen               :  46 models
     - qwen-plus
     - qwen2.5-vl-72b-instruct
     - qwen3-14b
@@ -197,6 +197,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen3.8-max-prime
     - qwen3.8-omni-flash
     - qwen4-35b-a3b
+    - qwen4-35b-a3b:batch
     - qwen4-35b-a3b:tee
     - qwen4-max
 
@@ -304,7 +305,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - pixtral-large-2502
     - voxtral-small-24b-2507
 
-  Meta               :  16 models
+  Meta               :  17 models
     - llama-3.1-70b-instruct
     - llama-3.1-8b-instruct
     - llama-3.2-3b-instruct
@@ -314,6 +315,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - llama-guard-4-12b
     - muse-ember
     - muse-ember-1.1
+    - muse-glimmer-1.5
     - muse-glimmer-30b
     - muse-glimmer-30b:batch
     - muse-spark-1.1
