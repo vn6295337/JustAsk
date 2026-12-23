@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22 11:24:18 IST",
+    "generated_at": "2026-12-23 10:40:11 IST",
     "total_models": 15,
     "pipeline_stage": "O_standardize_raw_modalities"
   },
@@ -11,20 +11,6 @@
       "original_name": "Prime Intellect: INTELLECT-4 (free)",
       "hugging_face_id": "PrimeIntellect/INTELLECT-4",
       "clean_model_name": "INTELLECT-4",
-      "raw_input_modalities": "text",
-      "raw_output_modalities": "text",
-      "enhanced_input_modalities": "text",
-      "enhanced_output_modalities": "text",
-      "standardized_input_modalities": "Text",
-      "standardized_output_modalities": "Text",
-      "google_enhancement_status": "no_google_model"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "canonical_slug": "scaledown/toolcall-fast-20261215",
-      "original_name": "ScaleDown: Toolcall Fast (free)",
-      "hugging_face_id": null,
-      "clean_model_name": "Toolcall Fast",
       "raw_input_modalities": "text",
       "raw_output_modalities": "text",
       "enhanced_input_modalities": "text",
@@ -86,6 +72,20 @@
       "enhanced_input_modalities": "text",
       "enhanced_output_modalities": "text",
       "standardized_input_modalities": "Text",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "original_name": "Particle AI: Particle-1 (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Particle-1",
+      "raw_input_modalities": "text, image",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text, image",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text, Image",
       "standardized_output_modalities": "Text",
       "google_enhancement_status": "no_google_model"
     },

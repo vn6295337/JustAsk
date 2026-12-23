@@ -1,6 +1,6 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-22 11:23:56 IST
+Generated: 2026-12-23 10:39:50 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
@@ -73,17 +73,6 @@ PROVIDER: NVIDIA (4 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
-PROVIDER: SCALEDOWN (2 models)
---------------------------------------------------
-   1. ScaleDown: Toolcall (free)
-      ID: scaledown/toolcall:free
-      Pricing: prompt=0, completion=0, request=N/A
-
-   2. ScaleDown: Toolcall Fast (free)
-      ID: scaledown/toolcall-fast:free
-      Pricing: prompt=0, completion=0, request=N/A
-
-
 PROVIDER: RECURSIVE (2 models)
 --------------------------------------------------
    1. Recursive: Flint 1.1 (free)
@@ -124,10 +113,24 @@ PROVIDER: PRIME INTELLECT (1 models)
       Pricing: prompt=0, completion=0, request=N/A
 
 
+PROVIDER: SCALEDOWN (1 models)
+--------------------------------------------------
+   1. ScaleDown: Toolcall (free)
+      ID: scaledown/toolcall:free
+      Pricing: prompt=0, completion=0, request=N/A
+
+
 PROVIDER: LIQUIDAI (1 models)
 --------------------------------------------------
    1. LiquidAI: LFM3-1.7B (free)
       ID: liquid/lfm-3-1.7b:free
+      Pricing: prompt=0, completion=0, request=N/A
+
+
+PROVIDER: PARTICLE AI (1 models)
+--------------------------------------------------
+   1. Particle AI: Particle-1 (free)
+      ID: particle-ai/particle-1:free
       Pricing: prompt=0, completion=0, request=N/A
 
 
@@ -140,7 +143,7 @@ PROVIDER: OPENROUTER (1 models)
 
 ================================================================================
 FINAL SUMMARY:
-  Total providers: 8
+  Total providers: 9
   Total models passed all filters: 15
   Models excluded by pricing: 441
   Models excluded by billing description: 0

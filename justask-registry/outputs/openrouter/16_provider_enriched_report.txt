@@ -1,6 +1,6 @@
 ================================================================================
 PROVIDER ENRICHED MODELS REPORT
-Generated: 2026-12-22 11:24:18 IST
+Generated: 2026-12-23 10:40:11 IST
 ================================================================================
 
 SUMMARY:
@@ -14,15 +14,16 @@ ACTION ITEMS - UNKNOWN MAPPINGS:
 ==================================================
 UNKNOWN PROVIDERS (6 models):
   Add these provider mappings to provider_enrichment.json:
+    "particle-ai": ["Provider Name", "Country"],
     "prime-intellect": ["Provider Name", "Country"],
     "recursive": ["Provider Name", "Country"],
-    "scaledown": ["Provider Name", "Country"],
     "scaledown": ["Provider Name", "Country"],
     "~recursive": ["Provider Name", "Country"],
     "~z-ai": ["Provider Name", "Country"],
 
 UNKNOWN OFFICIAL URLS (6 unique families):
   Add these URL mappings to family_official_urls:
+    "particle-ai": "https://official-url-here",
     "prime-intellect": "https://official-url-here",
     "recursive": "https://official-url-here",
     "scaledown": "https://official-url-here",
@@ -51,16 +52,17 @@ Total unique countries: 3
 MODEL FAMILY DISTRIBUTION:
    4 models: nvidia
    2 models: gemma
-   2 models: scaledown
    1 models: liquid ai
    1 models: openrouter
+   1 models: particle-ai
    1 models: prime-intellect
    1 models: recursive
+   1 models: scaledown
    1 models: z.ai
    1 models: ~recursive
    1 models: ~z-ai
 
-Total unique model families: 10
+Total unique model families: 11
 
 DETAILED PROVIDER ENRICHED MODEL INFORMATION:
 ================================================================================
@@ -177,7 +179,21 @@ MODEL 8: openrouter/free
 
 ================================================================================
 
-MODEL 9: prime-intellect/intellect-4-20261218
+MODEL 9: particle-ai/particle-1-20261027
+--------------------------------------------------
+  ID: particle-ai/particle-1:free
+  Original Name: Particle AI: Particle-1 (free)
+  HuggingFace ID: None
+  Canonical Slug: particle-ai/particle-1-20261027
+  Clean Model Name: Particle-1
+  Model Provider: Unknown
+  Model Provider Country: Unknown
+  Model Family: particle-ai
+  Official URL: Unknown
+
+================================================================================
+
+MODEL 10: prime-intellect/intellect-4-20261218
 --------------------------------------------------
   ID: prime-intellect/intellect-4:free
   Original Name: Prime Intellect: INTELLECT-4 (free)
@@ -191,7 +207,7 @@ MODEL 9: prime-intellect/intellect-4-20261218
 
 ================================================================================
 
-MODEL 10: recursive/flint-v1.1-20261202
+MODEL 11: recursive/flint-v1.1-20261202
 --------------------------------------------------
   ID: recursive/flint-v1.1:free
   Original Name: Recursive: Flint 1.1 (free)
@@ -205,27 +221,13 @@ MODEL 10: recursive/flint-v1.1-20261202
 
 ================================================================================
 
-MODEL 11: scaledown/toolcall-20261201
+MODEL 12: scaledown/toolcall-20261201
 --------------------------------------------------
   ID: scaledown/toolcall:free
   Original Name: ScaleDown: Toolcall (free)
   HuggingFace ID: None
   Canonical Slug: scaledown/toolcall-20261201
   Clean Model Name: Toolcall
-  Model Provider: Unknown
-  Model Provider Country: Unknown
-  Model Family: scaledown
-  Official URL: Unknown
-
-================================================================================
-
-MODEL 12: scaledown/toolcall-fast-20261215
---------------------------------------------------
-  ID: scaledown/toolcall-fast:free
-  Original Name: ScaleDown: Toolcall Fast (free)
-  HuggingFace ID: None
-  Canonical Slug: scaledown/toolcall-fast-20261215
-  Clean Model Name: Toolcall Fast
   Model Provider: Unknown
   Model Provider Country: Unknown
   Model Family: scaledown

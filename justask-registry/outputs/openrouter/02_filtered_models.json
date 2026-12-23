@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22 11:23:56 IST",
+    "generated_at": "2026-12-23 10:39:50 IST",
     "total_models": 15,
     "pipeline_stage": "B_filter_models"
   },
@@ -75,54 +75,6 @@
         ],
         "default_effort": "max"
       }
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "canonical_slug": "scaledown/toolcall-fast-20261215",
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "ScaleDown: Toolcall Fast (free)",
-      "created": 1797356898,
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-      "context_length": 100000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
-      },
-      "top_provider": {
-        "context_length": 100000,
-        "max_completion_tokens": 90000,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "tool_choice",
-        "tools"
-      ],
-      "default_parameters": {},
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ]
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -388,6 +340,88 @@
       }
     },
     {
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image->text",
+        "input_modalities": [
+          "text",
+          "image"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 943718,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "default_parameters": {},
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/chat/completions",
+        "/api/v1/completions",
+        "/api/v1/messages",
+        "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high"
+      }
+    },
+    {
       "id": "nvidia/nemotron-3.5-super-vl:free",
       "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
       "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
@@ -449,22 +483,29 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 854,
-            "win_rate": 19,
+            "elo": 850,
+            "win_rate": 18.9,
             "rank": 38
           },
           {
             "arena": "agents",
+            "category": "fullstack",
+            "elo": 1112,
+            "win_rate": 23.8,
+            "rank": 47
+          },
+          {
+            "arena": "agents",
             "category": "mobileapps",
-            "elo": 1124,
-            "win_rate": 38.6,
-            "rank": 48
+            "elo": 1123,
+            "win_rate": 38.4,
+            "rank": 53
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1060,
-            "win_rate": 33.3,
+            "elo": 1057,
+            "win_rate": 33,
             "rank": 50
           },
           {
@@ -477,16 +518,16 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1052,
-            "win_rate": 25.3,
-            "rank": 110
+            "elo": 1047,
+            "win_rate": 24.9,
+            "rank": 111
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1187,
-            "win_rate": 31.1,
-            "rank": 104
+            "win_rate": 31,
+            "rank": 105
           },
           {
             "arena": "models",
@@ -498,16 +539,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1047,
+            "elo": 1040,
             "win_rate": 25.9,
-            "rank": 116
+            "rank": 119
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1111,
-            "win_rate": 25.2,
-            "rank": 85
+            "elo": 1114,
+            "win_rate": 25.5,
+            "rank": 83
           },
           {
             "arena": "models",
@@ -520,8 +561,8 @@
             "arena": "models",
             "category": "website",
             "elo": 1205,
-            "win_rate": 34.3,
-            "rank": 103
+            "win_rate": 34.2,
+            "rank": 104
           }
         ],
         "artificial_analysis": {
@@ -604,7 +645,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "links": {
         "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
       },
@@ -680,7 +721,7 @@
       },
       "supported_voices": null,
       "knowledge_cutoff": null,
-      "expiration_date": null,
+      "expiration_date": "2027-01-07",
       "links": {
         "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
       },
@@ -697,21 +738,21 @@
             "category": "mobileapps",
             "elo": 1172,
             "win_rate": 52.2,
-            "rank": 33
+            "rank": 35
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1216,
+            "elo": 1215,
             "win_rate": 55.7,
             "rank": 21
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1262,
+            "elo": 1259,
             "win_rate": 55.1,
-            "rank": 31
+            "rank": 32
           },
           {
             "arena": "models",
@@ -723,9 +764,9 @@
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1337,
+            "elo": 1338,
             "win_rate": 52,
-            "rank": 33
+            "rank": 34
           },
           {
             "arena": "models",
@@ -737,14 +778,14 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1253,
+            "elo": 1244,
             "win_rate": 50.4,
-            "rank": 32
+            "rank": 35
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1292,
+            "elo": 1291,
             "win_rate": 50.6,
             "rank": 24
           },
@@ -758,7 +799,7 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1327,
+            "elo": 1328,
             "win_rate": 52.1,
             "rank": 32
           },
@@ -953,9 +994,16 @@
         "design_arena": [
           {
             "arena": "agents",
+            "category": "mobileapps",
+            "elo": 1158,
+            "win_rate": 44.7,
+            "rank": 41
+          },
+          {
+            "arena": "agents",
             "category": "pdf",
             "elo": 1115,
-            "win_rate": 38.9,
+            "win_rate": 39,
             "rank": 46
           },
           {
@@ -968,9 +1016,9 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1067,
+            "elo": 1064,
             "win_rate": 36.7,
-            "rank": 107
+            "rank": 108
           },
           {
             "arena": "models",
@@ -982,9 +1030,9 @@
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1182,
+            "elo": 1183,
             "win_rate": 34.9,
-            "rank": 109
+            "rank": 110
           },
           {
             "arena": "models",
@@ -996,16 +1044,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1083,
+            "elo": 1074,
             "win_rate": 34.2,
-            "rank": 102
+            "rank": 106
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1114,
             "win_rate": 32,
-            "rank": 83
+            "rank": 84
           },
           {
             "arena": "models",
@@ -1017,9 +1065,9 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180,
+            "elo": 1181,
             "win_rate": 34.5,
-            "rank": 112
+            "rank": 113
           }
         ],
         "artificial_analysis": {
@@ -1344,6 +1392,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_completion_tokens",
         "max_tokens",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22 11:24:18 IST",
+    "generated_at": "2026-12-23 10:40:11 IST",
     "total_models": 15,
     "pipeline_stage": "P_enrich_provider_info"
   },
@@ -23,26 +23,6 @@
       "model_provider": "Unknown",
       "model_provider_country": "Unknown",
       "model_family": "prime-intellect",
-      "official_url": "Unknown"
-    },
-    {
-      "id": "scaledown/toolcall-fast:free",
-      "canonical_slug": "scaledown/toolcall-fast-20261215",
-      "provider_slug": "toolcall-fast-20261215",
-      "original_name": "ScaleDown: Toolcall Fast (free)",
-      "hugging_face_id": null,
-      "clean_model_name": "Toolcall Fast",
-      "raw_input_modalities": "text",
-      "raw_output_modalities": "text",
-      "enhanced_input_modalities": "text",
-      "enhanced_output_modalities": "text",
-      "standardized_input_modalities": "Text",
-      "standardized_output_modalities": "Text",
-      "google_enhancement_status": "no_google_model",
-      "inference_provider": "OpenRouter",
-      "model_provider": "Unknown",
-      "model_provider_country": "Unknown",
-      "model_family": "scaledown",
       "official_url": "Unknown"
     },
     {
@@ -124,6 +104,26 @@
       "model_provider_country": "United States",
       "model_family": "liquid ai",
       "official_url": "https://www.liquid.ai/"
+    },
+    {
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "provider_slug": "particle-1-20261027",
+      "original_name": "Particle AI: Particle-1 (free)",
+      "hugging_face_id": null,
+      "clean_model_name": "Particle-1",
+      "raw_input_modalities": "text, image",
+      "raw_output_modalities": "text",
+      "enhanced_input_modalities": "text, image",
+      "enhanced_output_modalities": "text",
+      "standardized_input_modalities": "Text, Image",
+      "standardized_output_modalities": "Text",
+      "google_enhancement_status": "no_google_model",
+      "inference_provider": "OpenRouter",
+      "model_provider": "Unknown",
+      "model_provider_country": "Unknown",
+      "model_family": "particle-ai",
+      "official_url": "Unknown"
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",

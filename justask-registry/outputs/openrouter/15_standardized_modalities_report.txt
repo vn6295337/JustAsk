@@ -1,6 +1,6 @@
 ================================================================================
 STANDARDIZED MODALITIES REPORT
-Generated: 2026-12-22 11:24:18 IST
+Generated: 2026-12-23 10:40:11 IST
 ================================================================================
 
 SUMMARY:
@@ -11,9 +11,9 @@ SUMMARY:
   Output       : 15_standardized_modalities.json
 
 STANDARDIZED INPUT MODALITIES DISTRIBUTION:
-  10 models: Text
+   9 models: Text
    3 models: Text, Image, Video
-   1 models: Text, Image
+   2 models: Text, Image
    1 models: Text, Image, Audio, Video
 
 Total unique input types: 4
@@ -24,9 +24,9 @@ STANDARDIZED OUTPUT MODALITIES DISTRIBUTION:
 Total unique output types: 1
 
 STANDARDIZED MODALITY COMBINATIONS (INPUT → OUTPUT):
-  10 models: Text → Text
+   9 models: Text → Text
    3 models: Text, Image, Video → Text
-   1 models: Text, Image → Text
+   2 models: Text, Image → Text
    1 models: Text, Image, Audio, Video → Text
 
 Total unique combinations: 4
@@ -166,27 +166,27 @@ MODEL 9: scaledown/toolcall-20261201
 
 ================================================================================
 
-MODEL 10: scaledown/toolcall-fast-20261215
---------------------------------------------------
-  ID: scaledown/toolcall-fast:free
-  Original Name: ScaleDown: Toolcall Fast (free)
-  HuggingFace ID: None
-  Canonical Slug: scaledown/toolcall-fast-20261215
-  Clean Model Name: Toolcall Fast
-  Raw Input Modalities: text
-  Raw Output Modalities: text
-  Standardized Input Modalities: Text
-  Standardized Output Modalities: Text
-
-================================================================================
-
-MODEL 11: openrouter/free
+MODEL 10: openrouter/free
 --------------------------------------------------
   ID: openrouter/free
   Original Name: Free Models Router
   HuggingFace ID: 
   Canonical Slug: openrouter/free
   Clean Model Name: Free Models Router
+  Raw Input Modalities: text, image
+  Raw Output Modalities: text
+  Standardized Input Modalities: Text, Image
+  Standardized Output Modalities: Text
+
+================================================================================
+
+MODEL 11: particle-ai/particle-1-20261027
+--------------------------------------------------
+  ID: particle-ai/particle-1:free
+  Original Name: Particle AI: Particle-1 (free)
+  HuggingFace ID: None
+  Canonical Slug: particle-ai/particle-1-20261027
+  Clean Model Name: Particle-1
   Raw Input Modalities: text, image
   Raw Output Modalities: text
   Standardized Input Modalities: Text, Image

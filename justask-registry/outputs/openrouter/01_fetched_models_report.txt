@@ -1,6 +1,6 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-22 11:23:55 IST
+Generated: 2026-12-23 10:39:50 IST
 ================================================================================
 
 SUMMARY:
@@ -91,7 +91,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-sol-latest
     - gpt-terra-latest
 
-  Google             :  60 models
+  Google             :  61 models
     - gemini-2.5-flash-image
     - gemini-2.5-flash-lite
     - gemini-2.5-pro-preview
@@ -135,6 +135,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - gemini-nano-banana-2.1
     - gemini-nano-banana-2.1:batch
     - gemini-nano-banana-3
+    - gemini-nano-banana-3:batch
     - gemini-neon-latest
     - gemini-omni-1.1-flash
     - gemini-omni-1.2-flash
@@ -201,7 +202,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - qwen4-35b-a3b:tee
     - qwen4-max
 
-  Anthropic          :  28 models
+  Anthropic          :  30 models
     - claude-fable-5
     - claude-fable-5.1
     - claude-fable-5.1:batch
@@ -221,6 +222,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-opus-5.5
     - claude-opus-5.5:batch
     - claude-opus-5.6
+    - claude-opus-5.6:batch
     - claude-opus-5:batch
     - claude-opus-latest
     - claude-sonnet-4.5
@@ -229,6 +231,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.5
     - claude-sonnet-5.5:batch
     - claude-sonnet-5.6
+    - claude-sonnet-5.6:batch
     - claude-sonnet-latest
 
   Z.ai               :  26 models
@@ -343,8 +346,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - kimi-pro-latest
     - kimi-pro-latest:tee
 
-  NVIDIA             :  10 models
-    - nemotron-3-nano-30b-a3b
+  NVIDIA             :   9 models
     - nemotron-3-nano-omni-30b-a3b-reasoning:free
     - nemotron-3-super-120b-a12b
     - nemotron-3-ultra-550b-a55b
@@ -391,13 +393,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - aion-3.5-mini
     - aion-rp-llama-3.1-8b
 
-  inclusionAI        :   5 models
-    - ling-3.0-flash
-    - ling-3.1-flash
-    - ling-3.2-air
-    - ling-3.2-flash
-    - lingsante-3.1-air-vl
-
   Tencent            :   5 models
     - hy-mt2-1.8b
     - hy-mt2-30b-a3b
@@ -419,11 +414,11 @@ PROVIDER BREAKDOWN (Descending Order):
     - sonar-pro-search
     - sonar-reasoning-pro
 
-  ScaleDown          :   4 models
-    - extract
-    - summarize
-    - toolcall-fast:free
-    - toolcall:free
+  inclusionAI        :   4 models
+    - ling-3.1-flash
+    - ling-3.2-air
+    - ling-3.2-flash
+    - lingsante-3.1-air-vl
 
   Xiaomi             :   4 models
     - mimo-v2.6-flash
@@ -436,6 +431,11 @@ PROVIDER BREAKDOWN (Descending Order):
     - nova-lite-v1
     - nova-micro-v1
     - nova-pro-v1
+
+  ScaleDown          :   3 models
+    - extract
+    - summarize
+    - toolcall:free
 
   LiquidAI           :   3 models
     - lfm-2.5-24b-a2b
@@ -482,6 +482,10 @@ PROVIDER BREAKDOWN (Descending Order):
     - ernie-5.5-flash-preview
     - ernie-light-dt-1.0-intl
 
+  Particle AI        :   2 models
+    - particle-1
+    - particle-1:free
+
   PrismML            :   2 models
     - ternary-bonsai-2-27b
     - ternary-bonsai-2-9b
@@ -519,9 +523,6 @@ PROVIDER BREAKDOWN (Descending Order):
   Motif Technologies :   1 models
     - motif-3
 
-  Particle AI        :   1 models
-    - particle-1
-
   Elorian            :   1 models
     - glimpse
 
@@ -539,9 +540,6 @@ PROVIDER BREAKDOWN (Descending Order):
 
   Writer             :   1 models
     - palmyra-x5
-
-  Nous               :   1 models
-    - hermes-4-405b
 
   ByteDance          :   1 models
     - ui-tars-1.5-7b
@@ -564,4 +562,4 @@ PROVIDER BREAKDOWN (Descending Order):
   OpenRouter         :   1 models
     - fusion
 
-Total providers: 57
+Total providers: 56
