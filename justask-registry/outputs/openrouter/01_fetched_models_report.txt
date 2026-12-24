@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-23 10:39:50 IST
+Generated: 2026-12-24 10:47:55 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 456
+  Total models: 458
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  82 models
@@ -377,6 +377,14 @@ PROVIDER BREAKDOWN (Descending Order):
     - inkling-small
     - inkling-small:batch
 
+  Tencent            :   6 models
+    - hy-mt2-1.8b
+    - hy-mt2-30b-a3b
+    - hy-mt2-7b
+    - hy4
+    - hy4-flash
+    - hy4.1-flash
+
   MiniMax            :   6 models
     - minimax-m2.5
     - minimax-m2.7
@@ -393,13 +401,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - aion-3.5-mini
     - aion-rp-llama-3.1-8b
 
-  Tencent            :   5 models
-    - hy-mt2-1.8b
-    - hy-mt2-30b-a3b
-    - hy-mt2-7b
-    - hy4
-    - hy4-flash
-
   Cohere             :   5 models
     - command-a
     - command-a-plus
@@ -413,6 +414,12 @@ PROVIDER BREAKDOWN (Descending Order):
     - sonar-pro
     - sonar-pro-search
     - sonar-reasoning-pro
+
+  ScaleDown          :   4 models
+    - extract
+    - summarize
+    - toolcall-fast
+    - toolcall:free
 
   inclusionAI        :   4 models
     - ling-3.1-flash
@@ -431,11 +438,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - nova-lite-v1
     - nova-micro-v1
     - nova-pro-v1
-
-  ScaleDown          :   3 models
-    - extract
-    - summarize
-    - toolcall:free
 
   LiquidAI           :   3 models
     - lfm-2.5-24b-a2b
