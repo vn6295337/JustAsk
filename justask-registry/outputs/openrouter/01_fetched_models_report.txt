@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-24 10:47:55 IST
+Generated: 2026-12-25 10:30:12 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 458
+  Total models: 457
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  82 models
@@ -368,15 +368,6 @@ PROVIDER BREAKDOWN (Descending Order):
     - grok-4.7
     - grok-4.7:batch
 
-  Thinking Machines  :   7 models
-    - inkling
-    - inkling-2-mini
-    - inkling-2-mini:tee
-    - inkling-2-small
-    - inkling-2-small:tee
-    - inkling-small
-    - inkling-small:batch
-
   Tencent            :   6 models
     - hy-mt2-1.8b
     - hy-mt2-30b-a3b
@@ -392,6 +383,14 @@ PROVIDER BREAKDOWN (Descending Order):
     - minimax-m3.1-flash
     - minimax-m3:batch
     - minimax-m4
+
+  Thinking Machines  :   6 models
+    - inkling
+    - inkling-2-mini
+    - inkling-2-mini:tee
+    - inkling-2-small
+    - inkling-2-small:tee
+    - inkling-small:batch
 
   AionLabs           :   6 models
     - aion-2.0
