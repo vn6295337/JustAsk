@@ -1,5 +1,5 @@
 FIELD COMPARISON REPORT: PIPELINE vs SUPABASE
-Generated: 2026-12-25 10:30:42 IST
+Generated: 2026-12-26 10:29:06 IST
 ================================================================================
 
 SUMMARY STATISTICS

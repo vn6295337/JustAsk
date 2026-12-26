@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-25 10:30:12 IST
+Generated: 2026-12-26 10:28:38 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 457
+  Total models: 459
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  82 models
@@ -331,7 +331,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - muse-spark-open
     - muse-wonder
 
-  MoonshotAI         :  13 models
+  MoonshotAI         :  14 models
     - kimi-k2.5
     - kimi-k2.6
     - kimi-k2.7-code
@@ -339,6 +339,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - kimi-k3.1-pro
     - kimi-k3.1-pro:batch
     - kimi-k3.1-pro:tee
+    - kimi-k3.2-flash
     - kimi-k3:batch
     - kimi-k3:tee
     - kimi-latest
@@ -368,13 +369,14 @@ PROVIDER BREAKDOWN (Descending Order):
     - grok-4.7
     - grok-4.7:batch
 
-  Tencent            :   6 models
+  Tencent            :   7 models
     - hy-mt2-1.8b
     - hy-mt2-30b-a3b
     - hy-mt2-7b
     - hy4
     - hy4-flash
     - hy4.1-flash
+    - hy4.1-flash:tee
 
   MiniMax            :   6 models
     - minimax-m2.5
