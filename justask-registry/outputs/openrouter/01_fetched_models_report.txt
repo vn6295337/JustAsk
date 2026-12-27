@@ -1,13 +1,13 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-26 10:28:38 IST
+Generated: 2026-12-27 10:17:22 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 459
+  Total models: 463
 
 PROVIDER BREAKDOWN (Descending Order):
-  OpenAI             :  82 models
+  OpenAI             :  83 models
     - gpt-4.1
     - gpt-4.1-mini
     - gpt-4.1-nano
@@ -85,6 +85,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-mini-latest
     - gpt-oss-120b
     - gpt-oss-120b:batch
+    - gpt-oss-120b:tee
     - gpt-oss-20b
     - gpt-oss-20b:batch
     - gpt-oss-safeguard-20b
@@ -154,21 +155,24 @@ PROVIDER BREAKDOWN (Descending Order):
     - lyria-3-pro-preview
     - lyria-4
 
-  Qwen               :  46 models
+  Qwen               :  49 models
     - qwen-plus
     - qwen2.5-vl-72b-instruct
     - qwen3-14b
     - qwen3-235b-a22b-2507
     - qwen3-30b-a3b
     - qwen3-30b-a3b-instruct-2507
+    - qwen3-30b-a3b-instruct-2507:tee
     - qwen3-32b
     - qwen3-coder
     - qwen3-coder-30b-a3b-instruct
     - qwen3-coder-flash
     - qwen3-coder-next
+    - qwen3-coder-next:tee
     - qwen3-next-80b-a3b-instruct
     - qwen3-vl-235b-a22b-instruct
     - qwen3-vl-30b-a3b-instruct
+    - qwen3-vl-30b-a3b-instruct:tee
     - qwen3-vl-8b-instruct
     - qwen3.5-122b-a10b
     - qwen3.5-27b
@@ -234,6 +238,34 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.6:batch
     - claude-sonnet-latest
 
+  DeepSeek           :  26 models
+    - deepseek-chat
+    - deepseek-chat-v3-0324
+    - deepseek-chat-v3.1
+    - deepseek-flash-latest
+    - deepseek-flash-latest:tee
+    - deepseek-pro-latest
+    - deepseek-r1-0528
+    - deepseek-v3.1-terminus
+    - deepseek-v3.2
+    - deepseek-v3.2-exp
+    - deepseek-v3.2:tee
+    - deepseek-v4-flash
+    - deepseek-v4-flash-0731
+    - deepseek-v4-flash-0731:batch
+    - deepseek-v4-flash-latest
+    - deepseek-v4-flash-vision-exp
+    - deepseek-v4-pro
+    - deepseek-v4-pro-0813
+    - deepseek-v4.1-flash
+    - deepseek-v4.1-flash-1017
+    - deepseek-v4.1-flash-1017:batch
+    - deepseek-v4.1-flash-1017:tee
+    - deepseek-v4.1-flash-1214
+    - deepseek-v4.1-flash-1214:batch
+    - deepseek-v4.1-flash-1214:tee
+    - deepseek-v4.1-flash:batch
+
   Z.ai               :  26 models
     - glm-4.5-air
     - glm-4.6
@@ -262,34 +294,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - glm-latest:free
     - glm-latest:tee
 
-  DeepSeek           :  25 models
-    - deepseek-chat
-    - deepseek-chat-v3-0324
-    - deepseek-chat-v3.1
-    - deepseek-flash-latest
-    - deepseek-flash-latest:tee
-    - deepseek-pro-latest
-    - deepseek-r1-0528
-    - deepseek-v3.1-terminus
-    - deepseek-v3.2
-    - deepseek-v3.2-exp
-    - deepseek-v4-flash
-    - deepseek-v4-flash-0731
-    - deepseek-v4-flash-0731:batch
-    - deepseek-v4-flash-latest
-    - deepseek-v4-flash-vision-exp
-    - deepseek-v4-pro
-    - deepseek-v4-pro-0813
-    - deepseek-v4.1-flash
-    - deepseek-v4.1-flash-1017
-    - deepseek-v4.1-flash-1017:batch
-    - deepseek-v4.1-flash-1017:tee
-    - deepseek-v4.1-flash-1214
-    - deepseek-v4.1-flash-1214:batch
-    - deepseek-v4.1-flash-1214:tee
-    - deepseek-v4.1-flash:batch
-
-  Mistral            :  21 models
+  Mistral            :  22 models
     - codestral-2508
     - codestral-2508:batch
     - ministral-14b-2512
@@ -304,6 +309,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - mistral-medium-3-5
     - mistral-medium-3-5:batch
     - mistral-nemo
+    - mistral-nemo:tee
     - mistral-small-24b-instruct-2501
     - mistral-small-2603
     - mistral-small-2603:batch
@@ -331,7 +337,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - muse-spark-open
     - muse-wonder
 
-  MoonshotAI         :  14 models
+  MoonshotAI         :  12 models
     - kimi-k2.5
     - kimi-k2.6
     - kimi-k2.7-code
@@ -341,9 +347,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - kimi-k3.1-pro:tee
     - kimi-k3.2-flash
     - kimi-k3:batch
-    - kimi-k3:tee
     - kimi-latest
-    - kimi-latest:tee
     - kimi-pro-latest
     - kimi-pro-latest:tee
 
