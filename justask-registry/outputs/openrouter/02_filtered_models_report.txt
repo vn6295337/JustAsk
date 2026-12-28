@@ -1,18 +1,18 @@
 ================================================================================
 OPENROUTER MODELS SEQUENTIAL FILTER REPORT
-Generated: 2026-12-27 10:17:22 IST
+Generated: 2026-12-28 10:42:42 IST
 ================================================================================
 
 SEQUENTIAL FILTERING SUMMARY:
-  Total models processed: 463
+  Total models processed: 464
   Models passed all filters: 15
-  Models excluded: 448
+  Models excluded: 449
   Success rate: 3.2%
 
 STEP-BY-STEP FILTERING BREAKDOWN:
   Step 1 - Free Pricing Filter:
-    Input: 463 models
-    Excluded: 448 models (non-free pricing)
+    Input: 464 models
+    Excluded: 449 models (non-free pricing)
     Remaining: 15 models
 
   Step 2 - Billing Description Filter:
@@ -33,7 +33,7 @@ STEP-BY-STEP FILTERING BREAKDOWN:
 ================================================================================
 STEP 1 - FREE PRICING FILTER RESULTS
 ================================================================================
-Excluded 448 models with non-free pricing (details omitted due to volume)
+Excluded 449 models with non-free pricing (details omitted due to volume)
 
 ================================================================================
 STEP 2 - BILLING DESCRIPTION FILTER RESULTS (DETAILED)
@@ -145,9 +145,9 @@ PROVIDER: OPENROUTER (1 models)
 FINAL SUMMARY:
   Total providers: 9
   Total models passed all filters: 15
-  Models excluded by pricing: 448
+  Models excluded by pricing: 449
   Models excluded by billing description: 0
   Models excluded by keywords: 0
   Models excluded by deduplication: 0
-  Total exclusions: 448
+  Total exclusions: 449
   ✓ All filtered models accounted for
