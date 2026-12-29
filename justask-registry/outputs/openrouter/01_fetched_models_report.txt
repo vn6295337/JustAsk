@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-28 10:42:42 IST
+Generated: 2026-12-29 11:48:52 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 464
+  Total models: 460
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  83 models
@@ -92,20 +92,16 @@ PROVIDER BREAKDOWN (Descending Order):
     - gpt-sol-latest
     - gpt-terra-latest
 
-  Google             :  61 models
+  Google             :  57 models
     - gemini-2.5-flash-image
     - gemini-2.5-flash-lite
-    - gemini-2.5-pro-preview
     - gemini-3-flash-preview
     - gemini-3-flash-preview:batch
     - gemini-3-pro-image
-    - gemini-3-pro-image-preview
     - gemini-3.1-flash-image
-    - gemini-3.1-flash-image-preview
     - gemini-3.1-flash-lite
     - gemini-3.1-flash-lite-image
     - gemini-3.1-flash-lite-image:batch
-    - gemini-3.1-flash-lite-preview
     - gemini-3.1-flash-lite:batch
     - gemini-3.1-pro-preview
     - gemini-3.1-pro-preview-customtools
