@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T05:12:05.361089+00:00",
+    "generated_at": "2026-12-29T06:17:59.478578+00:00",
     "consolidation_processor": "step_05_consolidate_licenses.py",
     "source_files": [
       "03_meta_licenses.json",
