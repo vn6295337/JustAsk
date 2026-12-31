@@ -1,5 +1,5 @@
 GROQ FIELD COMPARISON REPORT: PIPELINE vs SUPABASE
-Generated: 2026-12-30 10:55:06 IST
+Generated: 2026-12-31 10:57:21 IST
 ================================================================================
 
 SUMMARY STATISTICS
