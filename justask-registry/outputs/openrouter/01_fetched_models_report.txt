@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2026-12-31 10:57:45 IST
+Generated: 2027-01-01 11:18:08 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 460
+  Total models: 458
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  83 models
@@ -234,6 +234,35 @@ PROVIDER BREAKDOWN (Descending Order):
     - claude-sonnet-5.6:batch
     - claude-sonnet-latest
 
+  Z.ai               :  27 models
+    - glm-4.5-air
+    - glm-4.6
+    - glm-4.6v
+    - glm-4.7
+    - glm-4.7-flash
+    - glm-5
+    - glm-5.1
+    - glm-5.1:tee
+    - glm-5.2
+    - glm-5.3
+    - glm-5.3-flash
+    - glm-5.3-flash:batch
+    - glm-5.3-flash:tee
+    - glm-5.3-flashx
+    - glm-5.3-flashx-legal
+    - glm-5.3-prime
+    - glm-5.3:batch
+    - glm-5.3:free
+    - glm-5.3:tee
+    - glm-5.4
+    - glm-5.4:tee
+    - glm-5v-turbo
+    - glm-flash-latest
+    - glm-flash-latest:tee
+    - glm-latest
+    - glm-latest:free
+    - glm-latest:tee
+
   DeepSeek           :  26 models
     - deepseek-chat
     - deepseek-chat-v3-0324
@@ -262,37 +291,7 @@ PROVIDER BREAKDOWN (Descending Order):
     - deepseek-v4.1-flash-1214:tee
     - deepseek-v4.1-flash:batch
 
-  Z.ai               :  26 models
-    - glm-4.5-air
-    - glm-4.6
-    - glm-4.6v
-    - glm-4.7
-    - glm-4.7-flash
-    - glm-5
-    - glm-5.1
-    - glm-5.1:tee
-    - glm-5.2
-    - glm-5.3
-    - glm-5.3-flash
-    - glm-5.3-flash:batch
-    - glm-5.3-flash:tee
-    - glm-5.3-flashx
-    - glm-5.3-flashx-legal
-    - glm-5.3-prime
-    - glm-5.3:batch
-    - glm-5.3:free
-    - glm-5.3:tee
-    - glm-5.4
-    - glm-5v-turbo
-    - glm-flash-latest
-    - glm-flash-latest:tee
-    - glm-latest
-    - glm-latest:free
-    - glm-latest:tee
-
-  Mistral            :  22 models
-    - codestral-2508
-    - codestral-2508:batch
+  Mistral            :  20 models
     - ministral-14b-2512
     - ministral-3b-2512
     - ministral-8b-2512
@@ -554,9 +553,6 @@ PROVIDER BREAKDOWN (Descending Order):
   TNG                :   1 models
     - deepseek-r1t2-chimera
 
-  Microsoft          :   1 models
-    - phi-4
-
   Sao10K             :   1 models
     - l3-lunaris-8b
 
@@ -566,4 +562,4 @@ PROVIDER BREAKDOWN (Descending Order):
   OpenRouter         :   1 models
     - fusion
 
-Total providers: 56
+Total providers: 55
