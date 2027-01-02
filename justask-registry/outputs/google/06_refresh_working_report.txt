@@ -1,28 +1,28 @@
 Supabase Google Working Version Refresh Report
-Last Run: 2027-01-01 05:46:27
+Last Run: 2027-01-02 05:13:23
 ============================================================
 
-2027-01-01 05:46:27,879 - INFO - ============================================================
-2027-01-01 05:46:27,879 - INFO - SUPABASE GOOGLE DATA REFRESH STARTED
-2027-01-01 05:46:27,879 - INFO - ============================================================
-2027-01-01 05:46:29,361 - INFO - ✅ Database connection established
-2027-01-01 05:46:29,361 - INFO -    Target table: justask."10_free-models-staging"
-2027-01-01 05:46:29,807 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/google/05_normalized_models.json...
-2027-01-01 05:46:29,808 - INFO - ✅ Loaded 44 valid Google models from JSON
-2027-01-01 05:46:29,808 - INFO - 🧹 Preparing data for database insertion...
-2027-01-01 05:46:29,808 - INFO - ✅ Prepared 44 models for insertion
-2027-01-01 05:46:29,808 - INFO - 📤 Atomically replacing 44 -> 44 Google rows in justask."10_free-models-staging"...
-2027-01-01 05:46:30,859 - INFO - ✅ Replaced and verified 44 models (committed)
-2027-01-01 05:46:30,859 - INFO - ============================================================
-2027-01-01 05:46:30,859 - INFO - 🎉 SUPABASE GOOGLE DATA REFRESH COMPLETED SUCCESSFULLY
-2027-01-01 05:46:30,859 - INFO - ============================================================
-2027-01-01 05:46:30,859 - INFO - 📊 Summary:
-2027-01-01 05:46:30,859 - INFO -    • Initial Google records: 44
-2027-01-01 05:46:30,859 - INFO -    • Records deleted: 44
-2027-01-01 05:46:30,859 - INFO -    • New records inserted: 44
-2027-01-01 05:46:30,859 - INFO -    • Final record count: 44
-2027-01-01 05:46:30,859 - INFO -    • Model-AA mappings: Refreshed for Google
-2027-01-01 05:46:30,859 - INFO -    • Processing time: 0:00:02.979952
-2027-01-01 05:46:30,859 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/google/06_refresh_working_report.txt
-2027-01-01 05:46:30,859 - INFO - ============================================================
-2027-01-01 05:46:30,859 - INFO - Database connection closed
+2027-01-02 05:13:23,476 - INFO - ============================================================
+2027-01-02 05:13:23,476 - INFO - SUPABASE GOOGLE DATA REFRESH STARTED
+2027-01-02 05:13:23,476 - INFO - ============================================================
+2027-01-02 05:13:24,769 - INFO - ✅ Database connection established
+2027-01-02 05:13:24,770 - INFO -    Target table: justask."10_free-models-staging"
+2027-01-02 05:13:25,231 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/google/05_normalized_models.json...
+2027-01-02 05:13:25,231 - INFO - ✅ Loaded 44 valid Google models from JSON
+2027-01-02 05:13:25,231 - INFO - 🧹 Preparing data for database insertion...
+2027-01-02 05:13:25,232 - INFO - ✅ Prepared 44 models for insertion
+2027-01-02 05:13:25,232 - INFO - 📤 Atomically replacing 44 -> 44 Google rows in justask."10_free-models-staging"...
+2027-01-02 05:13:26,316 - INFO - ✅ Replaced and verified 44 models (committed)
+2027-01-02 05:13:26,316 - INFO - ============================================================
+2027-01-02 05:13:26,316 - INFO - 🎉 SUPABASE GOOGLE DATA REFRESH COMPLETED SUCCESSFULLY
+2027-01-02 05:13:26,316 - INFO - ============================================================
+2027-01-02 05:13:26,316 - INFO - 📊 Summary:
+2027-01-02 05:13:26,316 - INFO -    • Initial Google records: 44
+2027-01-02 05:13:26,316 - INFO -    • Records deleted: 44
+2027-01-02 05:13:26,316 - INFO -    • New records inserted: 44
+2027-01-02 05:13:26,317 - INFO -    • Final record count: 44
+2027-01-02 05:13:26,317 - INFO -    • Model-AA mappings: Refreshed for Google
+2027-01-02 05:13:26,317 - INFO -    • Processing time: 0:00:02.839997
+2027-01-02 05:13:26,317 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/google/06_refresh_working_report.txt
+2027-01-02 05:13:26,317 - INFO - ============================================================
+2027-01-02 05:13:26,317 - INFO - Database connection closed
