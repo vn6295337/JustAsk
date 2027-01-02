@@ -1,10 +1,10 @@
 ================================================================================
 OPENROUTER API MODELS REPORT
-Generated: 2027-01-01 11:18:08 IST
+Generated: 2027-01-02 10:45:00 IST
 ================================================================================
 
 SUMMARY:
-  Total models: 458
+  Total models: 459
 
 PROVIDER BREAKDOWN (Descending Order):
   OpenAI             :  83 models
@@ -505,6 +505,9 @@ PROVIDER BREAKDOWN (Descending Order):
     - relace-apply-3
     - relace-search
 
+  River              :   1 models
+    - river-1-base
+
   Subquadratic       :   1 models
     - subq-savant-1.5
 
@@ -562,4 +565,4 @@ PROVIDER BREAKDOWN (Descending Order):
   OpenRouter         :   1 models
     - fusion
 
-Total providers: 55
+Total providers: 56

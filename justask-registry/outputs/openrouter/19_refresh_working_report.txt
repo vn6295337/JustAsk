@@ -1,28 +1,28 @@
 Supabase OpenRouter Working Version Refresh Report
-Last Run: 2027-01-01 11:18:23 IST
+Last Run: 2027-01-02 10:45:14 IST
 ============================================================
 
-2027-01-01 05:48:23,320 - INFO - ============================================================
-2027-01-01 05:48:23,320 - INFO - SUPABASE OPENROUTER DATA REFRESH STARTED
-2027-01-01 05:48:23,320 - INFO - ============================================================
-2027-01-01 05:48:24,830 - INFO - ✅ Database connection established
-2027-01-01 05:48:24,831 - INFO -    Target table: justask."10_free-models-staging"
-2027-01-01 05:48:25,298 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/openrouter/18_validated_models.json...
-2027-01-01 05:48:25,299 - INFO - ✅ Loaded 15 valid OpenRouter models from JSON
-2027-01-01 05:48:25,299 - INFO - 🧹 Preparing data for database insertion...
-2027-01-01 05:48:25,299 - INFO - ✅ Prepared 15 models for insertion
-2027-01-01 05:48:25,299 - INFO - 📤 Atomically replacing 15 -> 15 OpenRouter rows in justask."10_free-models-staging"...
-2027-01-01 05:48:26,235 - INFO - ✅ Replaced and verified 15 models (committed)
-2027-01-01 05:48:26,235 - INFO - ============================================================
-2027-01-01 05:48:26,235 - INFO - 🎉 SUPABASE OPENROUTER DATA REFRESH COMPLETED SUCCESSFULLY
-2027-01-01 05:48:26,235 - INFO - ============================================================
-2027-01-01 05:48:26,235 - INFO - 📊 Summary:
-2027-01-01 05:48:26,235 - INFO -    • Initial OpenRouter records: 15
-2027-01-01 05:48:26,235 - INFO -    • Records deleted: 15
-2027-01-01 05:48:26,235 - INFO -    • New records inserted: 15
-2027-01-01 05:48:26,235 - INFO -    • Final record count: 15
-2027-01-01 05:48:26,235 - INFO -    • Model-AA mappings: Refreshed for OpenRouter
-2027-01-01 05:48:26,236 - INFO -    • Processing time: 0:00:02.915008
-2027-01-01 05:48:26,236 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/openrouter/19_refresh_working_report.txt
-2027-01-01 05:48:26,236 - INFO - ============================================================
-2027-01-01 05:48:26,236 - INFO - Database connection closed
+2027-01-02 05:15:14,446 - INFO - ============================================================
+2027-01-02 05:15:14,447 - INFO - SUPABASE OPENROUTER DATA REFRESH STARTED
+2027-01-02 05:15:14,447 - INFO - ============================================================
+2027-01-02 05:15:15,710 - INFO - ✅ Database connection established
+2027-01-02 05:15:15,711 - INFO -    Target table: justask."10_free-models-staging"
+2027-01-02 05:15:16,130 - INFO - 📁 Loading finalized JSON data from /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/openrouter/18_validated_models.json...
+2027-01-02 05:15:16,130 - INFO - ✅ Loaded 15 valid OpenRouter models from JSON
+2027-01-02 05:15:16,130 - INFO - 🧹 Preparing data for database insertion...
+2027-01-02 05:15:16,130 - INFO - ✅ Prepared 15 models for insertion
+2027-01-02 05:15:16,130 - INFO - 📤 Atomically replacing 15 -> 15 OpenRouter rows in justask."10_free-models-staging"...
+2027-01-02 05:15:16,973 - INFO - ✅ Replaced and verified 15 models (committed)
+2027-01-02 05:15:16,973 - INFO - ============================================================
+2027-01-02 05:15:16,973 - INFO - 🎉 SUPABASE OPENROUTER DATA REFRESH COMPLETED SUCCESSFULLY
+2027-01-02 05:15:16,973 - INFO - ============================================================
+2027-01-02 05:15:16,973 - INFO - 📊 Summary:
+2027-01-02 05:15:16,973 - INFO -    • Initial OpenRouter records: 15
+2027-01-02 05:15:16,973 - INFO -    • Records deleted: 15
+2027-01-02 05:15:16,973 - INFO -    • New records inserted: 15
+2027-01-02 05:15:16,973 - INFO -    • Final record count: 15
+2027-01-02 05:15:16,973 - INFO -    • Model-AA mappings: Refreshed for OpenRouter
+2027-01-02 05:15:16,973 - INFO -    • Processing time: 0:00:02.526352
+2027-01-02 05:15:16,973 - INFO -    • Report file: /home/runner/work/JustAsk/JustAsk/justask-registry/outputs/openrouter/19_refresh_working_report.txt
+2027-01-02 05:15:16,973 - INFO - ============================================================
+2027-01-02 05:15:16,973 - INFO - Database connection closed
